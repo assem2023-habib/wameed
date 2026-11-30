@@ -1,0 +1,217 @@
+{
+  "locale": "ar",
+  "meta": {
+    "title": "وميض | تطبيقات الموبايل وأنظمة الويب",
+    "description": "تعرّف على خدمات وميض وفريقه ومراحل العمل، وأرسل تفاصيل مشروعك."
+  },
+  "site": {
+    "name": "وميض",
+    "nav": {
+      "home": "الرئيسية",
+      "services": "الخدمات",
+      "projects": "أعمالنا",
+      "process": "خطوات العمل",
+      "team": "الفريق",
+      "contact": "تواصل معنا"
+    },
+    "controls": {
+      "menu": "القائمة",
+      "skip": "انتقل إلى المحتوى",
+      "language": "English",
+      "light": "الوضع الفاتح",
+      "dark": "الوضع الداكن"
+    },
+    "channels": {
+      "whatsapp": "محادثة واتساب مباشرة",
+      "telegram": "التواصل عبر تيليجرام",
+      "email": "البريد الإلكتروني",
+      "github": "GitHub"
+    }
+  },
+  "home": {
+    "hero": {
+      "lead": "نحوّل فكرتك إلى تطبيق يعمل",
+      "accent": "بسرعة وبجودة",
+      "summary": "نصمم ونبني تطبيقات الموبايل وأنظمة الويب ولوحات التحكم، ونتابع معك بعد التسليم.",
+      "primary": "ابدأ مشروعك",
+      "secondary": "شاهد خدماتنا",
+      "metrics": [
+        {
+          "id": "team-size",
+          "label": "فريق تقني متكامل",
+          "value": "3 مطورين",
+          "note": "تركيز كامل على كل مشروع"
+        },
+        {
+          "id": "delivery",
+          "label": "متوسط زمن التسليم",
+          "value": "14–30 يومًا",
+          "note": "من الفكرة إلى الإطلاق"
+        },
+        {
+          "id": "performance",
+          "label": "التوافق والأداء",
+          "value": "99.9%",
+          "note": "معايير الاستقرار"
+        },
+        {
+          "id": "support",
+          "label": "الدعم المستمر",
+          "value": "+30 يومًا",
+          "note": "متابعة بعد الإطلاق"
+        }
+      ]
+    },
+    "values": {
+      "title": "قيم وميض التقنية",
+      "summary": "مبادئ نعتمد عليها في كل مشروع.",
+      "items": [
+        {
+          "id": "professional",
+          "label": "احترافية كاملة"
+        },
+        {
+          "id": "design",
+          "label": "تصميم عصري"
+        },
+        {
+          "id": "delivery",
+          "label": "سرعة في التسليم"
+        },
+        {
+          "id": "quality",
+          "label": "جودة عالية"
+        },
+        {
+          "id": "price",
+          "label": "سعر مدروس"
+        },
+        {
+          "id": "follow-up",
+          "label": "متابعة بعد التسليم"
+        },
+        {
+          "id": "ownership",
+          "label": "مسؤولية موثوقة"
+        }
+      ]
+    },
+    "services": {
+      "title": "الخدمات الأربع الرئيسية",
+      "summary": "حلول برمجية لأصحاب الأعمال والمشاريع الناشئة.",
+      "technologies": "التقنيات"
+    },
+    "process": {
+      "title": "مراحل العمل في وميض",
+      "summary": "أربع مراحل من الفكرة حتى إطلاق مشروعك ومتابعته."
+    },
+    "team": {
+      "title": "فريق وميض الهندسي",
+      "summary": "ثلاثة مطورين يعملون معك مباشرة."
+    },
+    "contact": {
+      "title": "لنبدأ مشروعك اليوم",
+      "summary": "أخبرنا بفكرتك لنناقش الوقت والتكلفة.",
+      "channels": "قنوات التواصل المباشر",
+      "promiseTitle": "وعد فريق وميض",
+      "promise": "نختبر ما نبنيه ونتابع معك بعد التسليم.",
+      "form": {
+        "services": "حدّد نوع مشروعك",
+        "name": "الاسم",
+        "contact": "رقم واتساب أو معرّف تيليجرام",
+        "idea": "نبذة عن فكرة المشروع",
+        "submit": "إرسال تفاصيل المشروع",
+        "sending": "جارٍ الإرسال",
+        "success": "استلمنا تفاصيل مشروعك.",
+        "invalid": "تحقّق من الحقول المحددة.",
+        "required": "هذا الحقل مطلوب.",
+        "selectService": "اختر خدمة واحدة على الأقل.",
+        "rateLimited": "انتظر قليلًا قبل المحاولة مجددًا.",
+        "error": "تعذّر تأكيد الإرسال. يمكنك إعادة المحاولة."
+      }
+    },
+    "footer": {
+      "intro": "استوديو وميض للبرمجيات",
+      "studio": "الاستوديو",
+      "channels": "القنوات الرسمية",
+      "availability": "جاهزية التشغيل",
+      "availabilityText": "تواصل معنا لمعرفة الموعد المتاح لمشروعك.",
+      "rights": "جميع الحقوق محفوظة."
+    }
+  },
+  "services": [
+    {
+      "id": "mobile",
+      "title": "تطبيقات الموبايل",
+      "summary": "تطبيقات تعمل على Android وiOS.",
+      "technologies": ["Flutter", "Firebase", "State Management"]
+    },
+    {
+      "id": "web",
+      "title": "أنظمة الويب المتكاملة",
+      "summary": "منصات ويب سريعة لإدارة أعمالك.",
+      "technologies": ["Laravel", "TypeScript", "Tailwind CSS"]
+    },
+    {
+      "id": "dashboard",
+      "title": "لوحات التحكم والإدارة",
+      "summary": "واجهات لإدارة المستخدمين ومتابعة التقارير.",
+      "technologies": ["Custom Dashboard", "REST API Integration", "Charts & Analytics"]
+    },
+    {
+      "id": "backend",
+      "title": "الباك إند والـ API",
+      "summary": "خدمات خلفية تربط التطبيقات والبيانات.",
+      "technologies": ["NestJS", "PostgreSQL", "Redis", "Docker"]
+    }
+  ],
+  "processSteps": [
+    {
+      "id": "discover",
+      "order": 1,
+      "title": "نفهم فكرتك",
+      "summary": "نحلل المتطلبات ونحدّد الأولويات."
+    },
+    {
+      "id": "design",
+      "order": 2,
+      "title": "نصمم",
+      "summary": "نصمم الواجهات وتجربة الاستخدام."
+    },
+    {
+      "id": "build",
+      "order": 3,
+      "title": "نبني ونبرمج",
+      "summary": "نطوّر النظام ونختبره."
+    },
+    {
+      "id": "launch",
+      "order": 4,
+      "title": "نسلّم ونتابع",
+      "summary": "نطلق المنتج ونتابع أداءه."
+    }
+  ],
+  "team": [
+    {
+      "id": "assem",
+      "name": "عاصم",
+      "role": "Full-Stack & Backend Architect",
+      "bio": "يتولى هندسة الباك إند والأنظمة السحابية.",
+      "skills": ["NestJS", "PostgreSQL", "Docker"]
+    },
+    {
+      "id": "sama",
+      "name": "سما",
+      "role": "UI/UX & Mobile Engineer",
+      "bio": "تصمّم تجربة المستخدم وتطوّر تطبيقات الموبايل.",
+      "skills": ["Flutter", "Figma", "Firebase"]
+    },
+    {
+      "id": "haidar",
+      "name": "حيدر",
+      "role": "Web & Systems Developer",
+      "bio": "يطوّر منصات الويب ولوحات التحكم.",
+      "skills": ["Laravel", "TypeScript", "REST API"]
+    }
+  ]
+}
