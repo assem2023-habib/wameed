@@ -1,0 +1,69 @@
+{
+  "locale": "en",
+  "title": "Software services",
+  "description": "Explore the deliverables for each service and how to work with the team.",
+  "details": [
+    {
+      "serviceId": "mobile",
+      "deliverables": [
+        "An app that runs on mobile devices",
+        "App store delivery"
+      ]
+    },
+    {
+      "serviceId": "web",
+      "deliverables": [
+        "A responsive web platform",
+        "Integration with existing systems"
+      ]
+    },
+    {
+      "serviceId": "dashboard",
+      "deliverables": [
+        "A user management dashboard",
+        "Exportable reports"
+      ]
+    },
+    {
+      "serviceId": "backend",
+      "deliverables": [
+        "A documented API",
+        "Deployment and monitoring setup"
+      ]
+    }
+  ],
+  "engagements": [
+    {
+      "id": "mvp",
+      "label": "MVP launch"
+    },
+    {
+      "id": "platform",
+      "label": "Full platform"
+    },
+    {
+      "id": "support",
+      "label": "Ongoing support"
+    }
+  ],
+  "quality": [
+    {
+      "id": "code",
+      "label": "Documented code"
+    },
+    {
+      "id": "security",
+      "label": "Secure defaults"
+    },
+    {
+      "id": "performance",
+      "label": "Performance testing"
+    },
+    {
+      "id": "support",
+      "label": "Post-launch support"
+    }
+  ],
+  "request": "Discuss this service",
+  "deliverables": "Deliverables"
+}

@@ -1,0 +1,95 @@
+{
+  "locale": "en",
+  "title": "Project portfolio",
+  "description": "Browse Wameed projects by category and explore their features.",
+  "filters": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile apps"
+    },
+    {
+      "id": "logistics",
+      "label": "Logistics and tracking"
+    },
+    {
+      "id": "offline",
+      "label": "Offline-first"
+    },
+    {
+      "id": "dashboard",
+      "label": "Dashboards"
+    }
+  ],
+  "empty": "No projects in this category.",
+  "similar": "Request a similar project",
+  "featuresHeading": "Project features",
+  "projects": [
+    {
+      "id": "shahrazed",
+      "category": "mobile",
+      "title": "Shahrazed",
+      "summary": "A mobile clothing store.",
+      "technologies": [
+        "Flutter"
+      ],
+      "features": [
+        {
+          "id": "storefront",
+          "title": "Browse the catalog",
+          "description": "The store displays clothing on mobile."
+        }
+      ]
+    },
+    {
+      "id": "jeeb",
+      "category": "logistics",
+      "title": "Jeeb",
+      "summary": "A platform for tracking deliveries.",
+      "technologies": [],
+      "features": [
+        {
+          "id": "delivery-tracking",
+          "title": "Track deliveries",
+          "description": "Tracking shows the delivery status."
+        }
+      ]
+    },
+    {
+      "id": "shift-pay",
+      "category": "offline",
+      "title": "Shift Pay",
+      "summary": "Manage shifts, payroll, and inventory offline.",
+      "technologies": [
+        "Flutter",
+        "SQLite"
+      ],
+      "features": [
+        {
+          "id": "offline-shifts",
+          "title": "Offline shift management",
+          "description": "Staff shifts can be managed even when the internet is unavailable."
+        }
+      ]
+    },
+    {
+      "id": "nexus-cloud-engine",
+      "category": "dashboard",
+      "title": "Nexus Cloud Engine",
+      "summary": "A unified systems monitoring dashboard.",
+      "technologies": [
+        "React"
+      ],
+      "features": [
+        {
+          "id": "monitoring",
+          "title": "System monitoring",
+          "description": "The dashboard brings system indicators together."
+        }
+      ]
+    }
+  ]
+}

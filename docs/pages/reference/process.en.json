@@ -1,0 +1,57 @@
+{
+  "locale": "en",
+  "title": "Our delivery process",
+  "description": "From discovery through delivery and support.",
+  "details": [
+    {
+      "stepId": "discover",
+      "activity": "Clarify goals and prioritize needs.",
+      "deliverables": [
+        "Requirements brief and proposed timeline"
+      ]
+    },
+    {
+      "stepId": "design",
+      "activity": "Review the user journey together.",
+      "deliverables": [
+        "An approved interactive prototype"
+      ]
+    },
+    {
+      "stepId": "build",
+      "activity": "Build iteratively and demonstrate progress.",
+      "deliverables": [
+        "A preview build and test reports"
+      ]
+    },
+    {
+      "stepId": "launch",
+      "activity": "Review the release and hand over sources.",
+      "deliverables": [
+        "Operations and handover guide"
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "room",
+      "label": "Project room"
+    },
+    {
+      "id": "tasks",
+      "label": "Task board"
+    },
+    {
+      "id": "preview",
+      "label": "Live preview"
+    }
+  ],
+  "comparison": [
+    {
+      "criterion": "Communication",
+      "usual": "Via an intermediary",
+      "wameed": "Directly with the project engineer"
+    }
+  ],
+  "start": "Discuss your requirements"
+}

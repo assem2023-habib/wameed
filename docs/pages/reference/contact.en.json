@@ -1,0 +1,73 @@
+{
+  "locale": "en",
+  "title": "Start your project",
+  "description": "Choose services, budget and timing, then review your brief.",
+  "fields": {
+    "email": "Work email",
+    "phone": "WhatsApp number",
+    "budget": "Estimated budget",
+    "timeline": "Target timeline"
+  },
+  "budgets": [
+    {
+      "id": "mvp",
+      "label": "USD 4,000–7,000"
+    },
+    {
+      "id": "platform",
+      "label": "USD 7,000–15,000"
+    },
+    {
+      "id": "enterprise",
+      "label": "USD 15,000–30,000+"
+    },
+    {
+      "id": "discuss",
+      "label": "To be discussed"
+    }
+  ],
+  "timelines": [
+    {
+      "id": "fast",
+      "label": "3–5 weeks"
+    },
+    {
+      "id": "standard",
+      "label": "6–10 weeks"
+    },
+    {
+      "id": "phased",
+      "label": "Over three months"
+    },
+    {
+      "id": "flexible",
+      "label": "Flexible"
+    }
+  ],
+  "interests": [
+    {
+      "id": "payments",
+      "label": "Payments"
+    },
+    {
+      "id": "maps",
+      "label": "Maps and navigation"
+    },
+    {
+      "id": "ai",
+      "label": "AI integration"
+    },
+    {
+      "id": "chat",
+      "label": "Chat and notifications"
+    },
+    {
+      "id": "rbac",
+      "label": "Access control"
+    }
+  ],
+  "summary": "Project brief",
+  "copy": "Copy brief",
+  "copied": "Brief copied.",
+  "copyFailed": "Copy failed. You can select the brief text."
+}

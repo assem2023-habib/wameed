@@ -1,0 +1,49 @@
+{
+  "locale": "en",
+  "title": "Our team and how we work",
+  "description": "Meet the engineers and learn how they contribute to your project.",
+  "profiles": [
+    {
+      "memberId": "assem",
+      "responsibilities": [
+        "Backend architecture and systems integration"
+      ]
+    },
+    {
+      "memberId": "sama",
+      "responsibilities": [
+        "User experience and mobile apps"
+      ]
+    },
+    {
+      "memberId": "haidar",
+      "responsibilities": [
+        "Web platforms and admin dashboards"
+      ]
+    }
+  ],
+  "charterValueIds": [
+    "professional",
+    "design",
+    "delivery",
+    "quality",
+    "price",
+    "follow-up",
+    "ownership"
+  ],
+  "commitments": [
+    {
+      "id": "direct",
+      "label": "Direct contact with engineers"
+    },
+    {
+      "id": "channel",
+      "label": "A dedicated project channel"
+    },
+    {
+      "id": "handover",
+      "label": "Source and repository handover"
+    }
+  ],
+  "processLink": "Explore the process"
+}
