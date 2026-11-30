@@ -1,0 +1,95 @@
+{
+  "locale": "ar",
+  "title": "معرض الأعمال والمشاريع",
+  "description": "تصفّح مشاريع وميض حسب المجال واكتشف ميزاتها.",
+  "filters": [
+    {
+      "id": "all",
+      "label": "الكل"
+    },
+    {
+      "id": "mobile",
+      "label": "تطبيقات هاتف"
+    },
+    {
+      "id": "logistics",
+      "label": "لوجستيات وتتبع"
+    },
+    {
+      "id": "offline",
+      "label": "بدون إنترنت"
+    },
+    {
+      "id": "dashboard",
+      "label": "لوحات تحكم"
+    }
+  ],
+  "empty": "لا توجد مشاريع في هذا التصنيف.",
+  "similar": "اطلب مشروعًا مشابهًا",
+  "featuresHeading": "ميزات المشروع",
+  "projects": [
+    {
+      "id": "shahrazed",
+      "category": "mobile",
+      "title": "شهرزاد",
+      "summary": "متجر ملابس على الهاتف.",
+      "technologies": [
+        "Flutter"
+      ],
+      "features": [
+        {
+          "id": "storefront",
+          "title": "تصفّح الملابس",
+          "description": "يعرض المتجر منتجات الملابس على الهاتف."
+        }
+      ]
+    },
+    {
+      "id": "jeeb",
+      "category": "logistics",
+      "title": "جيب",
+      "summary": "منصة لتتبّع عمليات التوصيل.",
+      "technologies": [],
+      "features": [
+        {
+          "id": "delivery-tracking",
+          "title": "تتبّع التوصيل",
+          "description": "يساعد التتبع على متابعة حالة التوصيل."
+        }
+      ]
+    },
+    {
+      "id": "shift-pay",
+      "category": "offline",
+      "title": "شفت باي",
+      "summary": "إدارة النوبات والرواتب والمخزون دون اتصال.",
+      "technologies": [
+        "Flutter",
+        "SQLite"
+      ],
+      "features": [
+        {
+          "id": "offline-shifts",
+          "title": "إدارة النوبات دون اتصال",
+          "description": "يمكن إدارة نوبات الموظفين حتى عند انقطاع الإنترنت."
+        }
+      ]
+    },
+    {
+      "id": "nexus-cloud-engine",
+      "category": "dashboard",
+      "title": "بوابة التحكم السحابية",
+      "summary": "لوحة موحدة لمراقبة الأنظمة.",
+      "technologies": [
+        "React"
+      ],
+      "features": [
+        {
+          "id": "monitoring",
+          "title": "مراقبة الأنظمة",
+          "description": "تجمع اللوحة مؤشرات الأنظمة في مكان واحد."
+        }
+      ]
+    }
+  ]
+}

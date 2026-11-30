@@ -1,0 +1,69 @@
+{
+  "locale": "ar",
+  "title": "الخدمات والحلول البرمجية",
+  "description": "استكشف ما نسلّمه في كل خدمة ونماذج العمل مع الفريق.",
+  "details": [
+    {
+      "serviceId": "mobile",
+      "deliverables": [
+        "تطبيق يعمل على الهاتف",
+        "النشر في متاجر التطبيقات"
+      ]
+    },
+    {
+      "serviceId": "web",
+      "deliverables": [
+        "منصة ويب متجاوبة",
+        "تكامل مع الأنظمة القائمة"
+      ]
+    },
+    {
+      "serviceId": "dashboard",
+      "deliverables": [
+        "لوحة إدارة مستخدمين",
+        "تقارير قابلة للتصدير"
+      ]
+    },
+    {
+      "serviceId": "backend",
+      "deliverables": [
+        "واجهة API موثّقة",
+        "إعداد تشغيل ومراقبة"
+      ]
+    }
+  ],
+  "engagements": [
+    {
+      "id": "mvp",
+      "label": "إطلاق النموذج الأولي"
+    },
+    {
+      "id": "platform",
+      "label": "بناء منصة متكاملة"
+    },
+    {
+      "id": "support",
+      "label": "دعم وشراكة تقنية"
+    }
+  ],
+  "quality": [
+    {
+      "id": "code",
+      "label": "كود موثّق"
+    },
+    {
+      "id": "security",
+      "label": "أمان افتراضي"
+    },
+    {
+      "id": "performance",
+      "label": "اختبارات أداء"
+    },
+    {
+      "id": "support",
+      "label": "متابعة بعد التسليم"
+    }
+  ],
+  "request": "ناقش هذه الخدمة",
+  "deliverables": "نطاق التسليم"
+}

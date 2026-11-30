@@ -1,0 +1,49 @@
+{
+  "locale": "ar",
+  "title": "الفريق وخطوات العمل",
+  "description": "تعرّف على أعضاء الفريق ودور كل منهم في مشروعك.",
+  "profiles": [
+    {
+      "memberId": "assem",
+      "responsibilities": [
+        "معمارية الخادم وربط الأنظمة"
+      ]
+    },
+    {
+      "memberId": "sama",
+      "responsibilities": [
+        "تجربة الاستخدام وتطبيقات الموبايل"
+      ]
+    },
+    {
+      "memberId": "haidar",
+      "responsibilities": [
+        "منصات الويب ولوحات الإدارة"
+      ]
+    }
+  ],
+  "charterValueIds": [
+    "professional",
+    "design",
+    "delivery",
+    "quality",
+    "price",
+    "follow-up",
+    "ownership"
+  ],
+  "commitments": [
+    {
+      "id": "direct",
+      "label": "تواصل مباشر مع المهندسين"
+    },
+    {
+      "id": "channel",
+      "label": "قناة مخصّصة للمشروع"
+    },
+    {
+      "id": "handover",
+      "label": "تسليم الشيفرة والمستودعات"
+    }
+  ],
+  "processLink": "تفاصيل مراحل العمل"
+}

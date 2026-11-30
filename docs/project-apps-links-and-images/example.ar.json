@@ -1,0 +1,109 @@
+{
+  "id": "sample-store",
+  "category": "mobile",
+  "title": "متجر توضيحي",
+  "summary": "مثال لمشروع واحد بتطبيق تسوّق ولوحة إدارة.",
+  "technologies": [],
+  "features": [],
+  "links": [
+    {
+      "id": "site",
+      "kind": "website",
+      "label": "موقع المشروع",
+      "href": "https://example.com/sample-store"
+    },
+    {
+      "id": "source",
+      "kind": "repository",
+      "label": "مستودع المشروع",
+      "href": "https://example.com/repos/sample-store"
+    }
+  ],
+  "cover": {
+    "id": "cover",
+    "alt": "تطبيق المتجر ولوحة الإدارة جنبًا إلى جنب",
+    "sources": {
+      "default": "/images/projects/sample-store/cover.webp",
+      "light": "/images/projects/sample-store/cover-light.webp",
+      "dark": "/images/projects/sample-store/cover-dark.webp"
+    }
+  },
+  "gallery": [
+    {
+      "id": "journey",
+      "alt": "مسار الطلب من تطبيق العميل إلى لوحة الإدارة",
+      "sources": {
+        "default": "/images/projects/sample-store/order-flow.webp"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "id": "shopper",
+      "audience": "customer",
+      "name": "تطبيق العملاء",
+      "summary": "تصفّح المنتجات ومتابعة الطلب.",
+      "links": [
+        {
+          "id": "android",
+          "kind": "google-play",
+          "label": "تطبيق العملاء على Google Play",
+          "href": "https://example.com/stores/google-play/shopper"
+        },
+        {
+          "id": "ios",
+          "kind": "app-store",
+          "label": "تطبيق العملاء على App Store",
+          "href": "https://example.com/stores/app-store/shopper"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "catalog",
+          "alt": "شبكة المنتجات في تطبيق العملاء",
+          "sources": {
+            "default": "/images/projects/sample-store/shopper/catalog.webp"
+          }
+        },
+        {
+          "id": "checkout",
+          "alt": "شاشة تأكيد الطلب في تطبيق العملاء",
+          "sources": {
+            "light": "/images/projects/sample-store/shopper/checkout-light.webp",
+            "dark": "/images/projects/sample-store/shopper/checkout-dark.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "back-office",
+      "audience": "admin",
+      "name": "لوحة الإدارة",
+      "summary": "فرز الطلبات ومراجعتها.",
+      "links": [
+        {
+          "id": "demo",
+          "kind": "demo",
+          "label": "معاينة لوحة الإدارة",
+          "href": "https://example.com/demos/back-office"
+        },
+        {
+          "id": "source",
+          "kind": "repository",
+          "label": "مستودع لوحة الإدارة",
+          "href": "https://example.com/repos/back-office"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "orders",
+          "alt": "جدول الطلبات داخل لوحة الإدارة",
+          "caption": "لقطة متاحة للوضع الداكن.",
+          "sources": {
+            "dark": "/images/projects/sample-store/admin/orders-dark.webp"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "locale": "en",
+  "notFound": {
+    "title": "Page not found",
+    "body": "Return to the home page to explore Wameed.",
+    "action": "Back to home"
+  },
+  "internalError": {
+    "title": "Something went wrong",
+    "body": "You can try again shortly.",
+    "action": "Try again"
+  },
+  "offline": "You are offline.",
+  "loading": "Loading",
+  "variants": [
+    {
+      "id": "success",
+      "label": "Success"
+    },
+    {
+      "id": "warning",
+      "label": "Warning"
+    },
+    {
+      "id": "error",
+      "label": "Error"
+    },
+    {
+      "id": "info",
+      "label": "Information"
+    }
+  ],
+  "dismiss": "Dismiss notification"
+}

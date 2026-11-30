@@ -1,0 +1,109 @@
+{
+  "id": "sample-store",
+  "category": "mobile",
+  "title": "Example store",
+  "summary": "One portfolio project with a shopping app and an admin dashboard.",
+  "technologies": [],
+  "features": [],
+  "links": [
+    {
+      "id": "site",
+      "kind": "website",
+      "label": "Project website",
+      "href": "https://example.com/sample-store"
+    },
+    {
+      "id": "source",
+      "kind": "repository",
+      "label": "Project repository",
+      "href": "https://example.com/repos/sample-store"
+    }
+  ],
+  "cover": {
+    "id": "cover",
+    "alt": "Shopping app and admin dashboard side by side",
+    "sources": {
+      "default": "/images/projects/sample-store/cover.webp",
+      "light": "/images/projects/sample-store/cover-light.webp",
+      "dark": "/images/projects/sample-store/cover-dark.webp"
+    }
+  },
+  "gallery": [
+    {
+      "id": "journey",
+      "alt": "Order flow from the customer app to the admin dashboard",
+      "sources": {
+        "default": "/images/projects/sample-store/order-flow.webp"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "id": "shopper",
+      "audience": "customer",
+      "name": "Customer app",
+      "summary": "Browse products and track an order.",
+      "links": [
+        {
+          "id": "android",
+          "kind": "google-play",
+          "label": "Customer app on Google Play",
+          "href": "https://example.com/stores/google-play/shopper"
+        },
+        {
+          "id": "ios",
+          "kind": "app-store",
+          "label": "Customer app on the App Store",
+          "href": "https://example.com/stores/app-store/shopper"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "catalog",
+          "alt": "Product grid in the customer app",
+          "sources": {
+            "default": "/images/projects/sample-store/shopper/catalog.webp"
+          }
+        },
+        {
+          "id": "checkout",
+          "alt": "Order confirmation screen in the customer app",
+          "sources": {
+            "light": "/images/projects/sample-store/shopper/checkout-light.webp",
+            "dark": "/images/projects/sample-store/shopper/checkout-dark.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "back-office",
+      "audience": "admin",
+      "name": "Admin dashboard",
+      "summary": "Sort and review orders.",
+      "links": [
+        {
+          "id": "demo",
+          "kind": "demo",
+          "label": "Preview the admin dashboard",
+          "href": "https://example.com/demos/back-office"
+        },
+        {
+          "id": "source",
+          "kind": "repository",
+          "label": "Admin dashboard repository",
+          "href": "https://example.com/repos/back-office"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "orders",
+          "alt": "Orders table in the admin dashboard",
+          "caption": "Screenshot available in dark mode.",
+          "sources": {
+            "dark": "/images/projects/sample-store/admin/orders-dark.webp"
+          }
+        }
+      ]
+    }
+  ]
+}
