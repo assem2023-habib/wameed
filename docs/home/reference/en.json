@@ -1,0 +1,217 @@
+{
+  "locale": "en",
+  "meta": {
+    "title": "Wameed | Mobile apps and web systems",
+    "description": "Explore Wameed’s services, team and process, and tell us about your project."
+  },
+  "site": {
+    "name": "Wameed",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "projects": "Our work",
+      "process": "Process",
+      "team": "Team",
+      "contact": "Contact"
+    },
+    "controls": {
+      "menu": "Menu",
+      "skip": "Skip to content",
+      "language": "العربية",
+      "light": "Light mode",
+      "dark": "Dark mode"
+    },
+    "channels": {
+      "whatsapp": "Chat on WhatsApp",
+      "telegram": "Contact us on Telegram",
+      "email": "Email",
+      "github": "GitHub"
+    }
+  },
+  "home": {
+    "hero": {
+      "lead": "We turn your idea into an app",
+      "accent": "built for speed and quality",
+      "summary": "We design and build mobile apps, web systems and dashboards, and support you after launch.",
+      "primary": "Start your project",
+      "secondary": "Explore our services",
+      "metrics": [
+        {
+          "id": "team-size",
+          "label": "Engineering team",
+          "value": "3 developers",
+          "note": "Dedicated project work"
+        },
+        {
+          "id": "delivery",
+          "label": "Average delivery",
+          "value": "14–30 days",
+          "note": "From idea to launch"
+        },
+        {
+          "id": "performance",
+          "label": "Compatibility and performance",
+          "value": "99.9%",
+          "note": "Stability standards"
+        },
+        {
+          "id": "support",
+          "label": "Ongoing support",
+          "value": "30+ days",
+          "note": "Post-launch support"
+        }
+      ]
+    },
+    "values": {
+      "title": "Our engineering values",
+      "summary": "The principles we follow on every project.",
+      "items": [
+        {
+          "id": "professional",
+          "label": "Professionalism"
+        },
+        {
+          "id": "design",
+          "label": "Modern design"
+        },
+        {
+          "id": "delivery",
+          "label": "Timely delivery"
+        },
+        {
+          "id": "quality",
+          "label": "Quality"
+        },
+        {
+          "id": "price",
+          "label": "Fair pricing"
+        },
+        {
+          "id": "follow-up",
+          "label": "Post-launch support"
+        },
+        {
+          "id": "ownership",
+          "label": "Accountability"
+        }
+      ]
+    },
+    "services": {
+      "title": "Our four services",
+      "summary": "Software for small businesses and startups.",
+      "technologies": "Technologies"
+    },
+    "process": {
+      "title": "How we work",
+      "summary": "Four stages from your idea to launch and support."
+    },
+    "team": {
+      "title": "The Wameed team",
+      "summary": "Three engineers working directly with you."
+    },
+    "contact": {
+      "title": "Let’s start your project",
+      "summary": "Tell us about your idea so we can discuss timing and cost.",
+      "channels": "Contact channels",
+      "promiseTitle": "Our commitment",
+      "promise": "We test what we build and support you after delivery.",
+      "form": {
+        "services": "Choose your project type",
+        "name": "Name",
+        "contact": "WhatsApp number or Telegram handle",
+        "idea": "Tell us about your project",
+        "submit": "Send project details",
+        "sending": "Sending",
+        "success": "We received your project details.",
+        "invalid": "Check the highlighted fields.",
+        "required": "This field is required.",
+        "selectService": "Choose at least one service.",
+        "rateLimited": "Please wait before trying again.",
+        "error": "We could not confirm delivery. You can try again."
+      }
+    },
+    "footer": {
+      "intro": "Wameed software studio",
+      "studio": "Studio",
+      "channels": "Official channels",
+      "availability": "Availability",
+      "availabilityText": "Contact us about availability for your project.",
+      "rights": "All rights reserved."
+    }
+  },
+  "services": [
+    {
+      "id": "mobile",
+      "title": "Mobile apps",
+      "summary": "Apps for Android and iOS.",
+      "technologies": ["Flutter", "Firebase", "State Management"]
+    },
+    {
+      "id": "web",
+      "title": "Web platforms",
+      "summary": "Responsive web platforms for business operations.",
+      "technologies": ["Laravel", "TypeScript", "Tailwind CSS"]
+    },
+    {
+      "id": "dashboard",
+      "title": "Admin dashboards",
+      "summary": "Dashboards for managing users and reports.",
+      "technologies": ["Custom Dashboard", "REST API Integration", "Charts & Analytics"]
+    },
+    {
+      "id": "backend",
+      "title": "Backend and APIs",
+      "summary": "Backend services connecting apps and data.",
+      "technologies": ["NestJS", "PostgreSQL", "Redis", "Docker"]
+    }
+  ],
+  "processSteps": [
+    {
+      "id": "discover",
+      "order": 1,
+      "title": "Understand your idea",
+      "summary": "We clarify requirements and priorities."
+    },
+    {
+      "id": "design",
+      "order": 2,
+      "title": "Design",
+      "summary": "We design the interface and user experience."
+    },
+    {
+      "id": "build",
+      "order": 3,
+      "title": "Build",
+      "summary": "We build and test the system."
+    },
+    {
+      "id": "launch",
+      "order": 4,
+      "title": "Launch and support",
+      "summary": "We launch the product and monitor its performance."
+    }
+  ],
+  "team": [
+    {
+      "id": "assem",
+      "name": "Assem",
+      "role": "Full-Stack & Backend Architect",
+      "bio": "Designs backend and cloud systems.",
+      "skills": ["NestJS", "PostgreSQL", "Docker"]
+    },
+    {
+      "id": "sama",
+      "name": "Sama",
+      "role": "UI/UX & Mobile Engineer",
+      "bio": "Designs user experiences and builds mobile apps.",
+      "skills": ["Flutter", "Figma", "Firebase"]
+    },
+    {
+      "id": "haidar",
+      "name": "Haidar",
+      "role": "Web & Systems Developer",
+      "bio": "Builds web platforms and dashboards.",
+      "skills": ["Laravel", "TypeScript", "REST API"]
+    }
+  ]
+}
