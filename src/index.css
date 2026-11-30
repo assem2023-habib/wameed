@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-night: #0a1128;
+  --color-royal: #13235b;
+  --color-neon: #00d4ff;
+  --color-snow: #f4f7ff;
+  --color-mist: #8a94b8;
+  --color-rule: #1b2c6b;
+
+  --font-arabic: "Cairo Variable", "Cairo", "Tahoma", sans-serif;
+  --font-display: "Archivo Black", "Arial Black", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+
+  --radius-brand: 0.375rem;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-night);
+    color: var(--color-snow);
+    font-family: var(--font-arabic);
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--color-neon) 28%, transparent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-neon);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+/* خطوط المتاهة التقنية المستخرجة من الشعار */
+@utility maze-backdrop {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='420' viewBox='0 0 520 420' fill='none' stroke='%2313235B' stroke-width='3' stroke-linejoin='round'%3E%3Cpath d='M0 40H60V70H120'/%3E%3Cpath d='M300 20H380V60H440'/%3E%3Cpath d='M520 140H470V190H420V160H390'/%3E%3Cpath d='M0 260H50V230H100'/%3E%3Cpath d='M180 400H230V360H300'/%3E%3Cpath d='M520 330H470V300H430V340H400'/%3E%3Cpath d='M20 130V180'/%3E%3C/svg%3E");
+}
