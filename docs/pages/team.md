@@ -17,7 +17,7 @@
 
 ## المحتوى ومسؤوليات الملفات
 
-- `profiles[].memberId` يوسّع `team[]` في الرئيسية بمسؤوليات العضو. `charterValueIds` تشير إلى معرّفات `home.values.items`. تُجمع المراحل من `processSteps` نفسها.
+- `profiles[].memberId` يوسّع `team[]` في الرئيسية بمسؤوليات العضو. `charterValueIds` تشير إلى معرّفات `home.values.items`. تُجمع المراحل من `processSteps` نفسها. كما تُشتق مشاريع كل عضو (المشتركة والشخصية) عكسيًا من `projects[].memberIds` و`scope` وفق [عقد توسعة المشروع](../project-apps-links-and-images/README.md).
 - `TeamPage.tsx` يستقبل البيانات المجمّعة، و`MemberProfile.tsx` يعرض الدور والنبذة والمسؤوليات، و`TeamCharter.tsx` يركّب القيم والالتزامات. اقتبس شارات المهارات والتخطيط من الرئيسية.
 
 ## تسلسل التنفيذ

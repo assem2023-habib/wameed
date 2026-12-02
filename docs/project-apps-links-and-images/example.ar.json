@@ -1,6 +1,8 @@
 {
   "id": "sample-store",
   "category": "mobile",
+  "scope": "team",
+  "memberIds": ["assem", "sama", "haidar"],
   "title": "متجر توضيحي",
   "summary": "مثال لمشروع واحد بتطبيق تسوّق ولوحة إدارة.",
   "technologies": [],

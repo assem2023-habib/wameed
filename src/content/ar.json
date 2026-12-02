@@ -1,0 +1,1809 @@
+{
+  "locale": "ar",
+  "meta": {
+    "title": "وميض | تطبيقات الموبايل وأنظمة الويب",
+    "description": "تعرّف على خدمات وميض وفريقه ومراحل العمل، وأرسل تفاصيل مشروعك."
+  },
+  "site": {
+    "name": "وميض",
+    "channelLinks": {
+      "whatsapp": "https://wa.me/AssemHb2026",
+      "telegram": "https://t.me/EngAssem2026"
+    },
+    "nav": {
+      "home": "الرئيسية",
+      "services": "الخدمات",
+      "projects": "أعمالنا",
+      "process": "خطوات العمل",
+      "team": "الفريق",
+      "demo": "demo",
+      "contact": "تواصل معنا"
+    },
+    "controls": {
+      "menu": "القائمة",
+      "skip": "انتقل إلى المحتوى",
+      "language": "English",
+      "light": "الوضع الفاتح",
+      "dark": "الوضع الداكن"
+    },
+    "channels": {
+      "whatsapp": "محادثة واتساب مباشرة",
+      "telegram": "التواصل عبر تيليجرام",
+      "email": "البريد الإلكتروني",
+      "github": "GitHub"
+    }
+  },
+  "home": {
+    "hero": {
+      "lead": "نحوّل فكرتك إلى تطبيق يعمل",
+      "accent": "بسرعة وبجودة",
+      "summary": "نصمم ونبني تطبيقات الموبايل وأنظمة الويب ولوحات التحكم، ونتابع معك بعد التسليم.",
+      "primary": "ابدأ مشروعك",
+      "secondary": "شاهد خدماتنا",
+      "metrics": [
+        {
+          "id": "team-size",
+          "label": "فريق تقني متكامل",
+          "value": "3 مطورين",
+          "note": "تركيز كامل على كل مشروع"
+        },
+        {
+          "id": "delivery",
+          "label": "متوسط زمن التسليم",
+          "value": "14–30 يومًا",
+          "note": "من الفكرة إلى الإطلاق"
+        },
+        {
+          "id": "performance",
+          "label": "التوافق والأداء",
+          "value": "99.9%",
+          "note": "معايير الاستقرار"
+        },
+        {
+          "id": "support",
+          "label": "الدعم المستمر",
+          "value": "+30 يومًا",
+          "note": "متابعة بعد الإطلاق"
+        }
+      ]
+    },
+    "values": {
+      "title": "قيم وميض التقنية",
+      "summary": "مبادئ نعتمد عليها في كل مشروع.",
+      "items": [
+        {
+          "id": "professional",
+          "label": "احترافية كاملة"
+        },
+        {
+          "id": "design",
+          "label": "تصميم عصري"
+        },
+        {
+          "id": "delivery",
+          "label": "سرعة في التسليم"
+        },
+        {
+          "id": "quality",
+          "label": "جودة عالية"
+        },
+        {
+          "id": "price",
+          "label": "سعر مدروس"
+        },
+        {
+          "id": "follow-up",
+          "label": "متابعة بعد التسليم"
+        },
+        {
+          "id": "ownership",
+          "label": "مسؤولية موثوقة"
+        }
+      ]
+    },
+    "services": {
+      "title": "الخدمات الأربع الرئيسية",
+      "summary": "حلول برمجية لأصحاب الأعمال والمشاريع الناشئة.",
+      "technologies": "التقنيات"
+    },
+    "process": {
+      "title": "مراحل العمل في وميض",
+      "summary": "أربع مراحل من الفكرة حتى إطلاق مشروعك ومتابعته."
+    },
+    "team": {
+      "title": "فريق وميض الهندسي",
+      "summary": "ثلاثة مطورين يعملون معك مباشرة."
+    },
+    "contact": {
+      "title": "لنبدأ مشروعك اليوم",
+      "summary": "أخبرنا بفكرتك لنناقش الوقت والتكلفة.",
+      "channels": "قنوات التواصل المباشر",
+      "promiseTitle": "وعد فريق وميض",
+      "promise": "نختبر ما نبنيه ونتابع معك بعد التسليم.",
+      "form": {
+        "services": "حدّد نوع مشروعك",
+        "name": "الاسم",
+        "contact": "رقم واتساب أو معرّف تيليجرام",
+        "idea": "نبذة عن فكرة المشروع",
+        "submit": "إرسال تفاصيل المشروع",
+        "sending": "جارٍ الإرسال",
+        "success": "استلمنا تفاصيل مشروعك.",
+        "invalid": "تحقّق من الحقول المحددة.",
+        "required": "هذا الحقل مطلوب.",
+        "selectService": "اختر خدمة واحدة على الأقل.",
+        "rateLimited": "انتظر قليلًا قبل المحاولة مجددًا.",
+        "error": "تعذّر تأكيد الإرسال. يمكنك إعادة المحاولة."
+      }
+    },
+    "footer": {
+      "intro": "استوديو وميض للبرمجيات",
+      "studio": "الاستوديو",
+      "channels": "القنوات الرسمية",
+      "availability": "جاهزية التشغيل",
+      "availabilityText": "تواصل معنا لمعرفة الموعد المتاح لمشروعك.",
+      "rights": "جميع الحقوق محفوظة."
+    }
+  },
+  "services": [
+    {
+      "id": "mobile",
+      "title": "تطبيقات الموبايل",
+      "summary": "تطبيقات تعمل على Android وiOS.",
+      "technologies": [
+        "Flutter",
+        "Firebase",
+        "State Management"
+      ]
+    },
+    {
+      "id": "web",
+      "title": "أنظمة الويب المتكاملة",
+      "summary": "منصات ويب سريعة لإدارة أعمالك.",
+      "technologies": [
+        "Laravel",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": "dashboard",
+      "title": "لوحات التحكم والإدارة",
+      "summary": "واجهات لإدارة المستخدمين ومتابعة التقارير.",
+      "technologies": [
+        "Custom Dashboard",
+        "REST API Integration",
+        "Charts & Analytics"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "الباك إند والـ API",
+      "summary": "خدمات خلفية تربط التطبيقات والبيانات.",
+      "technologies": [
+        "NestJS",
+        "PostgreSQL",
+        "Redis",
+        "Docker"
+      ]
+    }
+  ],
+  "processSteps": [
+    {
+      "id": "discover",
+      "order": 1,
+      "title": "نفهم فكرتك",
+      "summary": "نحلل المتطلبات ونحدّد الأولويات."
+    },
+    {
+      "id": "design",
+      "order": 2,
+      "title": "نصمم",
+      "summary": "نصمم الواجهات وتجربة الاستخدام."
+    },
+    {
+      "id": "build",
+      "order": 3,
+      "title": "نبني ونبرمج",
+      "summary": "نطوّر النظام ونختبره."
+    },
+    {
+      "id": "launch",
+      "order": 4,
+      "title": "نسلّم ونتابع",
+      "summary": "نطلق المنتج ونتابع أداءه."
+    }
+  ],
+  "team": [
+    {
+      "id": "assem",
+      "name": "عاصم",
+      "role": "Full-Stack & Backend Architect",
+      "bio": "يتولى هندسة الباك إند والأنظمة السحابية.",
+      "skills": [
+        "NestJS",
+        "PostgreSQL",
+        "Docker"
+      ]
+    },
+    {
+      "id": "sama",
+      "name": "سما",
+      "role": "UI/UX & Mobile Engineer",
+      "bio": "تصمّم تجربة المستخدم وتطوّر تطبيقات الموبايل.",
+      "skills": [
+        "Flutter",
+        "Figma",
+        "Firebase"
+      ]
+    },
+    {
+      "id": "haidar",
+      "name": "حيدر",
+      "role": "Web & Systems Developer",
+      "bio": "يطوّر منصات الويب ولوحات التحكم.",
+      "skills": [
+        "Laravel",
+        "TypeScript",
+        "REST API"
+      ]
+    }
+  ],
+  "pages": {
+    "services": {
+      "eyebrow": "// ARCHITECTURAL CAPABILITIES & SERVICES",
+      "title": "خدمات هندسية دقيقة من الفكرة إلى خوادم الإنتاج",
+      "summary": "نحن في وميض نبني منظومات برمجية صلبة وهندسة تطبيقات سحابية ومحمولة عالية التجاوب. نصمم كل سطر برمجي ومسار بيانات ليتحمل الضغط التشغيلي المتسارع ويمنح مشروعك ميزة تنافسية حاسمة.",
+      "sla": [
+        {
+          "id": "latency",
+          "value": "< 85ms",
+          "label": "استجابة P95",
+          "tone": "accent"
+        },
+        {
+          "id": "quality",
+          "value": "100%",
+          "label": "كود موثق وسليم",
+          "tone": "ink"
+        },
+        {
+          "id": "warranty",
+          "value": "30+ يوماً",
+          "label": "ضمان ومتابعة حية",
+          "tone": "accent"
+        }
+      ],
+      "cards": {
+        "eyebrow": "// CORE SPECIFICATIONS",
+        "title": "الخدمات الأربع المعمارية المعتمدة",
+        "note": "بمعايير الكود النظيف والبنية الموزعة",
+        "deliverables": "نطاق التسليم الهندسي:",
+        "technologies": "التقنيات:"
+      },
+      "serviceCards": [
+        {
+          "serviceId": "mobile",
+          "module": "SERVICE_MODULE_01",
+          "tag": "CROSS-PLATFORM",
+          "title": "تطبيقات الموبايل المتقدمة",
+          "summary": "تطوير تطبيقات Android و iOS بقاعدة كود موحدة فائقة الكفاءة. نعتمد نهج التخزين والتشغيل دون اتصال بالإنترنت (Offline-First) مع واجهات تفاعلية نقية تعمل بمعدل 60 إطاراً في الثانية.",
+          "deliverables": [
+            "واجهات سلسة وتصميم مخصص UX/UI",
+            "نظام إشعارات فورية متقدم (FCM)",
+            "ربط بوابات الدفع الإلكتروني وتأمين المعاملات",
+            "إيداع ونشر كامل على App Store و Google Play"
+          ],
+          "technologies": [
+            "Flutter",
+            "Dart",
+            "Firebase",
+            "SQLite / Hive",
+            "WebSockets"
+          ]
+        },
+        {
+          "serviceId": "web",
+          "module": "SERVICE_MODULE_02",
+          "tag": "RTL FIRST",
+          "title": "أنظمة الويب والمنصات السحابية",
+          "summary": "مواقع ومتاجر ومنصات اشتراكات (SaaS) مبنية بأحدث معايير الأداء والسرعة، بتوافق عضوي كامل مع واجهات اللغة العربية من اليمين إلى اليسار وتصنيف متقدم في محركات البحث SEO.",
+          "deliverables": [
+            "واجهات تفاعلية مذهلة بتجربة SPA/SSR",
+            "معالجة لحظية للبيانات وتحديثات فورية",
+            "تكامل متين مع بوابات الدفع والفواتير",
+            "حماية البيانات وتأمين مصادقة الدخول JWT/OAuth"
+          ],
+          "technologies": [
+            "Laravel",
+            "TypeScript",
+            "React / Next.js",
+            "Tailwind CSS",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "serviceId": "dashboard",
+          "module": "SERVICE_MODULE_03",
+          "tag": "RBAC SECURITY",
+          "title": "لوحات التحكم وإدارة العمليات",
+          "summary": "لوحات مركزية فائقة الدقة للتحكم بالطلبات، الموظفين، المخزون، والتقارير المالية المعقدة. مهيأة لتحمل ضغط العمل اليومي الكثيف وصلاحيات وصول صارمة ومتعددة الطبقات.",
+          "deliverables": [
+            "لوحات بيانات حية ورسوم بيانية ديناميكية",
+            "تصدير التقارير المباشرة بتنسيقات Excel / PDF",
+            "إدارة أدوار وصلاحيات الموظفين بدقة (RBAC)",
+            "أتمتة خطوط سير الإجراءات وتتبع التدقيق (Audit Logs)"
+          ],
+          "technologies": [
+            "Custom UI Components",
+            "RESTful APIs",
+            "Chart.js",
+            "Role Matrix System"
+          ]
+        },
+        {
+          "serviceId": "backend",
+          "module": "SERVICE_MODULE_04",
+          "tag": "HIGH-THROUGHPUT",
+          "title": "الباك إند وهندسة الـ APIs السحابية",
+          "summary": "معمارية خوادم حديثة وقواعد بيانات قوية مصممة لاستيعاب مئات الآلاف من الطلبات المتزامنة (Requests/sec) بأدنى استهلاك للموارد وأقصى مستويات الاستقرار والأمان البرمجي.",
+          "deliverables": [
+            "تصميم واجهات برمجية RESTful و GraphQL",
+            "طبقات كاشينج فائقة السرعة مع Redis",
+            "توثيق تقني متكامل بمعيار OpenAPI / Swagger",
+            "نشر وتوزيع مؤتمت عبر Docker وحاويات سحابية"
+          ],
+          "technologies": [
+            "NestJS / Node.js",
+            "PostgreSQL",
+            "Redis",
+            "Docker",
+            "CI/CD Pipeline"
+          ]
+        }
+      ],
+      "engagements": {
+        "eyebrow": "// COLLABORATION FRAMEWORKS",
+        "title": "نماذج التعاقد ومسار التنفيذ الهندسي",
+        "summary": "نعتمد نماذج عمل شفافة ومحددة المراحل تناسب وتيرة الشركات الناشئة ورواد الأعمال والمؤسسات الطامحة للتوسع."
+      },
+      "tiers": [
+        {
+          "id": "mvp",
+          "eyebrow": "TIER_01 // RAPID LAUNCH",
+          "title": "نموذج إطلاق MVP السريع",
+          "summary": "بناء نموذج أولي وظيفي كامل لأصحاب الأفكار والشركات الناشئة لاختبار السوق وجذب المستثمرين بأسرع وقت وأقل تكلفة تشغيلية.",
+          "specs": [
+            {
+              "label": "المدة التقديرية:",
+              "value": "3 - 6 أسابيع"
+            },
+            {
+              "label": "المنهجية:",
+              "value": "Agile Sprints",
+              "accent": true
+            }
+          ],
+          "includes": [
+            "تصميم وتطوير الوظائف الجوهرية فقط",
+            "تجهيز البنية لقابلية التوسع المستقبلي",
+            "ضمان ومتابعة 14 يوماً بعد التسليم"
+          ],
+          "cta": "طلب دراسة MVP"
+        },
+        {
+          "id": "platform",
+          "eyebrow": "TIER_02 // RECOMMENDED",
+          "badge": "الخيار الشامل",
+          "featured": true,
+          "title": "المنظومة المتكاملة (Full Platform)",
+          "summary": "هندسة نظام متكامل (تطبيق موبايل + منصة ويب سحابية + لوحة تحكم إدارية مركزية + باك إند موزع) للشركات التجارية والتحول الرقمي الكامل.",
+          "specs": [
+            {
+              "label": "المدة التقديرية:",
+              "value": "8 - 14 أسبوعاً",
+              "accent": true
+            },
+            {
+              "label": "المنهجية:",
+              "value": "End-to-End Enterprise"
+            }
+          ],
+          "includes": [
+            "بنية معمارية قابلة للتوسع لملايين الزيارات",
+            "اختبارات حمولة وأمان سيبراني صارمة (Load Testing)",
+            "ضمان شامل وصيانة ومراقبة 45 يوماً"
+          ],
+          "cta": "بدء المنظومة المتكاملة"
+        },
+        {
+          "id": "support",
+          "eyebrow": "TIER_03 // CONTINUOUS RETAINER",
+          "title": "الدعم الهندسي والشراكة التقنية",
+          "summary": "فريق هندسي متخصص يعمل كامتداد مباشر لشركتك لصيانة الأنظمة، إضافة المميزات المتتابعة، وتحسين الأداء ورفع كفاءة البنية التحتية.",
+          "specs": [
+            {
+              "label": "التعاقد:",
+              "value": "شهري / ربع سنوي"
+            },
+            {
+              "label": "الاستجابة:",
+              "value": "SLA مخصص < 2h",
+              "accent": true
+            }
+          ],
+          "includes": [
+            "مراقبة حية وتنبيهات فورية للأخطاء 24/7",
+            "تحسين مستمر لقواعد البيانات والخوادم",
+            "تطوير تحديثات وميزات دورية بدون توقف"
+          ],
+          "cta": "طلب استشارة فريق مخصص"
+        }
+      ],
+      "quality": {
+        "eyebrow": "// ENGINEERING MANIFESTO",
+        "title": "ركائز الجودة البرمجية في وميض"
+      },
+      "qualityItems": [
+        {
+          "id": "code",
+          "title": "كود نظيف وموثق",
+          "summary": "نلتزم بمعايير SOLID Design وكتابة شفرة مقروءة ومرتبة مع مستودع Git خاص بك وتوثيق كامل للأكواد يسهل تسليمه لأي فريق."
+        },
+        {
+          "id": "security",
+          "title": "الأمان الافتراضي الصارم",
+          "summary": "حماية من هجمات XSS و CSRF و SQL Injection، تشفير البيانات الحساسة، وتطبيق جدران نارية لحماية الخوادم والـ APIs."
+        },
+        {
+          "id": "performance",
+          "title": "اختبارات الأداء والضغط",
+          "summary": "قياس معدلات التحمل ومحاكاة آلاف المستخدمين بالتزامن للتأكد من صمود المنظومة قبل رفعها على خوادم الإنتاج الرسمية."
+        },
+        {
+          "id": "support",
+          "title": "التزام الدعم والمتابعة",
+          "summary": "علاقتنا لا تنتهي عند تسليم الكود؛ نراقب الخوادم مباشرة بعد الإطلاق ونتدخل فوراً لمعالجة أي سلوك غير متوقع لضمان استقرار مشروعك."
+        }
+      ],
+      "cta": {
+        "badge": "جاهزون للبناء الفوري للربع السنوي الحالي",
+        "title": "هل لديك فكرة مشروع أو نظام تقني تحتاجه لمؤسستك؟",
+        "summary": "تحدث مباشرة مع مهندسي فريق وميض لنراجع متطلباتك، ونقترح المعمارية المناسبة والجدول الزمني والتكلفة التقديرية دون أي التزام.",
+        "primary": "احجز جلستك الفنية واستشر المهندسين",
+        "secondary": "إرسال كراسة الشروط (RFP)"
+      }
+    },
+    "projects": {
+      "eyebrow": "SELECTED WORK · WAMEED PORTFOLIO",
+      "title": "سجل الإنجازات التقنية",
+      "summary": "منظومات برمجية بنيت وفق مقاييس صارمة من الكفاءة والأمان وقابلية التوسع الفائقة. من تطبيقات الأجهزة المتنقلة دون اتصال بالشبكة إلى أنظمة التتبع اللحظي المعقدة.",
+      "stat": {
+        "label": "معدل الإنجاز المستقر",
+        "value": "99.98%",
+        "note": "UPTIME & RELIABILITY"
+      },
+      "filters": [
+        {
+          "id": "all",
+          "label": "الكل",
+          "latin": "",
+          "count": true
+        },
+        {
+          "id": "mobile",
+          "label": "تطبيقات هاتف",
+          "latin": "MOBILE"
+        },
+        {
+          "id": "logistics",
+          "label": "لوجستيات وتتبع",
+          "latin": "LOGISTICS"
+        },
+        {
+          "id": "offline",
+          "label": "بدون إنترنت",
+          "latin": "OFFLINE-FIRST"
+        },
+        {
+          "id": "dashboard",
+          "label": "لوحات تحكم",
+          "latin": "CLOUD & WEB"
+        }
+      ],
+      "empty": "لا توجد مشاريع في هذا التصنيف.",
+      "reset": "عرض كل المشاريع",
+      "resultPrefix": "نتائج التصفية:",
+      "projects": [
+        {
+          "id": "shahrazed",
+          "category": "mobile",
+          "badge": "ENGINEERED BY WAMEED // PROD-01",
+          "meta": "E-COMMERCE · MOBILE ENGINE",
+          "title": "مشروع شهرزاد (Shahrazed)",
+          "summary": "تطبيق متجر ملابس رقمي متكامل فائق السرعة، صُمم بنظام بنرات تفاعلية ديناميكية واستراتيجية متطورة للفصل التام بين واجهات برمجة التطبيقات (Dual-API architecture) للزوار غير المسجلين والعملاء النشطين، مما أدى إلى خفض زمن التحميل بمعدل 42%.",
+          "metrics": [
+            {
+              "id": "latency",
+              "label": "زمن الاستجابة",
+              "value": "84ms P95",
+              "tone": "accent"
+            },
+            {
+              "id": "payment",
+              "label": "معالجة الدفع",
+              "value": "99.99%",
+              "tone": "ink"
+            },
+            {
+              "id": "data",
+              "label": "بنية البيانات",
+              "value": "Relational",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "الركائز المعمارية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter v3.x"
+            },
+            {
+              "label": "Node.js Enterprise"
+            },
+            {
+              "label": "PostgreSQL Cluster"
+            },
+            {
+              "label": "Dual API Auth Routing",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/shahrazed.jpg",
+            "alt": "لقطة من تطبيق شهرزاد على هاتف: واجهة متجر ملابس ببنرات تفاعلية وشبكة منتجات",
+            "title": "Screen Flow: Guest to Checkout",
+            "tag": "FLUTTER UI"
+          },
+          "telemetry": {
+            "label": "معاينة القياسات (Telemetry)",
+            "title": "LOG // API_PIPELINE: ACTIVE",
+            "tag": "SSL/TLS 1.3",
+            "lines": [
+              "GUEST_ENDPOINT: /api/v2/catalog [CACHE HIT: 94%]",
+              "CUSTOMER_ENDPOINT: /api/v2/user/session [TOKEN ROTATION: OK]"
+            ]
+          },
+          "features": [
+            {
+              "id": "storefront",
+              "title": "تصفّح الملابس",
+              "summary": "واجهة متجر ببنرات تفاعلية وشبكة منتجات تعمل بسلاسة على الهاتف."
+            },
+            {
+              "id": "dual-api",
+              "title": "مسار الزائر ومسار العميل",
+              "summary": "فصل واجهات برمجة الزوار غير المسجلين عن العملاء النشطين، بما خفض زمن التحميل."
+            },
+            {
+              "id": "checkout",
+              "title": "إتمام الطلب",
+              "summary": "مسار شراء قصير مع ربط بوابة الدفع وتأمين المعاملات."
+            }
+          ]
+        },
+        {
+          "id": "jeeb",
+          "category": "logistics",
+          "badge": "VERIFIED BY WAMEED CORE // 02",
+          "meta": "LOGISTICS · LIFECYCLE DISPATCH",
+          "title": "مشروع جيب (Jeeb)",
+          "summary": "منظومة لوجستية ذكية لتوجيه ومتابعة الشحنات اللحظية. تراقب مسار الطلب بدقة متناهية عبر كل حلقة في دورة حياته: من لحظة الإنشاء والتأكيد، مروراً بالتجميع والإسناد، وحتى التسليم النهائي للعميل باستخدام بروتوكولات WebSockets خفيفة الوزن وبنية ارتكازية قائمة على Redis Streams.",
+          "metrics": [
+            {
+              "id": "accuracy",
+              "label": "دقة التتبع",
+              "value": "< 1.5M",
+              "tone": "accent"
+            },
+            {
+              "id": "messages",
+              "label": "الرسائل بالثانية",
+              "value": "12,500/s",
+              "tone": "ink"
+            },
+            {
+              "id": "bandwidth",
+              "label": "استهلاك البيانات",
+              "value": "-68%",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "NestJS TypeScript"
+            },
+            {
+              "label": "PostgreSQL + PostGIS"
+            },
+            {
+              "label": "Redis Pub/Sub"
+            },
+            {
+              "label": "Event-Driven Architecture",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "aside": "Kafka/WebSocket Streams Ready",
+          "preview": {
+            "kind": "radar",
+            "title": "LIVE TRACKING RADAR",
+            "tag": "LATENCY: 12ms",
+            "chips": [
+              "PUB/SUB: Redis 7.2",
+              "GEO: PostGIS Engine"
+            ]
+          },
+          "features": [
+            {
+              "id": "delivery-tracking",
+              "title": "تتبّع التوصيل",
+              "summary": "متابعة الشحنة عبر كل حلقة: الإنشاء والتأكيد، ثم التجميع والإسناد، حتى التسليم."
+            },
+            {
+              "id": "live-stream",
+              "title": "بث لحظي خفيف",
+              "summary": "اتصال WebSockets خفيف مع بنية Redis Streams لتحديث الحالة فور تغيّرها."
+            },
+            {
+              "id": "dispatch",
+              "title": "توجيه وإسناد",
+              "summary": "توزيع الشحنات على المسارات والفرق مع إظهار موقعها الحالي."
+            }
+          ]
+        },
+        {
+          "id": "shift-pay",
+          "category": "offline",
+          "badge": "WAMEED ARCHITECTURE // OFFLINE-03",
+          "meta": "LOCAL-FIRST · PAYROLL & ERP",
+          "title": "مشروع شفت باي (Shift Pay)",
+          "summary": "حل هندسي متخصص لإدارة نوبات الموظفين، الرواتب، والمخزون الحي في المطاعم والمتاجر الصغيرة. تم تصميمه وفق معيار Offline-First الصارم، حيث يعمل النظام بكامل طاقته التشغيلية والحسابية محلياً دون اشتراط أي اتصال بالشبكة، مع آلية مزامنة مشفرة فور توفر التوصيل.",
+          "metrics": [
+            {
+              "id": "network",
+              "label": "الاعتماد على النت",
+              "value": "0% Zero Net",
+              "tone": "accent"
+            },
+            {
+              "id": "conflict",
+              "label": "حل النزاعات",
+              "value": "CRDT Logic",
+              "tone": "ink"
+            },
+            {
+              "id": "sync",
+              "label": "زمن المزامنة",
+              "value": "0.4s",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "التقنيات المستخدمة:",
+          "technologies": [
+            {
+              "label": "Flutter Desktop & Tablet"
+            },
+            {
+              "label": "Embedded SQLite Engine"
+            },
+            {
+              "label": "AES-256 Local Encryption"
+            },
+            {
+              "label": "Conflict-Free Replicated Data",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "aside": "POS Hardware Compatible",
+          "preview": {
+            "kind": "sqlite",
+            "title": "LOCAL SQLITE INSTANCE",
+            "tag": "OFFLINE_ACTIVE",
+            "rows": [
+              {
+                "label": "Active Shift: #S-882",
+                "value": "08:42:11",
+                "accent": true
+              },
+              {
+                "label": "Staff Clocked In:",
+                "value": "14 Members"
+              },
+              {
+                "label": "Sync Buffer:",
+                "value": "0 Pending Trans"
+              }
+            ],
+            "progress": 80,
+            "code": "> DB_EXEC: UPDATE inventory_ledger SET stock_qty = stock_qty - 1 WHERE sku = 'R-291'"
+          },
+          "features": [
+            {
+              "id": "offline-shifts",
+              "title": "إدارة النوبات دون اتصال",
+              "summary": "يمكن إدارة نوبات الموظفين بكامل الوظائف حتى عند انقطاع الإنترنت."
+            },
+            {
+              "id": "payroll-inventory",
+              "title": "الرواتب والمخزون محليًا",
+              "summary": "حساب الرواتب وحركة المخزون يجري داخل الجهاز دون اشتراط اتصال."
+            },
+            {
+              "id": "encrypted-sync",
+              "title": "مزامنة مشفّرة",
+              "summary": "تزامن البيانات المشفّرة فور توفر الاتصال مع حل تعارضات CRDT."
+            }
+          ]
+        },
+        {
+          "id": "nexus-cloud-engine",
+          "category": "dashboard",
+          "badge": "CERTIFIED BY WAMEED // CLOUD-04",
+          "meta": "CONTROL PLANE · CLOUD CONSOLE",
+          "title": "بوابة التحكم السحابية (Nexus Cloud Engine)",
+          "summary": "منصة ويب موحدة للمراقبة والإدارة المركزية صممت للفرق التشغيلية الكبرى. تدمج بين التحليلات الحسابية الكثيفة في الوقت الفعلي والتحكم الصارم بصلاحيات الوصول، مع معالجة ما يزيد عن 4 ملايين حدث يومي عبر لوحة واحدة فائقة الاستجابة.",
+          "metrics": [
+            {
+              "id": "memory",
+              "label": "استهلاك الذاكرة",
+              "value": "< 45MB Heap",
+              "tone": "accent"
+            },
+            {
+              "id": "refresh",
+              "label": "معدل التحديث",
+              "value": "60 FPS Render",
+              "tone": "ink"
+            },
+            {
+              "id": "security",
+              "label": "مستوى الأمان",
+              "value": "SOC2 Type II",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية البرمجية:",
+          "technologies": [
+            {
+              "label": "React / Next.js 14 App Router"
+            },
+            {
+              "label": "Tailwind CSS High Velocity"
+            },
+            {
+              "label": "ClickHouse Analytics"
+            },
+            {
+              "label": "Role-Based Granular Access",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "aside": "Lighthouse Score: 99/100",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/nexus.jpg",
+            "alt": "لقطة من بوابة التحكم السحابية: لوحة تحليلات داكنة برسوم بيانية ومؤشرات لحظية",
+            "title": "Next.js 14 SSR & WebSocket",
+            "tag": "ZERO-DRIFT METRICS"
+          },
+          "features": [
+            {
+              "id": "monitoring",
+              "title": "مراقبة الأنظمة",
+              "summary": "تجمع اللوحة مؤشرات الأنظمة في مكان واحد بدل تتبّعها من عدة أدوات."
+            },
+            {
+              "id": "realtime-analytics",
+              "title": "تحليلات لحظية",
+              "summary": "معالجة أحداث متتابعة وعرضها على لوحة واحدة فائقة الاستجابة."
+            },
+            {
+              "id": "access-control",
+              "title": "صلاحيات دقيقة",
+              "summary": "تحكم بصلاحيات الوصول لكل دور تشغيلي داخل اللوحة نفسها."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "pill": "معتمد ومبني بإشراف مهندسي وميض",
+        "eyebrow": "INITIATE ARCHITECTURAL CONSULTATION",
+        "title": "هل تمتلك متطلبات برمجية معقدة؟",
+        "summary": "مهندسو وميض مستعدون لتحويل المتطلبات المعقدة إلى برمجيات فائقة الاستقرار والسرعة، بتسليم دقيق وجودة كود معيارية.",
+        "primary": "ابدأ محادثة هندسية",
+        "secondary": "مراجعة الكود والمعايير"
+      }
+    },
+    "projectDetail": {
+      "back": "رجوع إلى المعرض",
+      "featuresTitle": "ميزات المشروع",
+      "technicalTitle": "التفاصيل الفنية",
+      "metricsTitle": "مؤشرات موثّقة",
+      "nextTitle": "الخطوة التالية",
+      "nextSummary": "هل يشبه مشروعك هذا العمل؟ أرسل المتطلبات ونعيد إليك بخطة تنفيذ واضحة.",
+      "reviewLink": "مراجعة بقية الأعمال",
+      "notFoundTitle": "هذا المشروع غير موجود",
+      "notFoundSummary": "قد يكون الرابط قديمًا أو المعرّف غير صحيح. يمكنك تصفح بقية الأعمال من المعرض.",
+      "notFoundAction": "العودة إلى المعرض"
+    },
+    "team": {
+      "eyebrow": "ENGINEERING FORCE & SPRINT PROTOCOLS // الفريق وخطوات العمل",
+      "status": "CORE_SYSTEM: ONLINE",
+      "cadence": "SPRINT CADENCE: V4.2",
+      "titleLead": "فريق هندسي متخصص",
+      "titleAccent": "ومنهجية محكمة",
+      "titleTail": "من الفكرة إلى الإطلاق",
+      "summary": "فريق وميض المكوّن من {count} مهندسين يعمل بتناغم فائق لتسليم برمجيات متطورة، خالية من الثغرات، وعالية الأداء. نتجاوز نموذج الشركات التقليدية بالتواصل المباشر مع المهندس المنفذ وتطبيق دورات تطوير رشيقة وشفافة.",
+      "roster": {
+        "label": "جاهزية الإسناد الفوري",
+        "tag": "Q2 ACTIVE",
+        "headline": "{count} مهندسين فقط",
+        "note": "تركيز 100% بدون وسطاء أو مدراء مبيعات",
+        "progress": 94
+      },
+      "stats": [
+        {
+          "id": "team",
+          "value": "{count} مهندسين مخصصين",
+          "label": "Full-Stack, Mobile, Web"
+        },
+        {
+          "id": "cycle",
+          "value": "14 إلى 30 يوماً",
+          "label": "متوسط دورة إطلاق النسخة الأولى"
+        },
+        {
+          "id": "weekly",
+          "value": "تسليمات أسبوعية حية",
+          "label": "بيئة اختبار (Staging Preview)"
+        },
+        {
+          "id": "support",
+          "value": "دعم 100% ما بعد الإطلاق",
+          "label": "ضمان سلامة الأكواد والتشغيل"
+        }
+      ],
+      "members": {
+        "eyebrow": "SECTION_01 // THE TRIAD ENGINEERS",
+        "title": "فريق وميض الأساسي:",
+        "accent": "{count} عقول هندسية متكاملة",
+        "summary": "لا موظفين مبتدئين، لا إسناد لطرف ثالث، ولا مدراء حسابات معقدين. تعمل مباشرة مع مهندسين يصممون وينفذون معماريتك البرمجية باحترافية مطلقة.",
+        "profiles": [
+          {
+            "memberId": "assem",
+            "icon": "server",
+            "handle": "@Assem",
+            "role": "Full-Stack & Cloud Architect",
+            "status": "ACTIVE",
+            "philosophyLabel": "فلسفة العمل الفنية",
+            "philosophy": "بناء بنية تحتية سحابية لا تنهار تحت الأحمال العالية؛ سرعة استجابة تقاس بالميلي ثانية مع أعلى معايير التشفير والعزل البرمجي.",
+            "stackLabel": "حزم المعمارية السحابية (Tech Stack):",
+            "stacks": [
+              {
+                "label": "NestJS"
+              },
+              {
+                "label": "Node.js"
+              },
+              {
+                "label": "PostgreSQL"
+              },
+              {
+                "label": "Docker"
+              },
+              {
+                "label": "Redis"
+              },
+              {
+                "label": "Cloud Security",
+                "accent": true
+              }
+            ],
+            "responsibilitiesLabel": "دوره الرئيسي في مشروعك:",
+            "responsibilities": [
+              "تخطيط وتأمين قواعد البيانات المعقدة وقنوات الـ Microservices",
+              "ربط بوابات الدفع الإلكتروني وحمايتها من الاختراقات",
+              "أتمتة النشر والتوزيع السحابي والنسخ الاحتياطي اللحظي"
+            ],
+            "leadLabel": "Architecture Lead",
+            "coreTag": "ASSEM_CORE // 01"
+          },
+          {
+            "memberId": "sama",
+            "icon": "phone",
+            "handle": "@Sama",
+            "role": "UI/UX & Mobile Engineer",
+            "status": "ACTIVE",
+            "philosophyLabel": "فلسفة العمل الفنية",
+            "philosophy": "واجهات موبايل فائقة السلاسة بمعدل 60 إطاراً في الثانية. تجربة استخدام مريحة نفسياً تجعل العميل يعود للتطبيق مرات متتالية دون تردد.",
+            "stackLabel": "حزم تطوير الموبايل وتجربة المستخدم:",
+            "stacks": [
+              {
+                "label": "Flutter"
+              },
+              {
+                "label": "Dart"
+              },
+              {
+                "label": "Firebase"
+              },
+              {
+                "label": "SQLite / Hive"
+              },
+              {
+                "label": "Figma Tokens"
+              },
+              {
+                "label": "60 FPS Native Motion",
+                "accent": true
+              }
+            ],
+            "responsibilitiesLabel": "دورها الرئيسي في مشروعك:",
+            "responsibilities": [
+              "تصميم النماذج التفاعلية التوجيهية وتجربة المستخدم المتقنة",
+              "برمجة تطبيقات iOS و Android بنسخة كود موحدة عالية الكفاءة",
+              "اعتماد ونشر التطبيقات على App Store و Google Play بأمان"
+            ],
+            "leadLabel": "Client Interface Lead",
+            "coreTag": "SAMA_CORE // 02"
+          },
+          {
+            "memberId": "haidar",
+            "icon": "code",
+            "handle": "@Haidar",
+            "role": "Web & Systems Engineer",
+            "status": "ACTIVE",
+            "philosophyLabel": "فلسفة العمل الفنية",
+            "philosophy": "لوحات تحكم تفاعلية تحول البيانات المعقدة إلى قرارات فورية، مع سرعة تصفح خاطفة ومزامنة حية لكل حركة داخل النظام.",
+            "stackLabel": "حزم تطوير الويب والأنظمة الإدارية:",
+            "stacks": [
+              {
+                "label": "TypeScript"
+              },
+              {
+                "label": "React"
+              },
+              {
+                "label": "Next.js SSR"
+              },
+              {
+                "label": "Laravel"
+              },
+              {
+                "label": "REST & GraphQL"
+              },
+              {
+                "label": "RBAC Security",
+                "accent": true
+              }
+            ],
+            "responsibilitiesLabel": "دوره الرئيسي في مشروعك:",
+            "responsibilities": [
+              "تطوير لوحات التحكم الإدارية وحسابات المشرفين متعددة المستويات",
+              "بناء مواقع الويب التسويقية المتوافقة كلياً مع محركات البحث (SEO)",
+              "تكامل واجهات الـ API المتقدمة وحلول التقارير التحليلية الفورية"
+            ],
+            "leadLabel": "Web Platform Lead",
+            "coreTag": "HAIDAR_CORE // 03"
+          }
+        ]
+      },
+      "process": {
+        "eyebrow": "SECTION_02 // 4-STAGE PRECISION WORKFLOW",
+        "title": "من الفكرة إلى الإطلاق:",
+        "accent": "مسار عمل شفاف بلا مفاجآت",
+        "note": "شفافية كاملة: أنت تشاهد التحديثات أسبوعياً",
+        "steps": [
+          {
+            "id": "discovery",
+            "number": "01",
+            "stage": "المرحلة الأولى",
+            "title": "نفهم فكرتك ونحلل المتطلبات",
+            "latin": "Discovery & Tech Specs",
+            "summary": "جلسة استماع هندسية معمقة لفهم أهداف مشروعك، تحديد الفئات المستهدفة، وتفكيك النظام إلى وحدات تقنية واضحة مع تقدير الجدول الزمني والميزانية.",
+            "actionsLabel": "ماذا نفعل في هذه المرحلة؟",
+            "actions": [
+              "جلسة عصف ذهني ومناقشة تقنية",
+              "اختيار أفضل بنية تحتية سحابية",
+              "تحديد نطاق العمل الدقيق والمخرجات"
+            ],
+            "deliverable": "المخرج: وثيقة المواصفات الفنية (PRD)"
+          },
+          {
+            "id": "design",
+            "number": "02",
+            "stage": "المرحلة الثانية",
+            "title": "التصميم وبناء تجربة الاستخدام",
+            "latin": "UI/UX & System Blueprint",
+            "summary": "تحويل الأفكار إلى شاشات تفاعلية حية وهندسة تدفق المستخدم (User Flows)، وهيكلة قواعد البيانات، ونضمن موافقتك الكاملة قبل الشروع في كتابة الأكواد.",
+            "actionsLabel": "ماذا نفعل في هذه المرحلة؟",
+            "actions": [
+              "تصميم واجهات المستخدم العصرية (Figma)",
+              "بناء مخططات الكيانات وقواعد البيانات (ERD)",
+              "تجربة النموذج التفاعلي (Interactive Prototype)"
+            ],
+            "deliverable": "المخرج: نموذج تفاعلي كامل ومخطط هيكلي"
+          },
+          {
+            "id": "development",
+            "number": "03",
+            "stage": "المرحلة الثالثة",
+            "title": "البرمجة والتطوير الرشيق",
+            "latin": "Agile Development & Sprints",
+            "summary": "كتابة كود برمجي نظيف ومرن، وفحوصات دورية (Unit & Integration Tests)، مع تسليم نسخ تجريبية واختبارات حية أسبوعياً لتجربة كل جزء قبل اعتماده.",
+            "actionsLabel": "ماذا نفعل في هذه المرحلة؟",
+            "actions": [
+              "تطوير الواجهات والأنظمة الخلفية بتناغم",
+              "اختبارات الضغط والأمان والاستجابة",
+              "توفير رابط تجريبي حي (Staging Link)"
+            ],
+            "deliverable": "المخرج: كود نظيف + رابط اختبار حي أسبوعياً"
+          },
+          {
+            "id": "launch",
+            "number": "04",
+            "stage": "المرحلة الرابعة",
+            "title": "الإطلاق والدعم والاستقرار",
+            "latin": "Deployment & Retainer Support",
+            "summary": "رفع التطبيقات للمتاجر وتهيئة الخوادم السحابية للعمل الحقيقي، مع تدريبك على إدارة النظام، وضمان دعم فني ومراقبة مستمرة لمدة 30+ يوماً بدون تكاليف إضافية.",
+            "actionsLabel": "ماذا نفعل في هذه المرحلة؟",
+            "actions": [
+              "إطلاق متكامل على المتاجر والسيرفرات",
+              "تسليم كامل الأكواد والملفات والمستودعات",
+              "دعم فني وصيانة مجانية 30+ يوماً"
+            ],
+            "deliverable": "المخرج: تطبيق حي + مستودع ملكك بالكامل"
+          }
+        ],
+        "sprint": {
+          "title": "متابعة لحظية عبر لوحة Sprint مخصصة",
+          "summary": "تحصل على وصول لقناة اتصال مخصصة في تليجرام/واتساب ولوحة Trello/Notion لمتابعة إنجاز كل ميزة في مشروعك دقيقة بدقيقة.",
+          "pills": [
+            "100% شفافية",
+            "0% بيروقراطية"
+          ]
+        }
+      },
+      "charter": {
+        "eyebrow": "SECTION_03 // CORE VALUES & CHANNELS",
+        "title": "ميثاق العمل والشفافية:",
+        "accent": "ماذا نلتزم به تجاهك؟",
+        "summary": "قواعد غير قابلة للتفاوض تحكم علاقتنا بكل عميل. هذه ليست مجرد شعارات، بل ميثاق تنفيذي نلتزم به في كل سطر كود.",
+        "values": [
+          {
+            "id": "professional",
+            "icon": "diamond",
+            "label": "احترافية كاملة",
+            "summary": "تعامل مهني والتزام دقيق بالمواعيد المحددة."
+          },
+          {
+            "id": "design",
+            "icon": "palette",
+            "label": "تصميم عصري",
+            "summary": "واجهات جذابة تواكب معايير العالمية الحديثة."
+          },
+          {
+            "id": "speed",
+            "icon": "speed",
+            "label": "سرعة الإنجاز",
+            "summary": "تسليم سريع بدون المساس بصلابة الكود."
+          },
+          {
+            "id": "quality",
+            "icon": "verified",
+            "label": "جودة متناهية",
+            "summary": "اختبارات شاملة على شاشات وأجهزة حقيقية."
+          },
+          {
+            "id": "price",
+            "icon": "wallet",
+            "label": "سعر عادل",
+            "summary": "تكلفة شفافة بدون بنود خفية أو زيادات مفاجئة."
+          },
+          {
+            "id": "follow-up",
+            "icon": "clock",
+            "label": "متابعة مستمرة",
+            "summary": "تواصل أسبوعي وإحاطة شاملة بتقدم المشروع."
+          },
+          {
+            "id": "ownership",
+            "icon": "shield",
+            "label": "مسؤولية تامة",
+            "summary": "نقوم بواجبنا حتى بعد تشغيل النظام بنجاح."
+          }
+        ],
+        "channels": [
+          {
+            "id": "direct",
+            "title": "تواصل مباشر دون وسطاء",
+            "summary": "ستتحدث مباشرة مع عاصم أو سما أو حيدر. لا موظفي خدمة عملاء ولا حواجز بيروقراطية تنقل رسائلك مشوهة."
+          },
+          {
+            "id": "channel",
+            "title": "قناة خاصة بمشروعك",
+            "summary": "مجموعة مخصصة في تليجرام أو واتساب أو سلاك مع المهندسين الثلاثة، مع إجابة فورية وتحديثات لحظية."
+          },
+          {
+            "id": "handover",
+            "title": "تسليم كامل المصادر (Full IP)",
+            "summary": "جميع حقوق الملكية الفكرية، ومستودعات Git، وحسابات الخوادم يتم تسليمها لك بالكامل 100% دون أي احتكار."
+          }
+        ]
+      },
+      "cta": {
+        "pill": "READY FOR SPRINT CYCLE // جاهز للبدء",
+        "titleLead": "جاهز لبدء العمل مع فريق",
+        "accent": "وميض",
+        "titleTail": "الهندسي؟",
+        "summary": "دعنا نستمع لفكرتك، نضع خارطة الطريق التقنية، ونبدأ أول دورة تطوير Sprint خلال 48 ساعة فقط من اعتماد نطاق العمل.",
+        "primary": "ابدأ مشروعك وتواصل معنا",
+        "secondary": "تصفح معرض أعمالنا السابقة",
+        "trust": [
+          "استشارة تقنية مجانية",
+          "توقيع اتفاقية سرية المعلومات (NDA)",
+          "رد مباشر خلال 3 ساعات"
+        ]
+      }
+    },
+    "process": {
+      "eyebrow": "PROCESS & DELIVERY BLUEPRINT · منهجية التسليم السريع",
+      "titleLead": "من الفكرة الأولية إلى بيئة الإنتاج في",
+      "titleAccent": "4 خطوات محكمة",
+      "titleTail": "ومضمونة",
+      "summary": "نستبدل الوعود المبهمة بمسار هندسي دقيق: دورات تطوير أسبوعية مرنة (Agile Sprints)، شفافية مطلقة لحظة بلحظة، معاينة حية للتطبيق كل 48 ساعة، وتسليم كامل لشيفرتك المصدرية بلا مفاجآت أو عوائق تأخير.",
+      "metrics": [
+        {
+          "id": "cycle",
+          "icon": "clock",
+          "value": "7 — 14 يوماً",
+          "label": "دورة التسليم الأولية"
+        },
+        {
+          "id": "staging",
+          "icon": "verified",
+          "value": "كل 48 ساعة",
+          "label": "رابط تجربة حي (Staging)"
+        },
+        {
+          "id": "ip",
+          "icon": "shield",
+          "value": "100% للعميل",
+          "label": "ملكية الشيفرة والبيانات IP"
+        },
+        {
+          "id": "warranty",
+          "icon": "headset",
+          "value": "ضمان 30 يوماً",
+          "label": "دعم فني واستقرار تشغيلي"
+        }
+      ],
+      "stages": {
+        "eyebrow": "EXECUTION PIPELINE",
+        "title": "رحلة المشروع بالتفصيل: بلا وسطاء، مباشرة مع المهندسين",
+        "note": "كل مرحلة محددة بمهام ومخرجات زمنية قاطعة، مع فحص جودة صارم قبل الانتقال إلى المحطة التالية.",
+        "steps": [
+          {
+            "id": "discover",
+            "step": "STEP 01",
+            "duration": "2 — 4 أيام عمل",
+            "title": "الاستكشاف وهندسة المتطلبات",
+            "latin": "Discovery & Architecture Blueprint",
+            "badgeTitle": "جلسة مباشرة دون وسطاء",
+            "badgeNote": "معمار الأنظمة والمهندس التقني المسؤول",
+            "whatTitle": "ماذا يحدث في هذه المرحلة؟",
+            "what": "نعقد ورشة تفكيك تقنية مكثفة لتحليل حالات الاستخدام، تدقيق القيود الأمنية، اختيار البنية التحتية الأنسب لحجم التوسع المتوقع، وصياغة وثيقة المتطلبات الهندسية الفائقة (PRD) لتفادي أي تغييرات عشوائية لاحقاً.",
+            "deliverablesLabel": "المخرجات المعتمدة (DELIVERABLES):",
+            "deliverables": [
+              "وثيقة المتطلبات الفنية (PRD)",
+              "مخطط الكيانات وقواعد البيانات (ERD)",
+              "الجدول الزمني الحاسم للمشروع"
+            ],
+            "visual": {
+              "kind": "diagram",
+              "topLeft": "SYS_ARCH_V1",
+              "topRight": "INIT_PASS",
+              "footerLeft": "Scope: 100% Clear",
+              "footerRight": "APPROVED"
+            }
+          },
+          {
+            "id": "design",
+            "step": "STEP 02",
+            "duration": "3 — 6 أيام عمل",
+            "title": "التصميم التفاعلي وهندسة الواجهات",
+            "latin": "UI/UX & High-Fidelity Prototype",
+            "badgeTitle": "معايير نفاذية عالمية",
+            "badgeNote": "توافق صارم مع معيار WCAG AA",
+            "whatTitle": "ماذا يحدث في هذه المرحلة؟",
+            "what": "نبني نظام تصميم متكامل (Design System) مخصص لمنتجك، مع صياغة كافة رحلات المستخدم (User Flows) بمحاكاة واقعية عالية الدقة. لا نكتب سطراً برمجياً واحداً حتى تختبر النموذج التفاعلي وتوافق عليه بالكامل.",
+            "deliverablesLabel": "المخرجات المعتمدة (DELIVERABLES):",
+            "deliverables": [
+              "نموذج تفاعلي قابل للنقر (Clickable Prototype)",
+              "مكتبة المكونات التفاعلية (Design Tokens)",
+              "اعتماد مكتوب ومؤرخ للواجهات"
+            ],
+            "visual": {
+              "kind": "figma",
+              "topLeft": "Figma Flow",
+              "topRight": "120 fps test",
+              "footerRight": "تجربة تفاعلية جاهزة"
+            }
+          },
+          {
+            "id": "build",
+            "step": "STEP 03",
+            "duration": "1 — 3 أسابيع عمل",
+            "title": "البرمجة والتطوير الرشيق",
+            "latin": "Agile Sprints & Continuous Builds",
+            "badgeTitle": "بنية حديثة متطورة",
+            "badgeNote": "Flutter, NestJS, Next.js & PostgreSQL",
+            "whatTitle": "ماذا يحدث في هذه المرحلة؟",
+            "what": "تنفيذ معماري نظيف بنظام الدورات الأسبوعية، حيث نكتب الشيفرات المعيارية والمحمية ضد الثغرات، مع بناء واجهات API مؤتمتة واختبارات أداء مستمرة. العميل يتابع بيئة Staging حية تُحدّث تلقائياً مع كل دورة دمج كود.",
+            "deliverablesLabel": "المخرجات المعتمدة (DELIVERABLES):",
+            "deliverables": [
+              "رابط استعراض حي (Staging URL)",
+              "تقارير فحص الأمان واختبار الضغط",
+              "عرض مرئي أسبوعي لتقدم العمل"
+            ],
+            "visual": {
+              "kind": "terminal",
+              "topLeft": "CI/CD_STATUS",
+              "topRight": "AUTO-BUILD",
+              "lines": [
+                "> git push origin main",
+                "> test_suite: 142 passed (100%)",
+                "> building containerized bundle...",
+                "> staging deployed: ok",
+                "> latency: 19ms · SSL valid"
+              ],
+              "footerLeft": "Sprint Velocity: 98%"
+            }
+          },
+          {
+            "id": "launch",
+            "step": "STEP 04",
+            "duration": "يومان + 30 يوماً رعاية",
+            "title": "الإطلاق السحابي والضمان الشامل",
+            "latin": "Deployment, Handover & Retained Care",
+            "badgeTitle": "تسليم الملكية بالكامل",
+            "badgeNote": "كود، قواعد بيانات، ومفاتيح سحابية",
+            "whatTitle": "ماذا يحدث في هذه المرحلة؟",
+            "what": "ندشن النظام على خوادمك السحابية الخاصة، ونشرف على نشر تطبيقاتك في App Store و Google Play. نسلمك مقاطع مرئية وتوثيقاً مفصلاً لكامل النظام، مع التزام مهني بتغطية أي أعطال أو تصحيحات على مدار 30 يوماً مجاناً.",
+            "deliverablesLabel": "المخرجات المعتمدة (DELIVERABLES):",
+            "deliverables": [
+              "نظام حي بإنتاجية 100% (Production Ready)",
+              "توثيق تقني وفيديوهات تدريب الفريق",
+              "ضمان برمجي فوري لمدة 30 يوماً"
+            ],
+            "visual": {
+              "kind": "ring",
+              "topLeft": "DEPLOYMENT",
+              "topRight": "100% ONLINE",
+              "center": "99.98%",
+              "footerLeft": "Zero downtime deployment"
+            }
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "ZERO-NOISE COMMUNICATION",
+        "title": "قنوات تواصل مفتوحة ومستمرة معك",
+        "summary": "لا نستخدم ممثلي مبيعات بعد توقيع العقد؛ تواصلك يتم في بيئة واحدة متكاملة مع المهندسين المنفذين لكودك.",
+        "items": [
+          {
+            "id": "room",
+            "icon": "chat",
+            "title": "غرفة عمليات خاصة (War Room)",
+            "summary": "مجموعة فورية على WhatsApp أو Telegram مخصصة لمشروعك، تضمك أنت وفريق المهندسين الثلاثة مباشرة، للرد على أي استفسار خلال دقائق عمل.",
+            "footer": "متوسط الرد: أقل من 15 دقيقة",
+            "footerIcon": "bolt"
+          },
+          {
+            "id": "tasks",
+            "icon": "grid",
+            "title": "لوحة مهام تفاعلية (Linear / Trello)",
+            "summary": "تشاهد كل تذكرة برمجية تنتقل من قيد التطوير إلى المراجعة ثم الاعتماد، مع شفافية كاملة في معرفة الشخص المسؤول عن كل ميزة.",
+            "footer": "متابعة لحظية بدون اجتماعات مرهقة",
+            "footerIcon": "verified"
+          },
+          {
+            "id": "preview",
+            "icon": "terminal",
+            "title": "معاينة حية دائمة (Live Staging)",
+            "summary": "رابط تجريبي على خادم سحابي محمي بكلمة سر، يتم تحديثه تلقائياً كل 48 ساعة لتجربة ما تم إنجازه على هاتفك ومتصفحك مباشرة.",
+            "footer": "تحديثات مستمرة: كل 48 ساعة",
+            "footerIcon": "hub"
+          }
+        ]
+      },
+      "comparison": {
+        "title": "لماذا تختار منهجية وميض الهندسية؟",
+        "summary": "مقارنة واضحة وصريحة بين العمل المعتاد والنهج التقني الرشيق",
+        "tag": "WAMEED STANDARD vs INDUSTRY AVERAGE",
+        "headerCriterion": "المعيار الهندسي",
+        "headerUsual": "الطريقة التقليدية المرهقة",
+        "headerWameed": "منهجية وميض السريعة",
+        "rows": [
+          {
+            "id": "channel",
+            "criterion": "قناة التواصل",
+            "usual": "مدير حسابات وسيط ومراسلات إيميل بطيئة",
+            "wameed": "مباشرة مع المطورين والمهندسين المعماريين"
+          },
+          {
+            "id": "prototype",
+            "criterion": "مدة رؤية أول نموذج عملي",
+            "usual": "بعد 2 - 3 أشهر من الصمت والتكهنات",
+            "wameed": "في الأسبوع الأول (Staging Link حي)"
+          },
+          {
+            "id": "ip",
+            "criterion": "ملكية الكود والمفاتيح (IP)",
+            "usual": "احتجاز للشيفرة واشتراكات صيانة إلزامية",
+            "wameed": "100% ملكية كاملة وموثقة للمصدر من اليوم الأول"
+          },
+          {
+            "id": "quality",
+            "criterion": "مستوى جودة الكود والأمان",
+            "usual": "قوالب جاهزة مكررة وثغرات غير مفحوصة",
+            "wameed": "معمارية مبنية خصيصاً بنقاء وتوثيق دقيق"
+          },
+          {
+            "id": "warranty",
+            "criterion": "الضمان بعد التسليم",
+            "usual": "ينتهي الدعم لحظة استلام الدفعة الأخيرة",
+            "wameed": "30 يوماً ضمان وإصلاح فوري مجاني لأي خلل"
+          }
+        ]
+      },
+      "cta": {
+        "pill": "جاهزون للبدء في مشروعك الآن",
+        "titleLead": "هل لديك فكرة أو كراسة شروط جاهزة؟",
+        "titleAccent": "لنبدأ الخطوة 01 معاً اليوم",
+        "summary": "احجز جلسة استكشاف فنية مدتها 30 دقيقة مع الفريق الهندسي المطور مباشرة. نقيم أفكارك ونقدم لك خارطة طريق معماري بلا أي التزام مسبق.",
+        "primary": "ابدأ مشروعك وحدد موعداً",
+        "notes": [
+          "استجابة هندسية خلال ساعات العمل",
+          "اتفاقية سرية عدم إفصاح (NDA) فورية"
+        ]
+      }
+    },
+    "contact": {
+      "protocol": "WAMEED CORE ARCHITECTURE PROTOCOL",
+      "status": "استقبال متطلبات البرمجة نشط ومباشر",
+      "build": "v3.4 HIGH-VELOCITY",
+      "eyebrow": "// نظام توصيف وتدشين المشروعات",
+      "title": "حوّل فكرتك إلى منظومة برمجية خالية من العيوب",
+      "summary": "حدد المواصفات المعمارية لنظامك عبر هذه الاستمارة التفاعلية الذكية. نقوم بتحليل المتطلبات وهندستها وتسعيرها بدقة لتسريع انطلاق مشروعك.",
+      "identity": {
+        "number": "01",
+        "title": "بيانات التواصل والمسؤول",
+        "latin": "// IDENTITY PARAMS",
+        "name": "الاسم الكامل / اسم الجهة",
+        "namePlaceholder": "مثال: م. أحمد التميمي",
+        "email": "البريد الإلكتروني المهني",
+        "emailPlaceholder": "name@company.com",
+        "phone": "رقم الواتساب للتنسيق التقني السريع",
+        "phonePlaceholder": "+964 7XX XXX XXXX"
+      },
+      "systems": {
+        "number": "02",
+        "title": "نوع المنظومة والمنتج الرقمي",
+        "latin": "// STACK ARCHITECTURE",
+        "summary": "اختر البنية المستهدفة أو يمكنك تحديد عدة أركان إذا كان المشروع منصة مترابطة متكاملة:",
+        "options": [
+          {
+            "id": "mobile",
+            "serviceId": "mobile",
+            "icon": "phone",
+            "label": "تطبيق موبايل (Mobile App)",
+            "summary": "تطبيقات عالية السلاسة (iOS & Android) بأداء فائق وتصميم استثنائي."
+          },
+          {
+            "id": "web",
+            "serviceId": "web",
+            "icon": "globe",
+            "label": "منصة ويب أو SaaS",
+            "summary": "تطبيقات ويب متقدمة (Next.js / SSR) مبنية لقابلية التوسع المليوني."
+          },
+          {
+            "id": "dashboard",
+            "serviceId": "dashboard",
+            "icon": "grid",
+            "label": "لوحة تحكم إدارية وإحصائية",
+            "summary": "لوحات تفاعلية للعمليات وإدارة البيانات وتدفق المهام اللحظي."
+          },
+          {
+            "id": "backend",
+            "serviceId": "backend",
+            "icon": "server",
+            "label": "هندسة Backend & Cloud APIs",
+            "summary": "واجهات برمجة وتوزيع بنية سحابية موثوقة ومحمية ببروتوكولات صارمة."
+          }
+        ]
+      },
+      "scale": {
+        "number": "03",
+        "title": "الميزانية التقديرية والجدول الزمني",
+        "latin": "// SCALE & VELOCITY",
+        "budgetLabel": "الميزانية التقديرية (USD)",
+        "timelineLabel": "الجدول الزمني المستهدف للإطلاق",
+        "budgets": [
+          {
+            "id": "mvp",
+            "label": "4,000$ - 7,000$ // نموذج أولي عالي الجودة (Fast MVP)"
+          },
+          {
+            "id": "platform",
+            "label": "7,000$ - 15,000$ // منصة متكاملة للمؤسسات الناشئة"
+          },
+          {
+            "id": "enterprise",
+            "label": "15,000$ - 30,000$+ // منظومة معقدة وسحابية متقدمة"
+          },
+          {
+            "id": "discuss",
+            "label": "تحديد الميزانية لاحقاً بعد المناقشة الهندسية"
+          }
+        ],
+        "timelines": [
+          {
+            "id": "fast",
+            "label": "سريع: 3 إلى 5 أسابيع // High Sprint Mode"
+          },
+          {
+            "id": "standard",
+            "label": "قياسي: 6 إلى 10 أسابيع // هندسة قياسية كاملة"
+          },
+          {
+            "id": "phased",
+            "label": "استراتيجي: أكثر من 3 أشهر // إطلاق متعدد المراحل"
+          },
+          {
+            "id": "flexible",
+            "label": "مرن بحسب تفاصيل المتطلبات ومراحل التدشين"
+          }
+        ]
+      },
+      "brief": {
+        "number": "04",
+        "title": "شرح الفكرة والميزات التقنية",
+        "latin": "// FUNCTIONAL BLUEPRINT",
+        "ideaLabel": "صف فكرة المشروع، الجمهور المستهدف، أو أي مراجع مشابهة",
+        "ideaPlaceholder": "مثال: نحتاج منصة حجز خدمات لوجستية فورية مع تتبع مباشر عبر الخريطة، بوابة دفع إلكتروني، وتطبيق للسائقين مع لوحة تحكم إدارية لتقارير العمليات اليومية...",
+        "interestsLabel": "الميزات المعمارية الإضافية (اختياري):",
+        "interests": [
+          {
+            "id": "payments",
+            "label": "بوابات دفع (Payment Gateways)"
+          },
+          {
+            "id": "maps",
+            "label": "خرائط وملاحة حية"
+          },
+          {
+            "id": "ai",
+            "label": "تكامل الذكاء الاصطناعي (AI/LLM)"
+          },
+          {
+            "id": "chat",
+            "label": "محادثات فورية وإشعارات Push"
+          },
+          {
+            "id": "rbac",
+            "label": "إدارة صلاحيات متقدمة RBAC"
+          }
+        ]
+      },
+      "summaryPanel": {
+        "file": "brief_compiler.sh",
+        "live": "LIVE SYNC",
+        "heading": "# ملخص مواصفات المشروع المبدئية [وميض]:",
+        "name": "العميل:",
+        "contact": "التواصل:",
+        "systems": "المنظومة:",
+        "budget": "الميزانية:",
+        "timeline": "المدة:",
+        "interests": "الميزات الإضافية:",
+        "idea": "الفكرة:",
+        "unset": "لم يُحدد بعد",
+        "noSystems": "لم يتم اختيار نوع بعد",
+        "noInterests": "لا توجد إضافات محددة",
+        "waiting": "بانتظار تفاصيل الفكرة...",
+        "copy": "نسخ ملخص المواصفات للمحفظة",
+        "copied": "نُسخ الملخص إلى الحافظة.",
+        "copyFailed": "تعذّر النسخ. يمكنك تحديد نص الملخص يدويًا.",
+        "whatsapp": "إرسال واتساب",
+        "telegram": "إرسال تيليغرام"
+      },
+      "assurances": {
+        "title": "معايير فريق وميض الهندسية",
+        "items": [
+          {
+            "id": "code",
+            "icon": "code",
+            "title": "كود نظيف وحصري 100%",
+            "summary": "تسليم كافة المستودعات (Git Repositories) مع توثيق شامل ودليل النشر."
+          },
+          {
+            "id": "speed",
+            "icon": "speed",
+            "title": "بنية فائقة السرعة والأمان",
+            "summary": "تشفير متقدم ومعايير حماية عصرية تحمي بيانات مشروعك من الثغرات."
+          },
+          {
+            "id": "support",
+            "icon": "headset",
+            "title": "ضمان ومتابعة تقنية مجانية",
+            "summary": "فترة صيانة ودعم فني ومعالجة فورية لأي ملاحظات بعد التسليم الميداني."
+          }
+        ],
+        "reviewLabel": "زمن المراجعة الأولية:",
+        "reviewValue": "أقل من ساعتين عمل"
+      },
+      "submit": "أرسل الملخص إلى الفريق الهندسي",
+      "sending": "جارٍ الإرسال...",
+      "success": "وصل طلبك إلى الفريق. سنعود إليك خلال ساعات العمل.",
+      "errors": {
+        "name": "اكتب الاسم أو اسم الجهة.",
+        "contact": "أضف بريدًا صحيحًا أو رقم واتساب صحيحًا.",
+        "email": "البريد الإلكتروني غير صحيح.",
+        "idea": "اكتب 10 أحرف على الأقل لوصف الفكرة.",
+        "system": "اختر نوع منظومة واحدًا على الأقل.",
+        "rateLimited": "محاولات كثيرة. أعد المحاولة بعد قليل.",
+        "invalid": "تحقق من الحقول ثم أعد الإرسال.",
+        "error": "تعذّر الإرسال. تفاصيلك باقية، أعد المحاولة."
+      }
+    },
+    "demo": {
+      "protocol": "DEMO / LIGHTING ENGINE",
+      "build": "v1.0",
+      "stack": "THREE.JS · R3F · WEBGL",
+      "eyebrow": "مسرح تجربة الإضاءة",
+      "titleLead": "الصاعقة،",
+      "titleAccent": "بأبعادها الثلاثة",
+      "summary": "محرك إضاءة يعمل خلف المحتوى: يلتفّ مع النزول، يتتبّع المؤشر، ويخفّ توهجه في المنتصف. كل حركة قابلة للإيقاف من لوحة التجربة أمامك.",
+      "primary": "جرّب الحركات",
+      "secondary": "اطلب عرضًا مشابهًا",
+      "chips": ["WebGL", "Bloom", "60 FPS", "Lazy 3D"],
+      "scrollHint": "↓ مرّر للأسفل",
+      "console": {
+        "title": "لوحة التجربة",
+        "live": "LIVE",
+        "qualityLabel": "الجودة",
+        "quality": [
+          { "id": "auto", "label": "تلقائي" },
+          { "id": "desktop", "label": "حاسوب" },
+          { "id": "mobile", "label": "هاتف" }
+        ],
+        "features": [
+          { "id": "scroll", "label": "دوران مع السكرول" },
+          { "id": "fade", "label": "ظهور/اختفاء تدريجي" },
+          { "id": "float", "label": "طفو" },
+          { "id": "pointer", "label": "تتبّع الماوس / اللمس" },
+          { "id": "pulse", "label": "توهج نابض" },
+          { "id": "spin", "label": "دوران تلقائي" }
+        ],
+        "reset": "إعادة الضبط",
+        "hint": "كل تغيير يُطبّق فورًا على المشهد خلفك."
+      },
+      "sections": [
+        {
+          "id": "swing",
+          "index": "01 / SCROLL SWING",
+          "title": "تتنقّل مع الصفحة",
+          "summary": "ثلاث تنقلات بين اليسار واليمين على امتداد المسرح، مع دوران كامل 3.2π يمنح الصاعقة عمقها.",
+          "note": "MOTION.horizontal.swings = 3"
+        },
+        {
+          "id": "fade",
+          "index": "02 / MID FADE",
+          "title": "تخفت ولا تختفي",
+          "summary": "في منتصف الصفحة يهبط الوضوح إلى 20% فقط، فيبقى أثر الصاعقة خلف النص دون أن يزاحمه.",
+          "note": "MOTION.fade.depth = 0.8"
+        },
+        {
+          "id": "pointer",
+          "index": "03 / POINTER",
+          "title": "تتبع المؤشر",
+          "summary": "انحراف أفقي ±0.45 راديان واستجابة رأسية ±0.25، بتنعيم مستقل عن معدل الإطارات.",
+          "note": "MOTION.rotation.pointerY = 0.45"
+        },
+        {
+          "id": "return",
+          "index": "04 / RETURN",
+          "title": "تعود قرب النهاية",
+          "summary": "تستعيد وضوحها الكامل وتنتهي عند الحافة بزاوية جانبية، جاهزة لاستقبال الدعوة الأخيرة.",
+          "note": "MOTION.horizontal.spreadDesktop = 0.62"
+        }
+      ],
+      "closing": {
+        "eyebrow": "UNDER THE HOOD",
+        "title": "الميزة معزولة بالكامل",
+        "summary": "لا محتوى داخل المكوّن، ولا تخطيط مفروض، ولا سكرول عام. المسرح يقيس حاويته، والإعدادات كلها في ملف واحد.",
+        "cards": [
+          {
+            "id": "config",
+            "index": "01 / CONFIG",
+            "title": "ملف أرقام واحد",
+            "summary": "التوهج، التنقل، الخفوت، الألوان، وشكل الصاعقة: كلها في lighting.config.ts."
+          },
+          {
+            "id": "preset",
+            "index": "02 / PRESET",
+            "title": "أربع شخصيات جاهزة",
+            "summary": "hero وdemo وambient وstill، وكل واحدة تُتجاوَز بخصائص بلا لمس الكود."
+          },
+          {
+            "id": "api",
+            "index": "03 / API",
+            "title": "واجهة بلا محتوى",
+            "summary": "LightingStage يستقبل كل شيء عبر props، فيصلح لأي قسم أو صفحة لاحقًا."
+          }
+        ],
+        "primary": "اطلب عرضًا مشابهًا",
+        "secondary": "شاهد خطوات العمل"
+      }
+    },
+    "states": {
+      "telemetryBar": "لوحة محاكاة حالات النظام | Telemetry Engine",
+      "build": "v2.4-STABLE",
+      "systemFile": "/// STATES_AND_FEEDBACK.SYS",
+      "designTag": "DESIGN SYSTEM TELEMETRY",
+      "latency": "LATENCY: 14ms",
+      "load": "SYSTEM LOAD: OPTIMAL",
+      "eyebrow": "حالات التفاعل وردود الفعل البصرية",
+      "title": "معمارية ردود الفعل وحالات التحميل الشاملة لموقع وميض",
+      "summary": "نظام متقدم يعالج كل ثانية يقضيها المستخدم على المنصة: من تمثيل الهيكل العظمي المتوهج (Skeleton Architecture) أثناء جلب البيانات، وحتى معالجة انقطاع الاتصال وأخطاء الخوادم 500 و 404 بأسلوب تقني عالي الموثوقية.",
+      "metrics": [
+        { "id": "latency", "value": "0.3s", "label": "سرعة الاستجابة المتوقعة" },
+        { "id": "coverage", "value": "100%", "label": "تغطية حالات الأخطاء" }
+      ],
+      "skeletonToggle": "تبديل وضع الهيكل (Skeleton)",
+      "offlineToggle": "محاكاة انقطاع الإنترنت",
+      "demoTag": "INTERACTIVE DEMO PREVIEW",
+      "skeleton": {
+        "eyebrow": "01 / SHIMMER ARCHITECTURE",
+        "title": "هيكلية التحميل بنظام وميض النبضي (Skeleton Shimmer)",
+        "summary": "نظام تحميل حركي ذكي يمنع حدوث اضطراب بصري في الشاشات (Layout Shift)، مع نبضات ضوئية تحاكي تدفق التيار داخل دارات السيليكون.",
+        "skeletonTab": "عرض الهيكل العظمي (Skeleton)",
+        "renderedTab": "عرض المحتوى المكتمل (Rendered)",
+        "card": {
+          "title": "بوابة التدفق السحابي",
+          "tag": "Cloud Native Infrastructure",
+          "status": "جاهز للنشر",
+          "body": "نظام إدارة بنية تحتية سحابية هجينة مع معالجة حية للبيانات بمعدل 40,000 عملية في الثانية وتوزيع حمل ذكي متعدد المناطق.",
+          "chips": ["KUBERNETES", "TERRAFORM"],
+          "footer": "جاهزية: 99.99%",
+          "cta": "استكشف المعمارية"
+        },
+        "stats": [
+          { "id": "memory", "icon": "server", "label": "استهلاك الذاكرة", "value": "28.4%" },
+          { "id": "nodes", "icon": "hub", "label": "عقد الشبكة", "value": "64 Node" }
+        ],
+        "pipeline": {
+          "title": "حالة خط الإنتاج",
+          "tag": "PIPELINE #89",
+          "progress": 68,
+          "steps": [
+            { "id": "lint", "label": "فحص الشيفرة التلقائي (Lint)", "time": "0.4s", "state": "done" },
+            { "id": "build", "label": "بناء حزم Docker Container", "time": "جاري البناء...", "state": "active" },
+            { "id": "deploy", "label": "النشر على الخوادم الحية", "time": "قيد الانتظار", "state": "idle" }
+          ]
+        }
+      },
+      "fallbacks": {
+        "eyebrow": "02 / EXCEPTION FALLBACKS",
+        "title": "حالات الأخطاء ومعالجة الانقطاع (Error States)",
+        "summary": "تصاميم عالية الدقة لردود الفعل عند فقدان المسار، انقطاع الاتصال بواجهة برمجة التطبيقات (API Failure)، أو فشل الخوادم.",
+        "badge": "404 : NOT FOUND",
+        "notFoundEyebrow": "/// المسار غير موجود في الشبكة",
+        "notFoundTitle": "انقطع وميض هذا الرابط!",
+        "notFoundBody": "الصفحة التي تحاول الوصول إليها قد تم نقلها أو تفكيك بنيتها أو لم تعد متاحة على خوادم وميض.",
+        "notFoundAction": "العودة للرئيسية",
+        "report": "إبلاغ فريق العمليات",
+        "serverTitle": "خطأ في استجابة الخادم 500",
+        "serverCode": "GATEWAY_TIMEOUT_OR_INTERNAL_FAILURE",
+        "serverSeverity": "CRITICAL",
+        "terminal": [
+          "[ERR_500]: Connection terminated by upstream core proxy",
+          "> Handshake failed at wameed-engine-node-04.ap-east",
+          "> Retrying cluster probe in 3000ms... (Attempt 3/5)"
+        ],
+        "serverNote": "تم حفظ السجلات التشخيصية بنجاح.",
+        "serverAction": "إعادة الاتصال بالخادم",
+        "dataTitle": "قائمة المعاملات السحابية",
+        "dataTag": "LIVE METRICS",
+        "dataEmptyTitle": "تعذر سحب البيانات الحالية",
+        "dataEmptyBody": "فشل خط الاتصال بمركز البيانات أثناء فك تشفير الحزم. اضغط تحديث لاستئناف الجلب.",
+        "dataAction": "تحديث البيانات"
+      },
+      "notices": {
+        "eyebrow": "03 / IN-APP NOTIFICATIONS",
+        "title": "نظام الإشعارات والتنبيهات الموقوتة (Telemetry Feedback)",
+        "summary": "أربعة مستويات من الإشعارات اللحظية مزودة بمؤشر نفاد زمني وشارات حالة تقنية تضمن إحاطة المستخدم بكل حدث.",
+        "items": [
+          {
+            "id": "success",
+            "label": "تم الإرسال بنجاح /// SUCCESS",
+            "title": "تم استلام تفاصيل مشروعك!",
+            "body": "تم توجيه المعاملة لمكتب مهندسي النظم؛ سيتواصل معك رئيس الفريق التقني خلال 60 دقيقة.",
+            "time": "الآن",
+            "progress": 80
+          },
+          {
+            "id": "warning",
+            "label": "وضع العمل المؤقت /// WARNING",
+            "title": "أنت تتصفح نسخة مخبأة (Cached Mode)",
+            "body": "البيانات المعروضة مسترجعة من الذاكرة المحلية لجهازك، قد تتأخر التحديثات اللحظية لحين تجديد المزامنة.",
+            "time": "قبل دقيقتين",
+            "progress": 50
+          },
+          {
+            "id": "error",
+            "label": "فشل الحفظ /// ERROR_PAYLOAD",
+            "title": "تعذر حفظ التعديلات على البنية",
+            "body": "فشل التحقق من صحة مفتاح الأمان للطلب (Token Expired). يرجى إعادة تسجيل الجلسة والمحاولة ثانية.",
+            "time": "منذ قليل",
+            "progress": 25
+          },
+          {
+            "id": "info",
+            "label": "تحديث بيئة التطوير /// RELEASE",
+            "title": "إصدار تجريبي جديد متاح (v1.4.2)",
+            "body": "تم رفع حزم التحسين لمكتبة الاتصال السحابي. يمكنك إعادة تحميل الصفحة لاختبار الميزات الجديدة.",
+            "time": "STAGING",
+            "progress": 100
+          }
+        ]
+      },
+      "offline": {
+        "title": "لا يوجد اتصال بالإنترنت",
+        "note": "نحاول تلقائياً إعادة تأسيس الجلسة مع خوادم وميض السحابية",
+        "reconnecting": "(Reconnecting...)",
+        "retry": "إعادة المحاولة الآن",
+        "restore": "تمت استعادة الاتصال بخوادم وميض بنجاح."
+      },
+      "variants": [
+        { "id": "success", "label": "نجاح" },
+        { "id": "warning", "label": "تحذير" },
+        { "id": "error", "label": "خطأ" },
+        { "id": "info", "label": "معلومة" }
+      ],
+      "notFound": {
+        "code": "404 : NOT FOUND",
+        "eyebrow": "/// المسار غير موجود في الشبكة",
+        "title": "تعذّر العثور على هذه الصفحة",
+        "body": "افتح الرئيسية للعودة إلى صفحات وميض.",
+        "action": "العودة إلى الرئيسية",
+        "secondary": "تصفح المشاريع"
+      },
+      "internalError": {
+        "code": "500 : INTERNAL FAILURE",
+        "eyebrow": "/// فشل داخلي في النواة",
+        "title": "تعذّر إكمال الطلب",
+        "body": "يمكنك المحاولة مرة أخرى بعد قليل.",
+        "action": "إعادة المحاولة",
+        "secondary": "العودة إلى الرئيسية"
+      },
+      "loading": "جارٍ التحميل",
+      "dismiss": "إغلاق الإشعار"
+    }
+  }
+}

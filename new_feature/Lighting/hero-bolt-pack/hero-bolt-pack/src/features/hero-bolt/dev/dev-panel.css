@@ -1,0 +1,23 @@
+.bolt-dev-panel {
+  position: fixed;
+  z-index: 10;
+  top: 12px;
+  left: 12px;
+  direction: rtl;
+  max-width: 220px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #e8ecff;
+  background: rgba(10, 16, 48, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(34, 229, 255, 0.35);
+  border-radius: 14px;
+}
+.bolt-dev-panel summary { cursor: pointer; font-weight: 600; color: #22e5ff; list-style: none; }
+.bolt-dev-panel label { display: flex; align-items: center; gap: 8px; margin-top: 8px; cursor: pointer; }
+.bolt-dev-panel input[type='checkbox'] { accent-color: #22e5ff; width: 16px; height: 16px; }
+.bolt-dev-panel select {
+  width: 100%; margin-top: 8px; padding: 5px; color: #fff;
+  background: #0d1540; border: 1px solid #2b3578; border-radius: 8px;
+}

@@ -1,0 +1,50 @@
+/* رموز وميض الدلالية: تُعرَّف مرة واحدة حسب وظيفتها، ويستهلكها Tailwind. */
+
+:root {
+  color-scheme: dark;
+
+  /* ألوان الهوية الثابتة (لا تتغيّر مع الثيم) */
+  --wameed-night: #0a1128;
+  --wameed-royal: #13235b;
+  --wameed-neon: #00d4ff;
+  --wameed-snow: #f4f7ff;
+  --wameed-mist: #8a94b8;
+
+  /* الأسطح والنصوص */
+  --surface-canvas: #0a1128;
+  --surface-panel: #13235b;
+  --surface-panel-soft: #101b44;
+  --surface-panel-deep: #08122c;
+  --surface-line: #1b2c6b;
+  --ink: #f4f7ff;
+  --ink-muted: #8a94b8;
+
+  /* التمييز والتوهج */
+  --accent: #00d4ff;
+  --accent-ink: #0a1128;
+  --accent-soft: rgb(0 212 255 / 0.12);
+  --accent-glow: rgb(0 212 255 / 0.4);
+  --tech-ink: #00d4ff;
+  --danger-ink: #ffb4ab;
+  --maze-line: #13235b;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --surface-canvas: #f4f7ff;
+  --surface-panel: #ffffff;
+  --surface-panel-soft: #e9effc;
+  --surface-panel-deep: #dfe7f8;
+  --surface-line: #c8d3ea;
+  --ink: #0a1128;
+  --ink-muted: #56627d;
+
+  --accent: #007a99;
+  --accent-ink: #f4f7ff;
+  --accent-soft: rgb(0 122 153 / 0.12);
+  --accent-glow: rgb(0 122 153 / 0.22);
+  --tech-ink: #005567;
+  --danger-ink: #8f1a12;
+  --maze-line: #b9c6e4;
+}

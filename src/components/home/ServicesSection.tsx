@@ -1,0 +1,34 @@
+import type { HomeServices, Service } from "../../content/types";
+import { ServiceCard } from "./ServiceCard";
+
+export function ServicesSection({
+  copy,
+  services,
+}: {
+  copy: HomeServices;
+  services: Service[];
+}) {
+  return (
+    <section id="services" className="scroll-mt-24 py-16 lg:py-24">
+      <div className="max-w-2xl">
+        <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-accent">
+          <bdi>Technical capabilities</bdi>
+        </p>
+        <h2 className="mt-3 text-3xl font-black tracking-tight text-ink sm:text-4xl">
+          {copy.title}
+        </h2>
+        <p className="mt-3 text-base leading-8 text-muted">{copy.summary}</p>
+      </div>
+
+      <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2 lg:gap-6">
+        {services.map((service) => (
+          <ServiceCard
+            key={service.id}
+            service={service}
+            technologiesLabel={copy.technologies}
+          />
+        ))}
+      </div>
+    </section>
+  );
+}

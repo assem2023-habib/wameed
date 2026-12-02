@@ -1,0 +1,114 @@
+import { useEffect, useRef, useState } from "react";
+
+import { Icon } from "../ui/Icon";
+import { BrandLockup } from "./BrandMark";
+import { ThemeToggle } from "./ThemeToggle";
+
+export interface NavItem {
+  id: string;
+  label: string;
+  href: string;
+}
+
+interface SiteHeaderProps {
+  brand: string;
+  nav: NavItem[];
+  cta: { label: string; href: string };
+  controls: { menu: string; light: string; dark: string };
+}
+
+export function SiteHeader({ brand, nav, cta, controls }: SiteHeaderProps) {
+  const [open, setOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      setOpen(false);
+      menuButton.current?.focus();
+    };
+
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [open]);
+
+  const navLink =
+    "text-[15px] text-muted transition-colors hover:text-accent focus-visible:text-accent";
+
+  return (
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-line/70 bg-canvas/85 backdrop-blur-xl">
+      <div className="mx-auto grid h-20 w-full max-w-7xl grid-cols-[1fr_auto] items-center gap-4 px-6 lg:grid-cols-[1fr_auto_1fr]">
+        <a
+          href="#top"
+          className="justify-self-start rounded-brand focus-visible:outline-2"
+          aria-label={brand}
+        >
+          <BrandLockup name={brand} />
+        </a>
+
+        <nav
+          aria-label={brand}
+          className="hidden items-center gap-5 justify-self-center lg:flex"
+        >
+          {nav.map((item) => (
+            <a key={item.id} href={item.href} className={navLink}>
+              {item.label}
+            </a>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-2.5 justify-self-end">
+          <a
+            href={cta.href}
+            className="hidden items-center justify-center rounded-full bg-accent px-6 py-2.5 text-sm font-bold text-accent-ink shadow-[0_0_20px_var(--accent-glow)] transition-all hover:brightness-110 hover:shadow-[0_0_30px_var(--accent-glow)] active:scale-[0.98] sm:inline-flex"
+          >
+            {cta.label}
+          </a>
+
+          <ThemeToggle labels={{ light: controls.light, dark: controls.dark }} />
+
+          <button
+            ref={menuButton}
+            type="button"
+            aria-expanded={open}
+            aria-controls="mobile-nav"
+            aria-label={controls.menu}
+            onClick={() => setOpen((value) => !value)}
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line/80 text-ink transition-colors hover:border-accent/70 hover:text-accent lg:hidden"
+          >
+            <Icon name={open ? "close" : "menu"} className="h-5 w-5" />
+          </button>
+        </div>
+      </div>
+
+      {open ? (
+        <div
+          id="mobile-nav"
+          className="border-t border-line/70 bg-canvas/95 px-6 pb-6 pt-3 backdrop-blur-xl lg:hidden"
+        >
+          <nav className="flex flex-col">
+            {nav.map((item) => (
+              <a
+                key={item.id}
+                href={item.href}
+                onClick={() => setOpen(false)}
+                className="border-b border-line/50 py-3 text-base text-ink last:border-b-0 hover:text-accent"
+              >
+                {item.label}
+              </a>
+            ))}
+          </nav>
+          <a
+            href={cta.href}
+            onClick={() => setOpen(false)}
+            className="mt-4 flex items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-bold text-accent-ink"
+          >
+            {cta.label}
+          </a>
+        </div>
+      ) : null}
+    </header>
+  );
+}

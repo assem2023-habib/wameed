@@ -18,7 +18,7 @@
 ## المحتوى ومسؤوليات الملفات
 
 - `notFound` و`internalError` يحويان عنوانًا ونصًا وإجراءً، و`variants` تربط المعرّف بالتسمية المترجمة. نصوص إرسال الطلب تبقى في عقد النموذج؛ تمرّر إلى مكوّن الإشعار كقيم.
-- `src/pages/ErrorPage.tsx` يستقبل الحالة واللغة والرابط. `src/components/feedback/{Notice,Skeleton,ConnectionBanner}.tsx` يعرض الحالات. يعين خادم الملفات رموز HTTP. خطأ `/api/contact` يعيد استجابة API ولا يستبدل وثيقة الصفحة.
+- `src/pages/ErrorPage.tsx` يستقبل الحالة واللغة والرابط. `src/components/feedback/{Notice,Skeleton,ConnectionBanner}.tsx` يعرض الحالات. يعين Vercel رموز HTTP للناتج الثابت والدوال. خطأ `/api/contact` يعيد استجابة API ولا يستبدل وثيقة الصفحة.
 
 ## تسلسل التنفيذ
 

@@ -1,0 +1,1809 @@
+{
+  "locale": "en",
+  "meta": {
+    "title": "Wameed | Mobile apps and web systems",
+    "description": "Explore Wameed’s services, team and process, and tell us about your project."
+  },
+  "site": {
+    "name": "Wameed",
+    "channelLinks": {
+      "whatsapp": "https://wa.me/AssemHb2026",
+      "telegram": "https://t.me/EngAssem2026"
+    },
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "projects": "Our work",
+      "process": "Process",
+      "team": "Team",
+      "demo": "demo",
+      "contact": "Contact"
+    },
+    "controls": {
+      "menu": "Menu",
+      "skip": "Skip to content",
+      "language": "العربية",
+      "light": "Light mode",
+      "dark": "Dark mode"
+    },
+    "channels": {
+      "whatsapp": "Chat on WhatsApp",
+      "telegram": "Contact us on Telegram",
+      "email": "Email",
+      "github": "GitHub"
+    }
+  },
+  "home": {
+    "hero": {
+      "lead": "We turn your idea into an app",
+      "accent": "built for speed and quality",
+      "summary": "We design and build mobile apps, web systems and dashboards, and support you after launch.",
+      "primary": "Start your project",
+      "secondary": "Explore our services",
+      "metrics": [
+        {
+          "id": "team-size",
+          "label": "Engineering team",
+          "value": "3 developers",
+          "note": "Dedicated project work"
+        },
+        {
+          "id": "delivery",
+          "label": "Average delivery",
+          "value": "14–30 days",
+          "note": "From idea to launch"
+        },
+        {
+          "id": "performance",
+          "label": "Compatibility and performance",
+          "value": "99.9%",
+          "note": "Stability standards"
+        },
+        {
+          "id": "support",
+          "label": "Ongoing support",
+          "value": "30+ days",
+          "note": "Post-launch support"
+        }
+      ]
+    },
+    "values": {
+      "title": "Our engineering values",
+      "summary": "The principles we follow on every project.",
+      "items": [
+        {
+          "id": "professional",
+          "label": "Professionalism"
+        },
+        {
+          "id": "design",
+          "label": "Modern design"
+        },
+        {
+          "id": "delivery",
+          "label": "Timely delivery"
+        },
+        {
+          "id": "quality",
+          "label": "Quality"
+        },
+        {
+          "id": "price",
+          "label": "Fair pricing"
+        },
+        {
+          "id": "follow-up",
+          "label": "Post-launch support"
+        },
+        {
+          "id": "ownership",
+          "label": "Accountability"
+        }
+      ]
+    },
+    "services": {
+      "title": "Our four services",
+      "summary": "Software for small businesses and startups.",
+      "technologies": "Technologies"
+    },
+    "process": {
+      "title": "How we work",
+      "summary": "Four stages from your idea to launch and support."
+    },
+    "team": {
+      "title": "The Wameed team",
+      "summary": "Three engineers working directly with you."
+    },
+    "contact": {
+      "title": "Let’s start your project",
+      "summary": "Tell us about your idea so we can discuss timing and cost.",
+      "channels": "Contact channels",
+      "promiseTitle": "Our commitment",
+      "promise": "We test what we build and support you after delivery.",
+      "form": {
+        "services": "Choose your project type",
+        "name": "Name",
+        "contact": "WhatsApp number or Telegram handle",
+        "idea": "Tell us about your project",
+        "submit": "Send project details",
+        "sending": "Sending",
+        "success": "We received your project details.",
+        "invalid": "Check the highlighted fields.",
+        "required": "This field is required.",
+        "selectService": "Choose at least one service.",
+        "rateLimited": "Please wait before trying again.",
+        "error": "We could not confirm delivery. You can try again."
+      }
+    },
+    "footer": {
+      "intro": "Wameed software studio",
+      "studio": "Studio",
+      "channels": "Official channels",
+      "availability": "Availability",
+      "availabilityText": "Contact us about availability for your project.",
+      "rights": "All rights reserved."
+    }
+  },
+  "services": [
+    {
+      "id": "mobile",
+      "title": "Mobile apps",
+      "summary": "Apps for Android and iOS.",
+      "technologies": [
+        "Flutter",
+        "Firebase",
+        "State Management"
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Web platforms",
+      "summary": "Responsive web platforms for business operations.",
+      "technologies": [
+        "Laravel",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": "dashboard",
+      "title": "Admin dashboards",
+      "summary": "Dashboards for managing users and reports.",
+      "technologies": [
+        "Custom Dashboard",
+        "REST API Integration",
+        "Charts & Analytics"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend and APIs",
+      "summary": "Backend services connecting apps and data.",
+      "technologies": [
+        "NestJS",
+        "PostgreSQL",
+        "Redis",
+        "Docker"
+      ]
+    }
+  ],
+  "processSteps": [
+    {
+      "id": "discover",
+      "order": 1,
+      "title": "Understand your idea",
+      "summary": "We clarify requirements and priorities."
+    },
+    {
+      "id": "design",
+      "order": 2,
+      "title": "Design",
+      "summary": "We design the interface and user experience."
+    },
+    {
+      "id": "build",
+      "order": 3,
+      "title": "Build",
+      "summary": "We build and test the system."
+    },
+    {
+      "id": "launch",
+      "order": 4,
+      "title": "Launch and support",
+      "summary": "We launch the product and monitor its performance."
+    }
+  ],
+  "team": [
+    {
+      "id": "assem",
+      "name": "Assem",
+      "role": "Full-Stack & Backend Architect",
+      "bio": "Designs backend and cloud systems.",
+      "skills": [
+        "NestJS",
+        "PostgreSQL",
+        "Docker"
+      ]
+    },
+    {
+      "id": "sama",
+      "name": "Sama",
+      "role": "UI/UX & Mobile Engineer",
+      "bio": "Designs user experiences and builds mobile apps.",
+      "skills": [
+        "Flutter",
+        "Figma",
+        "Firebase"
+      ]
+    },
+    {
+      "id": "haidar",
+      "name": "Haidar",
+      "role": "Web & Systems Developer",
+      "bio": "Builds web platforms and dashboards.",
+      "skills": [
+        "Laravel",
+        "TypeScript",
+        "REST API"
+      ]
+    }
+  ],
+  "pages": {
+    "services": {
+      "eyebrow": "// ARCHITECTURAL CAPABILITIES & SERVICES",
+      "title": "Precision engineering from idea to production servers",
+      "summary": "At Wameed we build solid software systems and highly responsive cloud and mobile application engineering. We design every line of code and data path to withstand accelerating operational load and give your project a decisive competitive edge.",
+      "sla": [
+        {
+          "id": "latency",
+          "value": "< 85ms",
+          "label": "P95 response",
+          "tone": "accent"
+        },
+        {
+          "id": "quality",
+          "value": "100%",
+          "label": "Documented, sound code",
+          "tone": "ink"
+        },
+        {
+          "id": "warranty",
+          "value": "30+ days",
+          "label": "Live warranty and support",
+          "tone": "accent"
+        }
+      ],
+      "cards": {
+        "eyebrow": "// CORE SPECIFICATIONS",
+        "title": "The four approved architecture services",
+        "note": "Built to clean-code and distributed-architecture standards",
+        "deliverables": "Engineering deliverables:",
+        "technologies": "Technologies:"
+      },
+      "serviceCards": [
+        {
+          "serviceId": "mobile",
+          "module": "SERVICE_MODULE_01",
+          "tag": "CROSS-PLATFORM",
+          "title": "Advanced mobile apps",
+          "summary": "Android and iOS apps on a single, highly efficient codebase. We work offline-first with clean interactive interfaces running at 60 frames per second.",
+          "deliverables": [
+            "Polished interfaces with custom UX/UI",
+            "Advanced push notifications (FCM)",
+            "Payment gateway integration with secured transactions",
+            "Full submission and publishing on App Store and Google Play"
+          ],
+          "technologies": [
+            "Flutter",
+            "Dart",
+            "Firebase",
+            "SQLite / Hive",
+            "WebSockets"
+          ]
+        },
+        {
+          "serviceId": "web",
+          "module": "SERVICE_MODULE_02",
+          "tag": "RTL FIRST",
+          "title": "Web systems and cloud platforms",
+          "summary": "Websites, stores and subscription platforms (SaaS) built to current performance and speed standards, with native right-to-left Arabic support and advanced search ranking.",
+          "deliverables": [
+            "Rich interfaces with an SPA/SSR experience",
+            "Real-time data processing and live updates",
+            "Solid payment and invoicing integration",
+            "Data protection with JWT/OAuth authentication"
+          ],
+          "technologies": [
+            "Laravel",
+            "TypeScript",
+            "React / Next.js",
+            "Tailwind CSS",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "serviceId": "dashboard",
+          "module": "SERVICE_MODULE_03",
+          "tag": "RBAC SECURITY",
+          "title": "Control panels and operations",
+          "summary": "Precise central dashboards for orders, staff, inventory and complex financial reports. Built for heavy daily workload and strict, multi-layered access control.",
+          "deliverables": [
+            "Live data panels and dynamic charts",
+            "Direct report export to Excel / PDF",
+            "Precise staff role and permission management (RBAC)",
+            "Workflow automation and audit logs"
+          ],
+          "technologies": [
+            "Custom UI Components",
+            "RESTful APIs",
+            "Chart.js",
+            "Role Matrix System"
+          ]
+        },
+        {
+          "serviceId": "backend",
+          "module": "SERVICE_MODULE_04",
+          "tag": "HIGH-THROUGHPUT",
+          "title": "Backend and cloud APIs",
+          "summary": "Modern server architecture and strong databases designed to absorb hundreds of thousands of concurrent requests per second with minimal resource use and maximum stability and security.",
+          "deliverables": [
+            "RESTful and GraphQL API design",
+            "High-speed caching layers with Redis",
+            "Complete technical documentation to OpenAPI / Swagger",
+            "Automated delivery with Docker and cloud containers"
+          ],
+          "technologies": [
+            "NestJS / Node.js",
+            "PostgreSQL",
+            "Redis",
+            "Docker",
+            "CI/CD Pipeline"
+          ]
+        }
+      ],
+      "engagements": {
+        "eyebrow": "// COLLABORATION FRAMEWORKS",
+        "title": "Engagement models and the delivery path",
+        "summary": "Transparent, milestone-based ways of working that fit startups, founders and organisations scaling up."
+      },
+      "tiers": [
+        {
+          "id": "mvp",
+          "eyebrow": "TIER_01 // RAPID LAUNCH",
+          "title": "The rapid MVP launch",
+          "summary": "A complete functional prototype for founders and startups to test the market and attract investors in the shortest time at the lowest operating cost.",
+          "specs": [
+            {
+              "label": "Estimated duration:",
+              "value": "3 - 6 weeks"
+            },
+            {
+              "label": "Methodology:",
+              "value": "Agile Sprints",
+              "accent": true
+            }
+          ],
+          "includes": [
+            "Design and build only the core functionality",
+            "Prepare the architecture for future scale",
+            "14 days of warranty and follow-up after delivery"
+          ],
+          "cta": "Request an MVP study"
+        },
+        {
+          "id": "platform",
+          "eyebrow": "TIER_02 // RECOMMENDED",
+          "badge": "Full option",
+          "featured": true,
+          "title": "The full platform",
+          "summary": "Engineering an integrated system (mobile app + cloud web platform + central admin dashboard + distributed backend) for businesses and complete digital transformation.",
+          "specs": [
+            {
+              "label": "Estimated duration:",
+              "value": "8 - 14 weeks",
+              "accent": true
+            },
+            {
+              "label": "Methodology:",
+              "value": "End-to-End Enterprise"
+            }
+          ],
+          "includes": [
+            "Architecture that scales to millions of visits",
+            "Strict load and security testing",
+            "Comprehensive 45-day warranty, maintenance and monitoring"
+          ],
+          "cta": "Start the full platform"
+        },
+        {
+          "id": "support",
+          "eyebrow": "TIER_03 // CONTINUOUS RETAINER",
+          "title": "Engineering support and partnership",
+          "summary": "A dedicated engineering team working as a direct extension of your company to maintain systems, add features, improve performance and raise infrastructure efficiency.",
+          "specs": [
+            {
+              "label": "Contract:",
+              "value": "Monthly / quarterly"
+            },
+            {
+              "label": "Response:",
+              "value": "Custom SLA < 2h",
+              "accent": true
+            }
+          ],
+          "includes": [
+            "24/7 live monitoring and instant error alerts",
+            "Continuous database and server optimisation",
+            "Regular features and updates without downtime"
+          ],
+          "cta": "Request a dedicated team"
+        }
+      ],
+      "quality": {
+        "eyebrow": "// ENGINEERING MANIFESTO",
+        "title": "Wameed engineering quality pillars"
+      },
+      "qualityItems": [
+        {
+          "id": "code",
+          "title": "Clean, documented code",
+          "summary": "We hold to SOLID design and write readable, organised code in your own Git repository, with full documentation any team can take over."
+        },
+        {
+          "id": "security",
+          "title": "Strict secure defaults",
+          "summary": "Protection against XSS, CSRF and SQL injection, encryption of sensitive data, and firewalls around servers and APIs."
+        },
+        {
+          "id": "performance",
+          "title": "Performance and load testing",
+          "summary": "Measuring capacity and simulating thousands of concurrent users to prove the system holds before it reaches production servers."
+        },
+        {
+          "id": "support",
+          "title": "Support we stand behind",
+          "summary": "Our relationship does not end at handover; we watch the servers right after launch and step in immediately on any unexpected behaviour."
+        }
+      ],
+      "cta": {
+        "badge": "Ready to build this quarter",
+        "title": "Have a project idea or a system your organisation needs?",
+        "summary": "Talk directly to Wameed engineers to review your requirements and get a recommended architecture, timeline and estimate with no obligation.",
+        "primary": "Book your technical session",
+        "secondary": "Send a requirements document (RFP)"
+      }
+    },
+    "projects": {
+      "eyebrow": "SELECTED WORK · WAMEED PORTFOLIO",
+      "title": "A record of technical delivery",
+      "summary": "Software systems built to strict standards of efficiency, security and extreme scalability. From offline mobile applications to complex real-time tracking systems.",
+      "stat": {
+        "label": "Stable delivery rate",
+        "value": "99.98%",
+        "note": "UPTIME & RELIABILITY"
+      },
+      "filters": [
+        {
+          "id": "all",
+          "label": "All",
+          "latin": "",
+          "count": true
+        },
+        {
+          "id": "mobile",
+          "label": "Mobile apps",
+          "latin": "MOBILE"
+        },
+        {
+          "id": "logistics",
+          "label": "Logistics and tracking",
+          "latin": "LOGISTICS"
+        },
+        {
+          "id": "offline",
+          "label": "Offline-first",
+          "latin": "OFFLINE-FIRST"
+        },
+        {
+          "id": "dashboard",
+          "label": "Dashboards",
+          "latin": "CLOUD & WEB"
+        }
+      ],
+      "empty": "No projects in this category.",
+      "reset": "Show all projects",
+      "resultPrefix": "Filtered results:",
+      "projects": [
+        {
+          "id": "shahrazed",
+          "category": "mobile",
+          "badge": "ENGINEERED BY WAMEED // PROD-01",
+          "meta": "E-COMMERCE · MOBILE ENGINE",
+          "title": "Shahrazed project",
+          "summary": "A complete, exceptionally fast digital clothing store, built with dynamic interactive banners and a deliberate dual-API architecture separating guest and returning customers, which cut load time by 42%.",
+          "metrics": [
+            {
+              "id": "latency",
+              "label": "Response time",
+              "value": "84ms P95",
+              "tone": "accent"
+            },
+            {
+              "id": "payment",
+              "label": "Payment processing",
+              "value": "99.99%",
+              "tone": "ink"
+            },
+            {
+              "id": "data",
+              "label": "Data model",
+              "value": "Relational",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical architecture pillars:",
+          "technologies": [
+            {
+              "label": "Flutter v3.x"
+            },
+            {
+              "label": "Node.js Enterprise"
+            },
+            {
+              "label": "PostgreSQL Cluster"
+            },
+            {
+              "label": "Dual API Auth Routing",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/shahrazed.jpg",
+            "alt": "Shahrazed app on a phone: a clothing store screen with interactive banners and a product grid",
+            "title": "Screen Flow: Guest to Checkout",
+            "tag": "FLUTTER UI"
+          },
+          "telemetry": {
+            "label": "View telemetry",
+            "title": "LOG // API_PIPELINE: ACTIVE",
+            "tag": "SSL/TLS 1.3",
+            "lines": [
+              "GUEST_ENDPOINT: /api/v2/catalog [CACHE HIT: 94%]",
+              "CUSTOMER_ENDPOINT: /api/v2/user/session [TOKEN ROTATION: OK]"
+            ]
+          },
+          "features": [
+            {
+              "id": "storefront",
+              "title": "Browse the catalog",
+              "summary": "A storefront with interactive banners and a product grid that runs smoothly on mobile."
+            },
+            {
+              "id": "dual-api",
+              "title": "Guest and customer paths",
+              "summary": "Separate APIs for guest visitors and active customers, which cut load time."
+            },
+            {
+              "id": "checkout",
+              "title": "Checkout",
+              "summary": "A short purchase path with payment gateway integration and secured transactions."
+            }
+          ]
+        },
+        {
+          "id": "jeeb",
+          "category": "logistics",
+          "badge": "VERIFIED BY WAMEED CORE // 02",
+          "meta": "LOGISTICS · LIFECYCLE DISPATCH",
+          "title": "Jeeb project",
+          "summary": "A smart logistics system for routing and tracking live shipments. It follows each order through every stage of its lifecycle, from creation and confirmation through consolidation and assignment to final delivery, using lightweight WebSockets and a Redis Streams backbone.",
+          "metrics": [
+            {
+              "id": "accuracy",
+              "label": "Tracking accuracy",
+              "value": "< 1.5M",
+              "tone": "accent"
+            },
+            {
+              "id": "messages",
+              "label": "Messages per second",
+              "value": "12,500/s",
+              "tone": "ink"
+            },
+            {
+              "id": "bandwidth",
+              "label": "Data consumption",
+              "value": "-68%",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical stack:",
+          "technologies": [
+            {
+              "label": "NestJS TypeScript"
+            },
+            {
+              "label": "PostgreSQL + PostGIS"
+            },
+            {
+              "label": "Redis Pub/Sub"
+            },
+            {
+              "label": "Event-Driven Architecture",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "aside": "Kafka/WebSocket Streams Ready",
+          "preview": {
+            "kind": "radar",
+            "title": "LIVE TRACKING RADAR",
+            "tag": "LATENCY: 12ms",
+            "chips": [
+              "PUB/SUB: Redis 7.2",
+              "GEO: PostGIS Engine"
+            ]
+          },
+          "features": [
+            {
+              "id": "delivery-tracking",
+              "title": "Track deliveries",
+              "summary": "Follow a shipment through every stage: creation and confirmation, consolidation and assignment, then delivery."
+            },
+            {
+              "id": "live-stream",
+              "title": "Light live streaming",
+              "summary": "A lightweight WebSocket connection over Redis Streams keeps status current."
+            },
+            {
+              "id": "dispatch",
+              "title": "Routing and assignment",
+              "summary": "Shipments are distributed across routes and teams with their current location."
+            }
+          ]
+        },
+        {
+          "id": "shift-pay",
+          "category": "offline",
+          "badge": "WAMEED ARCHITECTURE // OFFLINE-03",
+          "meta": "LOCAL-FIRST · PAYROLL & ERP",
+          "title": "Shift Pay project",
+          "summary": "A specialised engineering solution for managing staff shifts, payroll and live inventory in restaurants and small shops. Designed to a strict offline-first standard, the system runs at full operational and computational capacity with no network, syncing encrypted data as soon as a connection returns.",
+          "metrics": [
+            {
+              "id": "network",
+              "label": "Network dependency",
+              "value": "0% Zero Net",
+              "tone": "accent"
+            },
+            {
+              "id": "conflict",
+              "label": "Conflict resolution",
+              "value": "CRDT Logic",
+              "tone": "ink"
+            },
+            {
+              "id": "sync",
+              "label": "Sync time",
+              "value": "0.4s",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technologies used:",
+          "technologies": [
+            {
+              "label": "Flutter Desktop & Tablet"
+            },
+            {
+              "label": "Embedded SQLite Engine"
+            },
+            {
+              "label": "AES-256 Local Encryption"
+            },
+            {
+              "label": "Conflict-Free Replicated Data",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "aside": "POS Hardware Compatible",
+          "preview": {
+            "kind": "sqlite",
+            "title": "LOCAL SQLITE INSTANCE",
+            "tag": "OFFLINE_ACTIVE",
+            "rows": [
+              {
+                "label": "Active Shift: #S-882",
+                "value": "08:42:11",
+                "accent": true
+              },
+              {
+                "label": "Staff Clocked In:",
+                "value": "14 Members"
+              },
+              {
+                "label": "Sync Buffer:",
+                "value": "0 Pending Trans"
+              }
+            ],
+            "progress": 80,
+            "code": "> DB_EXEC: UPDATE inventory_ledger SET stock_qty = stock_qty - 1 WHERE sku = 'R-291'"
+          },
+          "features": [
+            {
+              "id": "offline-shifts",
+              "title": "Offline shift management",
+              "summary": "Staff shifts can be managed at full capability even without an internet connection."
+            },
+            {
+              "id": "payroll-inventory",
+              "title": "Local payroll and inventory",
+              "summary": "Payroll calculation and stock movement happen on the device with no network."
+            },
+            {
+              "id": "encrypted-sync",
+              "title": "Encrypted sync",
+              "summary": "Encrypted data syncs as soon as a connection returns, with CRDT conflict resolution."
+            }
+          ]
+        },
+        {
+          "id": "nexus-cloud-engine",
+          "category": "dashboard",
+          "badge": "CERTIFIED BY WAMEED // CLOUD-04",
+          "meta": "CONTROL PLANE · CLOUD CONSOLE",
+          "title": "Nexus Cloud Engine",
+          "summary": "A unified web platform for central monitoring and administration, built for large operations teams. It combines dense real-time analytics with strict access control, processing over 4 million daily events through one highly responsive console.",
+          "metrics": [
+            {
+              "id": "memory",
+              "label": "Memory footprint",
+              "value": "< 45MB Heap",
+              "tone": "accent"
+            },
+            {
+              "id": "refresh",
+              "label": "Render rate",
+              "value": "60 FPS Render",
+              "tone": "ink"
+            },
+            {
+              "id": "security",
+              "label": "Security level",
+              "value": "SOC2 Type II",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Software architecture:",
+          "technologies": [
+            {
+              "label": "React / Next.js 14 App Router"
+            },
+            {
+              "label": "Tailwind CSS High Velocity"
+            },
+            {
+              "label": "ClickHouse Analytics"
+            },
+            {
+              "label": "Role-Based Granular Access",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "aside": "Lighthouse Score: 99/100",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/nexus.jpg",
+            "alt": "Nexus Cloud Engine dashboard: a dark analytics console with charts and live metrics",
+            "title": "Next.js 14 SSR & WebSocket",
+            "tag": "ZERO-DRIFT METRICS"
+          },
+          "features": [
+            {
+              "id": "monitoring",
+              "title": "System monitoring",
+              "summary": "The console brings system indicators together instead of tracking several tools."
+            },
+            {
+              "id": "realtime-analytics",
+              "title": "Real-time analytics",
+              "summary": "Streaming events are processed and shown in one highly responsive console."
+            },
+            {
+              "id": "access-control",
+              "title": "Granular permissions",
+              "summary": "Access control for every operational role inside the same console."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "pill": "Certified and built under Wameed engineers",
+        "eyebrow": "INITIATE ARCHITECTURAL CONSULTATION",
+        "title": "Do you have complex software requirements?",
+        "summary": "Wameed engineers are ready to turn complex requirements into exceptionally stable, fast software, delivered precisely with standard code quality.",
+        "primary": "Start an engineering conversation",
+        "secondary": "Review code and standards"
+      }
+    },
+    "projectDetail": {
+      "back": "Back to the portfolio",
+      "featuresTitle": "Project features",
+      "technicalTitle": "Technical details",
+      "metricsTitle": "Documented metrics",
+      "nextTitle": "Next step",
+      "nextSummary": "Is your project similar to this work? Send the requirements and we reply with a clear delivery plan.",
+      "reviewLink": "Review the rest of the work",
+      "notFoundTitle": "This project does not exist",
+      "notFoundSummary": "The link may be old or the identifier incorrect. You can browse the rest of the work from the portfolio.",
+      "notFoundAction": "Back to the portfolio"
+    },
+    "team": {
+      "eyebrow": "ENGINEERING FORCE & SPRINT PROTOCOLS // Team and workflow",
+      "status": "CORE_SYSTEM: ONLINE",
+      "cadence": "SPRINT CADENCE: V4.2",
+      "titleLead": "A dedicated engineering team",
+      "titleAccent": "and a disciplined method",
+      "titleTail": "from idea to launch",
+      "summary": "Wameed is a team of {count} engineers working in close sync to deliver modern, secure, high-performance software. We skip the agency model: you talk directly to the engineer building your system, inside agile and transparent cycles.",
+      "roster": {
+        "label": "Immediate assignment readiness",
+        "tag": "Q2 ACTIVE",
+        "headline": "Only {count} engineers",
+        "note": "100% focus, no middlemen or sales managers",
+        "progress": 94
+      },
+      "stats": [
+        {
+          "id": "team",
+          "value": "{count} dedicated engineers",
+          "label": "Full-Stack, Mobile, Web"
+        },
+        {
+          "id": "cycle",
+          "value": "14 to 30 days",
+          "label": "Average first-release cycle"
+        },
+        {
+          "id": "weekly",
+          "value": "Live weekly deliveries",
+          "label": "Staging preview environment"
+        },
+        {
+          "id": "support",
+          "value": "100% post-launch support",
+          "label": "Code and operations warranty"
+        }
+      ],
+      "members": {
+        "eyebrow": "SECTION_01 // THE TRIAD ENGINEERS",
+        "title": "The Wameed core team:",
+        "accent": "{count} integrated engineering minds",
+        "summary": "No juniors, no outsourcing, no account managers. You work directly with the engineers who design and build your architecture.",
+        "profiles": [
+          {
+            "memberId": "assem",
+            "icon": "server",
+            "handle": "@Assem",
+            "role": "Full-Stack & Cloud Architect",
+            "status": "ACTIVE",
+            "philosophyLabel": "Engineering philosophy",
+            "philosophy": "Cloud infrastructure that holds under heavy load; millisecond response times with the strongest encryption and process isolation.",
+            "stackLabel": "Cloud architecture stack:",
+            "stacks": [
+              {
+                "label": "NestJS"
+              },
+              {
+                "label": "Node.js"
+              },
+              {
+                "label": "PostgreSQL"
+              },
+              {
+                "label": "Docker"
+              },
+              {
+                "label": "Redis"
+              },
+              {
+                "label": "Cloud Security",
+                "accent": true
+              }
+            ],
+            "responsibilitiesLabel": "Their role in your project:",
+            "responsibilities": [
+              "Planning and securing complex databases and microservice channels",
+              "Integrating payment gateways and hardening them against attacks",
+              "Automating cloud deployment, distribution and live backups"
+            ],
+            "leadLabel": "Architecture Lead",
+            "coreTag": "ASSEM_CORE // 01"
+          },
+          {
+            "memberId": "sama",
+            "icon": "phone",
+            "handle": "@Sama",
+            "role": "UI/UX & Mobile Engineer",
+            "status": "ACTIVE",
+            "philosophyLabel": "Engineering philosophy",
+            "philosophy": "Mobile interfaces at a fluid 60 frames per second. A calm experience that brings the customer back to the app again and again.",
+            "stackLabel": "Mobile and UX stack:",
+            "stacks": [
+              {
+                "label": "Flutter"
+              },
+              {
+                "label": "Dart"
+              },
+              {
+                "label": "Firebase"
+              },
+              {
+                "label": "SQLite / Hive"
+              },
+              {
+                "label": "Figma Tokens"
+              },
+              {
+                "label": "60 FPS Native Motion",
+                "accent": true
+              }
+            ],
+            "responsibilitiesLabel": "Their role in your project:",
+            "responsibilities": [
+              "Designing interactive prototypes and a precise user experience",
+              "Building iOS and Android apps from one efficient codebase",
+              "Publishing apps on the App Store and Google Play"
+            ],
+            "leadLabel": "Client Interface Lead",
+            "coreTag": "SAMA_CORE // 02"
+          },
+          {
+            "memberId": "haidar",
+            "icon": "code",
+            "handle": "@Haidar",
+            "role": "Web & Systems Engineer",
+            "status": "ACTIVE",
+            "philosophyLabel": "Engineering philosophy",
+            "philosophy": "Interactive dashboards that turn complex data into immediate decisions, with instant browsing and live sync across the system.",
+            "stackLabel": "Web and admin systems stack:",
+            "stacks": [
+              {
+                "label": "TypeScript"
+              },
+              {
+                "label": "React"
+              },
+              {
+                "label": "Next.js SSR"
+              },
+              {
+                "label": "Laravel"
+              },
+              {
+                "label": "REST & GraphQL"
+              },
+              {
+                "label": "RBAC Security",
+                "accent": true
+              }
+            ],
+            "responsibilitiesLabel": "Their role in your project:",
+            "responsibilities": [
+              "Building admin dashboards and multi-level operator accounts",
+              "Building marketing websites that fully support search engines (SEO)",
+              "Integrating advanced APIs and live analytics reporting"
+            ],
+            "leadLabel": "Web Platform Lead",
+            "coreTag": "HAIDAR_CORE // 03"
+          }
+        ]
+      },
+      "process": {
+        "eyebrow": "SECTION_02 // 4-STAGE PRECISION WORKFLOW",
+        "title": "From idea to launch:",
+        "accent": "a transparent path with no surprises",
+        "note": "Full transparency: you see the updates every week",
+        "steps": [
+          {
+            "id": "discovery",
+            "number": "01",
+            "stage": "Stage one",
+            "title": "We understand the idea and analyse requirements",
+            "latin": "Discovery & Tech Specs",
+            "summary": "A deep engineering listening session to understand your goals, identify the audience, break the system into clear technical units, and estimate timeline and budget.",
+            "actionsLabel": "What we do in this stage:",
+            "actions": [
+              "A technical brainstorm and discussion session",
+              "Choosing the right cloud infrastructure",
+              "Fixing the exact scope and deliverables"
+            ],
+            "deliverable": "Output: technical specification document (PRD)"
+          },
+          {
+            "id": "design",
+            "number": "02",
+            "stage": "Stage two",
+            "title": "Design and user experience",
+            "latin": "UI/UX & System Blueprint",
+            "summary": "Turning ideas into live interactive screens and user flows, structuring the database, and getting your full approval before any code is written.",
+            "actionsLabel": "What we do in this stage:",
+            "actions": [
+              "Modern interface design (Figma)",
+              "Entity relationship and database diagrams (ERD)",
+              "A clickable interactive prototype"
+            ],
+            "deliverable": "Output: a complete interactive prototype and blueprint"
+          },
+          {
+            "id": "development",
+            "number": "03",
+            "stage": "Stage three",
+            "title": "Agile development",
+            "latin": "Agile Development & Sprints",
+            "summary": "Clean, flexible code with regular unit and integration tests, plus weekly demo builds and live tests so every part is tried before approval.",
+            "actionsLabel": "What we do in this stage:",
+            "actions": [
+              "Building front and back ends in step",
+              "Load, security and response testing",
+              "Providing a live staging link"
+            ],
+            "deliverable": "Output: clean code plus a weekly live staging link"
+          },
+          {
+            "id": "launch",
+            "number": "04",
+            "stage": "Stage four",
+            "title": "Launch, support and stability",
+            "latin": "Deployment & Retainer Support",
+            "summary": "Publishing to stores and preparing cloud servers for real traffic, training you to run the system, and providing 30+ days of monitoring and support at no extra cost.",
+            "actionsLabel": "What we do in this stage:",
+            "actions": [
+              "Full launch to stores and servers",
+              "Handover of all code, files and repositories",
+              "30+ days of free technical support"
+            ],
+            "deliverable": "Output: a live product and a repository you own"
+          }
+        ],
+        "sprint": {
+          "title": "Live follow-up through a dedicated sprint board",
+          "summary": "You get a dedicated Telegram/WhatsApp channel and a Trello/Notion board to follow every feature in your project minute by minute.",
+          "pills": [
+            "100% transparency",
+            "0% bureaucracy"
+          ]
+        }
+      },
+      "charter": {
+        "eyebrow": "SECTION_03 // CORE VALUES & CHANNELS",
+        "title": "Our working charter:",
+        "accent": "what we commit to you",
+        "summary": "Non-negotiable rules for every client relationship. These are not slogans but an execution charter we hold in every line of code.",
+        "values": [
+          {
+            "id": "professional",
+            "icon": "diamond",
+            "label": "Full professionalism",
+            "summary": "A professional relationship and strict respect for agreed dates."
+          },
+          {
+            "id": "design",
+            "icon": "palette",
+            "label": "Modern design",
+            "summary": "Interfaces that meet current global standards."
+          },
+          {
+            "id": "speed",
+            "icon": "speed",
+            "label": "Delivery speed",
+            "summary": "Fast delivery without weakening the code."
+          },
+          {
+            "id": "quality",
+            "icon": "verified",
+            "label": "Deep quality",
+            "summary": "Testing across real devices and screens."
+          },
+          {
+            "id": "price",
+            "icon": "wallet",
+            "label": "Fair pricing",
+            "summary": "Transparent cost with no hidden items or surprise increases."
+          },
+          {
+            "id": "follow-up",
+            "icon": "clock",
+            "label": "Continuous follow-up",
+            "summary": "Weekly contact and a full briefing on progress."
+          },
+          {
+            "id": "ownership",
+            "icon": "shield",
+            "label": "Full ownership",
+            "summary": "We stand by the work even after the system goes live."
+          }
+        ],
+        "channels": [
+          {
+            "id": "direct",
+            "title": "Direct contact, no middlemen",
+            "summary": "You speak directly to Assem, Sama or Haidar. No support agents and no bureaucracy distorting your messages."
+          },
+          {
+            "id": "channel",
+            "title": "A channel for your project",
+            "summary": "A dedicated group on Telegram, WhatsApp or Slack with the three engineers, with immediate answers and live updates."
+          },
+          {
+            "id": "handover",
+            "title": "Full source handover (Full IP)",
+            "summary": "All intellectual property, Git repositories and server accounts are handed over to you in full, with no lock-in."
+          }
+        ]
+      },
+      "cta": {
+        "pill": "READY FOR SPRINT CYCLE // ready when you are",
+        "titleLead": "Ready to start working with the",
+        "accent": "Wameed",
+        "titleTail": "engineering team?",
+        "summary": "Let us hear the idea, map the technical path, and start the first sprint within 48 hours of approving the scope.",
+        "primary": "Start your project",
+        "secondary": "Browse our portfolio",
+        "trust": [
+          "Free technical consultation",
+          "Mutual NDA signing",
+          "A direct reply within 3 hours"
+        ]
+      }
+    },
+    "process": {
+      "eyebrow": "PROCESS & DELIVERY BLUEPRINT · a fast delivery method",
+      "titleLead": "From the first idea to production in",
+      "titleAccent": "four disciplined steps",
+      "titleTail": "you can rely on",
+      "summary": "We replace vague promises with a precise engineering path: flexible weekly sprints, absolute moment-to-moment transparency, a live preview every 48 hours, and full handover of your source code with no surprises.",
+      "metrics": [
+        {
+          "id": "cycle",
+          "icon": "clock",
+          "value": "7 — 14 days",
+          "label": "Initial delivery cycle"
+        },
+        {
+          "id": "staging",
+          "icon": "verified",
+          "value": "Every 48 hours",
+          "label": "Live staging link"
+        },
+        {
+          "id": "ip",
+          "icon": "shield",
+          "value": "100% yours",
+          "label": "Code and data ownership (IP)"
+        },
+        {
+          "id": "warranty",
+          "icon": "headset",
+          "value": "30-day warranty",
+          "label": "Support and operational stability"
+        }
+      ],
+      "stages": {
+        "eyebrow": "EXECUTION PIPELINE",
+        "title": "The project journey in detail: direct with the engineers",
+        "note": "Every stage has fixed tasks and time-bound outputs, with a strict quality gate before the next stop.",
+        "steps": [
+          {
+            "id": "discover",
+            "step": "STEP 01",
+            "duration": "2 — 4 working days",
+            "title": "Discovery and requirements engineering",
+            "latin": "Discovery & Architecture Blueprint",
+            "badgeTitle": "A direct session, no middlemen",
+            "badgeNote": "The systems architect and responsible engineer",
+            "whatTitle": "What happens in this stage?",
+            "what": "An intensive technical workshop to analyse use cases, audit security constraints, choose the infrastructure that fits expected growth, and write the product requirements document (PRD) to avoid later scope drift.",
+            "deliverablesLabel": "Approved deliverables:",
+            "deliverables": [
+              "Technical requirements document (PRD)",
+              "Entity relationship and database diagram (ERD)",
+              "A firm project timeline"
+            ],
+            "visual": {
+              "kind": "diagram",
+              "topLeft": "SYS_ARCH_V1",
+              "topRight": "INIT_PASS",
+              "footerLeft": "Scope: 100% Clear",
+              "footerRight": "APPROVED"
+            }
+          },
+          {
+            "id": "design",
+            "step": "STEP 02",
+            "duration": "3 — 6 working days",
+            "title": "Interactive design and interface engineering",
+            "latin": "UI/UX & High-Fidelity Prototype",
+            "badgeTitle": "Global accessibility standards",
+            "badgeNote": "Strict WCAG AA compliance",
+            "whatTitle": "What happens in this stage?",
+            "what": "We build a design system for your product and map every user flow with high-fidelity simulation. Not a line of code is written until you test the prototype and approve it in full.",
+            "deliverablesLabel": "Approved deliverables:",
+            "deliverables": [
+              "A clickable prototype",
+              "A component and design-token library",
+              "A written, dated interface approval"
+            ],
+            "visual": {
+              "kind": "figma",
+              "topLeft": "Figma Flow",
+              "topRight": "120 fps test",
+              "footerRight": "Interactive prototype ready"
+            }
+          },
+          {
+            "id": "build",
+            "step": "STEP 03",
+            "duration": "1 — 3 working weeks",
+            "title": "Agile development",
+            "latin": "Agile Sprints & Continuous Builds",
+            "badgeTitle": "A modern stack",
+            "badgeNote": "Flutter, NestJS, Next.js & PostgreSQL",
+            "whatTitle": "What happens in this stage?",
+            "what": "Clean architecture shipped in weekly cycles: standard, hardened code, automated API work and continuous performance testing. You watch a live staging environment redeploy with every merge.",
+            "deliverablesLabel": "Approved deliverables:",
+            "deliverables": [
+              "A live staging URL",
+              "Security and load-testing reports",
+              "A weekly demo of progress"
+            ],
+            "visual": {
+              "kind": "terminal",
+              "topLeft": "CI/CD_STATUS",
+              "topRight": "AUTO-BUILD",
+              "lines": [
+                "> git push origin main",
+                "> test_suite: 142 passed (100%)",
+                "> building containerized bundle...",
+                "> staging deployed: ok",
+                "> latency: 19ms · SSL valid"
+              ],
+              "footerLeft": "Sprint Velocity: 98%"
+            }
+          },
+          {
+            "id": "launch",
+            "step": "STEP 04",
+            "duration": "Two days + 30 days of care",
+            "title": "Cloud launch and full warranty",
+            "latin": "Deployment, Handover & Retained Care",
+            "badgeTitle": "Full ownership handover",
+            "badgeNote": "Code, databases and cloud keys",
+            "whatTitle": "What happens in this stage?",
+            "what": "We deploy on your own cloud servers and supervise publishing to the App Store and Google Play. You receive walkthrough videos and full documentation, with a professional commitment to cover any failure or fix for 30 days at no cost.",
+            "deliverablesLabel": "Approved deliverables:",
+            "deliverables": [
+              "A live production-ready system",
+              "Technical documentation and team training videos",
+              "An immediate 30-day software warranty"
+            ],
+            "visual": {
+              "kind": "ring",
+              "topLeft": "DEPLOYMENT",
+              "topRight": "100% ONLINE",
+              "center": "99.98%",
+              "footerLeft": "Zero downtime deployment"
+            }
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "ZERO-NOISE COMMUNICATION",
+        "title": "Open, continuous channels with you",
+        "summary": "No sales representatives after signing; you work in one integrated space with the engineers writing your code.",
+        "items": [
+          {
+            "id": "room",
+            "icon": "chat",
+            "title": "A private war room",
+            "summary": "An instant WhatsApp or Telegram group for your project with you and the three engineers, answering any question within working minutes.",
+            "footer": "Average reply: under 15 minutes",
+            "footerIcon": "bolt"
+          },
+          {
+            "id": "tasks",
+            "icon": "grid",
+            "title": "An interactive task board (Linear / Trello)",
+            "summary": "Watch every ticket move from development to review to approval, with full visibility of who owns each feature.",
+            "footer": "Live tracking without draining meetings",
+            "footerIcon": "verified"
+          },
+          {
+            "id": "preview",
+            "icon": "terminal",
+            "title": "A permanent live staging preview",
+            "summary": "A password-protected staging link on a cloud server, redeployed automatically every 48 hours so you can try the work on your phone and browser.",
+            "footer": "Continuous updates: every 48 hours",
+            "footerIcon": "hub"
+          }
+        ]
+      },
+      "comparison": {
+        "title": "Why choose the Wameed engineering method?",
+        "summary": "A clear comparison between the usual way of working and the agile technical approach",
+        "tag": "WAMEED STANDARD vs INDUSTRY AVERAGE",
+        "headerCriterion": "Engineering criterion",
+        "headerUsual": "The usual agency way",
+        "headerWameed": "The Wameed way",
+        "rows": [
+          {
+            "id": "channel",
+            "criterion": "Communication channel",
+            "usual": "An intermediary account manager and slow email threads",
+            "wameed": "Directly with the developers and architects"
+          },
+          {
+            "id": "prototype",
+            "criterion": "Time to a first working model",
+            "usual": "After 2 - 3 months of silence and guesses",
+            "wameed": "In the first week (a live staging link)"
+          },
+          {
+            "id": "ip",
+            "criterion": "Code and key ownership (IP)",
+            "usual": "Code held back plus mandatory maintenance contracts",
+            "wameed": "100% documented ownership of the source from day one"
+          },
+          {
+            "id": "quality",
+            "criterion": "Code quality and security",
+            "usual": "Repeated templates and unaudited vulnerabilities",
+            "wameed": "Architecture built for the product, documented precisely"
+          },
+          {
+            "id": "warranty",
+            "criterion": "Post-delivery warranty",
+            "usual": "Support ends the moment the final payment lands",
+            "wameed": "30 days of warranty and free immediate fixes"
+          }
+        ]
+      },
+      "cta": {
+        "pill": "Ready to start your project now",
+        "titleLead": "Have an idea or a requirements document ready?",
+        "titleAccent": "Let us begin step 01 together today",
+        "summary": "Book a 30-minute discovery session with the engineering team building the work. We assess your idea and give you an architecture roadmap with no obligation.",
+        "primary": "Start your project and book a time",
+        "notes": [
+          "An engineering reply within working hours",
+          "An immediate mutual NDA"
+        ]
+      }
+    },
+    "contact": {
+      "protocol": "WAMEED CORE ARCHITECTURE PROTOCOL",
+      "status": "Requirements intake is live and direct",
+      "build": "v3.4 HIGH-VELOCITY",
+      "eyebrow": "// project scoping and kickoff system",
+      "title": "Turn your idea into a software system without defects",
+      "summary": "Define your system's architecture through this interactive brief. We analyse, engineer and price the requirements precisely so your project starts faster.",
+      "identity": {
+        "number": "01",
+        "title": "Contact and owner details",
+        "latin": "// IDENTITY PARAMS",
+        "name": "Full name / company",
+        "namePlaceholder": "e.g. Ahmed Al-Tamimi",
+        "email": "Work email",
+        "emailPlaceholder": "name@company.com",
+        "phone": "WhatsApp number for quick technical coordination",
+        "phonePlaceholder": "+964 7XX XXX XXXX"
+      },
+      "systems": {
+        "number": "02",
+        "title": "System and product type",
+        "latin": "// STACK ARCHITECTURE",
+        "summary": "Choose the target architecture, or select several pillars if the project is one connected platform:",
+        "options": [
+          {
+            "id": "mobile",
+            "serviceId": "mobile",
+            "icon": "phone",
+            "label": "Mobile app",
+            "summary": "Smooth iOS and Android apps with high performance and a distinctive design."
+          },
+          {
+            "id": "web",
+            "serviceId": "web",
+            "icon": "globe",
+            "label": "Web platform or SaaS",
+            "summary": "Advanced Next.js / SSR web apps built for million-scale growth."
+          },
+          {
+            "id": "dashboard",
+            "serviceId": "dashboard",
+            "icon": "grid",
+            "label": "Admin and analytics dashboard",
+            "summary": "Interactive dashboards for operations, data and live task flow."
+          },
+          {
+            "id": "backend",
+            "serviceId": "backend",
+            "icon": "server",
+            "label": "Backend and cloud APIs",
+            "summary": "APIs and cloud architecture protected by strict protocols."
+          }
+        ]
+      },
+      "scale": {
+        "number": "03",
+        "title": "Estimated budget and timeline",
+        "latin": "// SCALE & VELOCITY",
+        "budgetLabel": "Estimated budget (USD)",
+        "timelineLabel": "Target launch timeline",
+        "budgets": [
+          {
+            "id": "mvp",
+            "label": "4,000$ - 7,000$ // high-quality fast MVP"
+          },
+          {
+            "id": "platform",
+            "label": "7,000$ - 15,000$ // integrated startup platform"
+          },
+          {
+            "id": "enterprise",
+            "label": "15,000$ - 30,000$+ // complex cloud system"
+          },
+          {
+            "id": "discuss",
+            "label": "Decide later after the engineering discussion"
+          }
+        ],
+        "timelines": [
+          {
+            "id": "fast",
+            "label": "Fast: 3 to 5 weeks // high sprint mode"
+          },
+          {
+            "id": "standard",
+            "label": "Standard: 6 to 10 weeks // full engineering"
+          },
+          {
+            "id": "phased",
+            "label": "Strategic: over 3 months // phased launch"
+          },
+          {
+            "id": "flexible",
+            "label": "Flexible, based on requirements and launch phases"
+          }
+        ]
+      },
+      "brief": {
+        "number": "04",
+        "title": "Idea and technical features",
+        "latin": "// FUNCTIONAL BLUEPRINT",
+        "ideaLabel": "Describe the idea, the audience, or any similar references",
+        "ideaPlaceholder": "Example: we need a logistics booking platform with live map tracking, an online payment gateway, and a driver app with an admin dashboard for daily operations...",
+        "interestsLabel": "Additional architecture features (optional):",
+        "interests": [
+          {
+            "id": "payments",
+            "label": "Payment gateways"
+          },
+          {
+            "id": "maps",
+            "label": "Live maps and navigation"
+          },
+          {
+            "id": "ai",
+            "label": "AI / LLM integration"
+          },
+          {
+            "id": "chat",
+            "label": "Live chat and push notifications"
+          },
+          {
+            "id": "rbac",
+            "label": "Advanced role permissions (RBAC)"
+          }
+        ]
+      },
+      "summaryPanel": {
+        "file": "brief_compiler.sh",
+        "live": "LIVE SYNC",
+        "heading": "# Initial project specification brief [Wameed]:",
+        "name": "Client:",
+        "contact": "Contact:",
+        "systems": "System:",
+        "budget": "Budget:",
+        "timeline": "Timeline:",
+        "interests": "Add-ons:",
+        "idea": "Idea:",
+        "unset": "Not set yet",
+        "noSystems": "No system type selected yet",
+        "noInterests": "No add-ons selected",
+        "waiting": "Waiting for the idea details...",
+        "copy": "Copy the brief to clipboard",
+        "copied": "Brief copied to clipboard.",
+        "copyFailed": "Could not copy. You can select the brief text manually.",
+        "whatsapp": "Send on WhatsApp",
+        "telegram": "Send on Telegram"
+      },
+      "assurances": {
+        "title": "Wameed engineering standards",
+        "items": [
+          {
+            "id": "code",
+            "icon": "code",
+            "title": "100% clean, exclusive code",
+            "summary": "Every repository handed over with full documentation and a deployment guide."
+          },
+          {
+            "id": "speed",
+            "icon": "speed",
+            "title": "Fast, hardened architecture",
+            "summary": "Modern encryption and security standards protecting your project data."
+          },
+          {
+            "id": "support",
+            "icon": "headset",
+            "title": "Free warranty and technical follow-up",
+            "summary": "A maintenance window with immediate fixes for any post-delivery notes."
+          }
+        ],
+        "reviewLabel": "Initial review time:",
+        "reviewValue": "Under two working hours"
+      },
+      "submit": "Send the brief to the engineering team",
+      "sending": "Sending...",
+      "success": "Your request reached the team. We will reply within working hours.",
+      "errors": {
+        "name": "Enter a name or company.",
+        "contact": "Add a valid email or a valid WhatsApp number.",
+        "email": "That email is not valid.",
+        "idea": "Describe the idea in at least 10 characters.",
+        "system": "Select at least one system type.",
+        "rateLimited": "Too many attempts. Try again shortly.",
+        "invalid": "Check the fields and send again.",
+        "error": "Could not send. Your details are kept, try again."
+      }
+    },
+    "demo": {
+      "protocol": "DEMO / LIGHTING ENGINE",
+      "build": "v1.0",
+      "stack": "THREE.JS · R3F · WEBGL",
+      "eyebrow": "Lighting demo stage",
+      "titleLead": "The bolt,",
+      "titleAccent": "in three dimensions",
+      "summary": "A lighting engine behind the content: it winds with scroll, follows the pointer, and softens mid-page. Every motion can be switched off from the panel beside it.",
+      "primary": "Try the motions",
+      "secondary": "Request a similar build",
+      "chips": ["WebGL", "Bloom", "60 FPS", "Lazy 3D"],
+      "scrollHint": "↓ Scroll down",
+      "console": {
+        "title": "Demo panel",
+        "live": "LIVE",
+        "qualityLabel": "Quality",
+        "quality": [
+          { "id": "auto", "label": "Auto" },
+          { "id": "desktop", "label": "Desktop" },
+          { "id": "mobile", "label": "Mobile" }
+        ],
+        "features": [
+          { "id": "scroll", "label": "Scroll rotation" },
+          { "id": "fade", "label": "Fade in & out" },
+          { "id": "float", "label": "Float" },
+          { "id": "pointer", "label": "Pointer tracking" },
+          { "id": "pulse", "label": "Pulsing glow" },
+          { "id": "spin", "label": "Auto spin" }
+        ],
+        "reset": "Reset",
+        "hint": "Every change applies to the scene behind you instantly."
+      },
+      "sections": [
+        {
+          "id": "swing",
+          "index": "01 / SCROLL SWING",
+          "title": "It travels with the page",
+          "summary": "Three swings between left and right across the stage, with a full 3.2π rotation that gives the bolt its depth.",
+          "note": "MOTION.horizontal.swings = 3"
+        },
+        {
+          "id": "fade",
+          "index": "02 / MID FADE",
+          "title": "It fades without vanishing",
+          "summary": "Mid-page visibility drops to 20%, so the bolt stays behind the text without competing with it.",
+          "note": "MOTION.fade.depth = 0.8"
+        },
+        {
+          "id": "pointer",
+          "index": "03 / POINTER",
+          "title": "It follows the pointer",
+          "summary": "±0.45 radians horizontally and ±0.25 vertically, smoothed independently of frame rate.",
+          "note": "MOTION.rotation.pointerY = 0.45"
+        },
+        {
+          "id": "return",
+          "index": "04 / RETURN",
+          "title": "It returns near the end",
+          "summary": "Full clarity comes back and the bolt finishes at the edge on a side angle, ready for the closing call.",
+          "note": "MOTION.horizontal.spreadDesktop = 0.62"
+        }
+      ],
+      "closing": {
+        "eyebrow": "UNDER THE HOOD",
+        "title": "The feature is fully isolated",
+        "summary": "No copy inside the component, no forced layout, no global scroll. The stage measures its own container and every setting lives in one file.",
+        "cards": [
+          {
+            "id": "config",
+            "index": "01 / CONFIG",
+            "title": "One config file",
+            "summary": "Glow, travel, fade, colours and the bolt shape all sit in lighting.config.ts."
+          },
+          {
+            "id": "preset",
+            "index": "02 / PRESET",
+            "title": "Four ready presets",
+            "summary": "hero, demo, ambient and still — each overridable by props without touching code."
+          },
+          {
+            "id": "api",
+            "index": "03 / API",
+            "title": "A content-free API",
+            "summary": "LightingStage takes everything through props, ready for any section or page later."
+          }
+        ],
+        "primary": "Request a similar build",
+        "secondary": "See how we work"
+      }
+    },
+    "states": {
+      "telemetryBar": "System states simulator | Telemetry Engine",
+      "build": "v2.4-STABLE",
+      "systemFile": "/// STATES_AND_FEEDBACK.SYS",
+      "designTag": "DESIGN SYSTEM TELEMETRY",
+      "latency": "LATENCY: 14ms",
+      "load": "SYSTEM LOAD: OPTIMAL",
+      "eyebrow": "Interaction states and visual feedback",
+      "title": "Wameed's feedback architecture and complete loading states",
+      "summary": "A system that accounts for every second a visitor spends on the platform: from the glowing skeleton architecture while data loads to offline handling and 404/500 server errors in a high-reliability technical style.",
+      "metrics": [
+        { "id": "latency", "value": "0.3s", "label": "Expected response speed" },
+        { "id": "coverage", "value": "100%", "label": "Error state coverage" }
+      ],
+      "skeletonToggle": "Toggle skeleton mode",
+      "offlineToggle": "Simulate an internet drop",
+      "demoTag": "INTERACTIVE DEMO PREVIEW",
+      "skeleton": {
+        "eyebrow": "01 / SHIMMER ARCHITECTURE",
+        "title": "Pulsing skeleton loading architecture",
+        "summary": "A smart loading system that prevents layout shift, with light pulses that mimic current flowing through silicon circuits.",
+        "skeletonTab": "Skeleton view",
+        "renderedTab": "Rendered content",
+        "card": {
+          "title": "Cloud flow gateway",
+          "tag": "Cloud Native Infrastructure",
+          "status": "Ready to ship",
+          "body": "A hybrid cloud infrastructure manager with live processing at 40,000 operations per second and multi-region load distribution.",
+          "chips": ["KUBERNETES", "TERRAFORM"],
+          "footer": "Readiness: 99.99%",
+          "cta": "Explore the architecture"
+        },
+        "stats": [
+          { "id": "memory", "icon": "server", "label": "Memory usage", "value": "28.4%" },
+          { "id": "nodes", "icon": "hub", "label": "Network nodes", "value": "64 Node" }
+        ],
+        "pipeline": {
+          "title": "Pipeline status",
+          "tag": "PIPELINE #89",
+          "progress": 68,
+          "steps": [
+            { "id": "lint", "label": "Automated code lint", "time": "0.4s", "state": "done" },
+            { "id": "build", "label": "Docker container build", "time": "Building...", "state": "active" },
+            { "id": "deploy", "label": "Deploy to live servers", "time": "Queued", "state": "idle" }
+          ]
+        }
+      },
+      "fallbacks": {
+        "eyebrow": "02 / EXCEPTION FALLBACKS",
+        "title": "Error states and disconnect handling",
+        "summary": "High-fidelity feedback for a lost route, an API failure, or a server fault.",
+        "badge": "404 : NOT FOUND",
+        "notFoundEyebrow": "/// Route missing from the network",
+        "notFoundTitle": "This link's spark is broken!",
+        "notFoundBody": "The page you are trying to reach has moved, been dismantled, or is no longer served by Wameed.",
+        "notFoundAction": "Back to home",
+        "report": "Notify the operations team",
+        "serverTitle": "Server response error 500",
+        "serverCode": "GATEWAY_TIMEOUT_OR_INTERNAL_FAILURE",
+        "serverSeverity": "CRITICAL",
+        "terminal": [
+          "[ERR_500]: Connection terminated by upstream core proxy",
+          "> Handshake failed at wameed-engine-node-04.ap-east",
+          "> Retrying cluster probe in 3000ms... (Attempt 3/5)"
+        ],
+        "serverNote": "Diagnostic logs were saved.",
+        "serverAction": "Reconnect to the server",
+        "dataTitle": "Cloud transactions list",
+        "dataTag": "LIVE METRICS",
+        "dataEmptyTitle": "Could not pull current data",
+        "dataEmptyBody": "The data-centre link failed while decrypting packets. Press refresh to resume the fetch.",
+        "dataAction": "Refresh data"
+      },
+      "notices": {
+        "eyebrow": "03 / IN-APP NOTIFICATIONS",
+        "title": "Timed notifications and alerts (Telemetry Feedback)",
+        "summary": "Four levels of live notifications with a countdown indicator and technical state badges that keep the visitor informed of every event.",
+        "items": [
+          {
+            "id": "success",
+            "label": "Sent successfully /// SUCCESS",
+            "title": "Your project details are in!",
+            "body": "The request was routed to the systems engineers; the technical lead will reply within 60 minutes.",
+            "time": "Now",
+            "progress": 80
+          },
+          {
+            "id": "warning",
+            "label": "Temporary mode /// WARNING",
+            "title": "You are browsing a cached copy",
+            "body": "The data shown is restored from your device's local memory; live updates may lag until sync is restored.",
+            "time": "2 minutes ago",
+            "progress": 50
+          },
+          {
+            "id": "error",
+            "label": "Save failed /// ERROR_PAYLOAD",
+            "title": "Could not save the architecture changes",
+            "body": "The request's security token failed validation (Token Expired). Re-establish the session and try again.",
+            "time": "moments ago",
+            "progress": 25
+          },
+          {
+            "id": "info",
+            "label": "Development environment update /// RELEASE",
+            "title": "A new preview build is available (v1.4.2)",
+            "body": "Improvement bundles for the cloud connection library were uploaded. Reload the page to test the new features.",
+            "time": "STAGING",
+            "progress": 100
+          }
+        ]
+      },
+      "offline": {
+        "title": "No internet connection",
+        "note": "We are automatically re-establishing the session with Wameed cloud servers",
+        "reconnecting": "(Reconnecting...)",
+        "retry": "Retry now",
+        "restore": "Connection to Wameed servers restored."
+      },
+      "variants": [
+        { "id": "success", "label": "Success" },
+        { "id": "warning", "label": "Warning" },
+        { "id": "error", "label": "Error" },
+        { "id": "info", "label": "Information" }
+      ],
+      "notFound": {
+        "code": "404 : NOT FOUND",
+        "eyebrow": "/// Route missing from the network",
+        "title": "Page not found",
+        "body": "Return to the home page to explore Wameed.",
+        "action": "Back to home",
+        "secondary": "Browse projects"
+      },
+      "internalError": {
+        "code": "500 : INTERNAL FAILURE",
+        "eyebrow": "/// Internal core failure",
+        "title": "Something went wrong",
+        "body": "You can try again shortly.",
+        "action": "Try again",
+        "secondary": "Back to home"
+      },
+      "loading": "Loading",
+      "dismiss": "Dismiss notification"
+    }
+  }
+}

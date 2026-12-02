@@ -1,6 +1,8 @@
 {
   "id": "sample-store",
   "category": "mobile",
+  "scope": "team",
+  "memberIds": ["assem", "sama", "haidar"],
   "title": "Example store",
   "summary": "One portfolio project with a shopping app and an admin dashboard.",
   "technologies": [],

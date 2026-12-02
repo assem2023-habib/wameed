@@ -1,64 +1,153 @@
-const STACK = ["React 19", "Vite 8", "TypeScript", "Tailwind CSS 4"];
+import { useEffect, useState } from "react";
 
-function Emblem() {
-  return (
-    <svg
-      viewBox="30 55 160 160"
-      role="img"
-      aria-label="شعار وميض"
-      className="h-32 w-32 drop-shadow-[0_0_28px_rgba(0,212,255,0.28)] sm:h-40 sm:w-40"
-    >
-      <polygon
-        points="176.5,162.6 137.6,201.5 82.4,201.5 43.5,162.6 43.5,107.4 82.4,68.5 137.6,68.5 176.5,107.4"
-        fill="#13235B"
-        stroke="#00D4FF"
-        strokeWidth="4"
-        strokeLinejoin="round"
-      />
-      <polygon points="116,78 88,142 108,142 96,192 134,120 114,120 140,78" fill="#00D4FF" />
-      <polygon points="116,78 124,78 100,142 88,142" fill="#F4F7FF" />
-    </svg>
-  );
+import { loadContent } from "./content/loadContent";
+import type { SiteContent } from "./content/types";
+import { PageBackdrop } from "./components/layout/PageBackdrop";
+import { SiteFooter } from "./components/layout/SiteFooter";
+import { SiteHeader, type NavItem } from "./components/layout/SiteHeader";
+import { ConnectionBanner } from "./components/feedback/ConnectionBanner";
+import { ErrorBoundary } from "./components/feedback/ErrorBoundary";
+import { HomePage } from "./pages/HomePage";
+import { ErrorPage } from "./pages/ErrorPage";
+import { ProjectDetailPage, ProjectNotFound } from "./pages/ProjectDetailPage";
+import { ContactPage } from "./pages/ContactPage";
+import { DemoPage } from "./pages/DemoPage";
+import { ProcessPage } from "./pages/ProcessPage";
+import { ProjectsPage } from "./pages/ProjectsPage";
+import { ServicesPage } from "./pages/ServicesPage";
+import { StatesPage } from "./pages/StatesPage";
+import { TeamPage } from "./pages/TeamPage";
+
+const content = loadContent("ar");
+
+const NAV: NavItem[] = [
+  { id: "home", label: content.site.nav.home, href: "/#top" },
+  { id: "services", label: content.site.nav.services, href: "/services/" },
+  { id: "projects", label: content.site.nav.projects, href: "/projects/" },
+  { id: "process", label: content.site.nav.process, href: "/process/" },
+  { id: "team", label: content.site.nav.team, href: "/team/" },
+  { id: "demo", label: content.site.nav.demo, href: "/demo/" },
+  { id: "contact", label: content.site.nav.contact, href: "/contact/" },
+];
+
+/** المسار الحالي بلا شرطة أخيرة، لاختيار الصفحة. */
+function currentPath(): string {
+  const path = window.location.pathname.replace(/\/+$/, "");
+  return path === "" ? "/" : path;
+}
+
+type ProjectLookup = SiteContent["pages"]["projects"]["projects"][number] | "missing" | null;
+
+/** يختار مشروع التفاصيل من المسار، أو "missing" لمعرّف مجهول. */
+function projectFromPath(content: SiteContent): ProjectLookup {
+  const match = currentPath().match(/^\/projects\/([^/]+)$/);
+  if (!match) return null;
+
+  const id = decodeURIComponent(match[1]);
+  return content.pages.projects.projects.find((item) => item.id === id) ?? "missing";
 }
 
 export default function App() {
+  const path = currentPath();
+  const project = projectFromPath(content);
+  const [online, setOnline] = useState(() =>
+    typeof navigator === "undefined" ? true : navigator.onLine,
+  );
+
+  useEffect(() => {
+    const sync = () => setOnline(navigator.onLine);
+    window.addEventListener("online", sync);
+    window.addEventListener("offline", sync);
+
+    return () => {
+      window.removeEventListener("online", sync);
+      window.removeEventListener("offline", sync);
+    };
+  }, []);
+
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (!id) return;
+
+    // العنصر يُرسم بعد تحميل الصفحة، فنعيد تمرير المرساة بعد أول رسم.
+    const scrollToAnchor = () => {
+      document.getElementById(id)?.scrollIntoView({ block: "start", behavior: "instant" });
+    };
+
+    scrollToAnchor();
+    const timer = window.setTimeout(scrollToAnchor, 60);
+
+    return () => window.clearTimeout(timer);
+  }, [path]);
+
   return (
-    <main className="relative flex min-h-dvh flex-col overflow-hidden">
-      <div
-        aria-hidden="true"
-        className="maze-backdrop pointer-events-none fixed inset-0 opacity-50"
+    <>
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-accent focus:px-5 focus:py-2 focus:font-bold focus:text-accent-ink"
+      >
+        {content.site.controls.skip}
+      </a>
+
+      <PageBackdrop />
+
+      <SiteHeader
+        brand={content.site.name}
+        nav={NAV}
+        cta={{ label: content.home.hero.primary, href: "/#contact" }}
+        controls={{
+          menu: content.site.controls.menu,
+          light: content.site.controls.light,
+          dark: content.site.controls.dark,
+        }}
       />
 
-      <section className="relative z-10 mx-auto flex w-full max-w-3xl flex-1 flex-col items-center justify-center px-6 py-16 text-center">
-        <Emblem />
+      <main id="main" className="relative">
+        <ErrorBoundary fallback={<ErrorPage kind="internalError" content={content} />}>
+          {path === "/" ? (
+            <HomePage content={content} />
+          ) : path === "/services" ? (
+            <ServicesPage content={content} />
+          ) : path === "/projects" ? (
+            <ProjectsPage content={content} />
+          ) : path === "/team" ? (
+            <TeamPage content={content} />
+          ) : path === "/process" ? (
+            <ProcessPage content={content} />
+          ) : path === "/contact" ? (
+            <ContactPage content={content} />
+          ) : path === "/demo" ? (
+            <DemoPage content={content} />
+          ) : path === "/states" ? (
+            <StatesPage content={content} />
+          ) : project === "missing" ? (
+            <ProjectNotFound content={content} />
+          ) : project ? (
+            <ProjectDetailPage content={content} project={project} />
+          ) : (
+            <ErrorPage kind="notFound" content={content} />
+          )}
+        </ErrorBoundary>
+      </main>
 
-        <p className="mt-8 font-mono text-xs tracking-[0.28em] text-neon" dir="ltr">
-          WAMEED · SOFTWARE TEAM
-        </p>
+      {path !== "/states" ? (
+        <ConnectionBanner
+          copy={{
+            title: content.pages.states.offline.title,
+            note: content.pages.states.offline.note,
+            reconnecting: content.pages.states.offline.reconnecting,
+            retry: content.pages.states.offline.retry,
+            dismiss: content.pages.states.dismiss,
+          }}
+          online={online}
+        />
+      ) : null}
 
-        <h1 className="mt-3 text-5xl font-black sm:text-6xl">وميض</h1>
-
-        <p className="mt-5 max-w-xl text-balance text-mist">
-          تم تحويل المشروع إلى React. هذه سقالة جاهزة بالهوية البصرية المعتمدة، وبعدها
-          نبدأ في بناء صفحات الموقع.
-        </p>
-
-        <ul className="mt-8 flex flex-wrap justify-center gap-2">
-          {STACK.map((item) => (
-            <li
-              key={item}
-              className="rounded-brand border border-rule bg-royal/50 px-3 py-1 font-mono text-xs text-neon"
-              dir="ltr"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <footer className="relative z-10 border-t border-rule py-6 text-center text-sm text-mist">
-        © 2026 وميض للبرمجيات — Wameed Software Team
-      </footer>
-    </main>
+      <SiteFooter
+        site={content.site}
+        footer={content.home.footer}
+        services={content.services}
+      />
+    </>
   );
 }
