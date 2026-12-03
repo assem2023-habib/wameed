@@ -5,3 +5,9 @@ dist/
 !.env.example
 .DS_Store
 *.log
+
+# مساحة عمل مرجعية لا تُرفع مع الموقع
+/new_feature/
+
+# مخرجات تصيير الخادم
+/dist-ssr/
