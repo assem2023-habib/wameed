@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 
 import { loadContent } from "./content/loadContent";
 import { resolveService } from "./content/resolveService";
@@ -7,6 +7,7 @@ import { PageBackdrop } from "./components/layout/PageBackdrop";
 import { SiteFooter } from "./components/layout/SiteFooter";
 import { SiteHeader, type NavItem } from "./components/layout/SiteHeader";
 import { ConnectionBanner } from "./components/feedback/ConnectionBanner";
+import { useConnectionStatus } from "./components/feedback/useConnectionStatus";
 import { ErrorBoundary } from "./components/feedback/ErrorBoundary";
 import { HomePage } from "./pages/HomePage";
 import { ErrorPage } from "./pages/ErrorPage";
@@ -46,9 +47,7 @@ export default function App({ locale, path }: AppProps) {
   // المسار المنطقي بلا بادئة لغة؛ اللغة تأتي من prop، فنتجاهل لغة المحلل.
   const serviceRoute = parseServicePath(path);
   const service = serviceRoute ? resolveService(content, serviceRoute.id) : null;
-  const [online, setOnline] = useState(() =>
-    typeof navigator === "undefined" ? true : navigator.onLine,
-  );
+  const { online, retry } = useConnectionStatus();
 
   const nav: NavItem[] = [
     { id: "home", label: content.site.nav.home, href: localizeUrl("/#top", locale) },
@@ -63,17 +62,6 @@ export default function App({ locale, path }: AppProps) {
   const otherLocale: Locale = locale === "ar" ? "en" : "ar";
   const search = typeof window === "undefined" ? "" : window.location.search;
   const languageHref = `${localizeUrl(path, otherLocale)}${search}`;
-
-  useEffect(() => {
-    const sync = () => setOnline(navigator.onLine);
-    window.addEventListener("online", sync);
-    window.addEventListener("offline", sync);
-
-    return () => {
-      window.removeEventListener("online", sync);
-      window.removeEventListener("offline", sync);
-    };
-  }, []);
 
   useEffect(() => {
     document.documentElement.lang = locale;
@@ -166,6 +154,7 @@ export default function App({ locale, path }: AppProps) {
             dismiss: content.pages.states.dismiss,
           }}
           online={online}
+          onRetry={() => void retry()}
         />
       ) : null}
 

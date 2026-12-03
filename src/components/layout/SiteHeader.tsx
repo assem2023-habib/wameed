@@ -95,48 +95,71 @@ export function SiteHeader({ brand, nav, cta, language, controls }: SiteHeaderPr
             aria-controls="mobile-nav"
             aria-label={controls.menu}
             onClick={() => setOpen((value) => !value)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line/80 text-ink transition-colors hover:border-accent/70 hover:text-accent lg:hidden"
+            className={`inline-flex h-10 w-10 items-center justify-center rounded-full border transition-colors duration-200 lg:hidden ${
+              open
+                ? "border-accent/70 bg-panel-soft text-accent"
+                : "border-line/80 text-ink hover:border-accent/70 hover:text-accent"
+            }`}
           >
-            <Icon name={open ? "close" : "menu"} className="h-5 w-5" />
+            <span className="burger" data-open={open} aria-hidden="true">
+              <span />
+              <span />
+              <span />
+            </span>
           </button>
         </div>
       </div>
 
-      {open ? (
-        <div
-          id="mobile-nav"
-          className="border-t border-line/70 bg-canvas/95 px-6 pb-6 pt-3 backdrop-blur-xl lg:hidden"
-        >
-          <a
-            href={language.href}
-            hrefLang={language.lang}
-            lang={language.lang}
-            className="mb-2 inline-flex w-fit rounded-full border border-line/80 px-4 py-1.5 text-xs font-bold text-accent"
+      {/*
+        تبقى القائمة مركّبة حتى تُغلق بحركة، لا تختفي فجأة.
+        صف الشبكة ينتقل من 0fr إلى 1fr فيتحرّك الارتفاع بسلاسة،
+        وinert يمنع الوصول إلى روابطها وهي مغلقة.
+      */}
+      <div
+        id="mobile-nav"
+        aria-hidden={!open}
+        inert={!open}
+        className={`grid overflow-hidden bg-canvas/95 backdrop-blur-xl transition-[grid-template-rows,opacity] duration-300 ease-out lg:hidden ${
+          open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+        }`}
+      >
+        <div className="min-h-0 overflow-hidden">
+          <div
+            className={`border-t border-line/70 px-6 pb-6 pt-3 transition-transform duration-300 ease-out ${
+              open ? "translate-y-0" : "-translate-y-3"
+            }`}
           >
-            {language.label}
-          </a>
+            <a
+              href={language.href}
+              hrefLang={language.lang}
+              lang={language.lang}
+              className="mb-2 inline-flex w-fit rounded-full border border-line/80 px-4 py-1.5 text-xs font-bold text-accent"
+            >
+              {language.label}
+            </a>
 
-          <nav className="flex flex-col">
-            {nav.map((item) => (
-              <a
-                key={item.id}
-                href={item.href}
-                onClick={() => setOpen(false)}
-                className="border-b border-line/50 py-3 text-base text-ink last:border-b-0 hover:text-accent"
-              >
-                {item.label}
-              </a>
-            ))}
-          </nav>
-          <a
-            href={cta.href}
-            onClick={() => setOpen(false)}
-            className="mt-4 flex items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-bold text-accent-ink"
-          >
-            {cta.label}
-          </a>
+            <nav className="flex flex-col">
+              {nav.map((item) => (
+                <a
+                  key={item.id}
+                  href={item.href}
+                  onClick={() => setOpen(false)}
+                  className="border-b border-line/50 py-3 text-base text-ink last:border-b-0 hover:text-accent"
+                >
+                  {item.label}
+                </a>
+              ))}
+            </nav>
+            <a
+              href={cta.href}
+              onClick={() => setOpen(false)}
+              className="mt-4 flex items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-bold text-accent-ink"
+            >
+              {cta.label}
+            </a>
+          </div>
         </div>
-      ) : null}
+      </div>
     </header>
   );
 }
