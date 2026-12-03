@@ -2,6 +2,7 @@ import type { SiteContent } from "../content/types";
 import { ProcessComparison } from "../components/process/ProcessComparison";
 import { StepTimeline } from "../components/process/StepTimeline";
 import { Icon, type IconName } from "../components/ui/Icon";
+import { localizeUrl } from "../routes/locale";
 
 const METRIC_ICONS: Record<string, IconName> = {
   cycle: "clock",
@@ -139,7 +140,7 @@ export function ProcessPage({ content }: { content: SiteContent }) {
             <p className="max-w-xl text-sm leading-7 text-muted">{copy.cta.summary}</p>
 
             <a
-              href="/#contact"
+              href={localizeUrl("/#contact", content.locale)}
               className="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-8 py-4 text-sm font-bold text-accent-ink shadow-[0_0_24px_var(--accent-glow)] transition-all hover:brightness-110 active:scale-[0.98]"
             >
               {copy.cta.primary}

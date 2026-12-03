@@ -19,6 +19,7 @@ export function HomePage({ content }: { content: SiteContent }) {
         <ServicesSection
           copy={content.home.services}
           services={content.services}
+          locale={content.locale}
         />
       </div>
 

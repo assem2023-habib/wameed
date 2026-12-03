@@ -3,6 +3,7 @@ import { MemberCard } from "../components/team/MemberCard";
 import { ProcessSummary } from "../components/team/ProcessSummary";
 import { TeamCharter } from "../components/team/TeamCharter";
 import { Icon, type IconName } from "../components/ui/Icon";
+import { localizeUrl } from "../routes/locale";
 
 const STAT_ICONS: Record<string, IconName> = {
   team: "users",
@@ -166,14 +167,14 @@ export function TeamPage({ content }: { content: SiteContent }) {
 
             <div className="flex w-full flex-col items-center gap-3 pt-2 sm:w-auto sm:flex-row">
               <a
-                href="/#contact"
+                href={localizeUrl("/#contact", content.locale)}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-7 py-3.5 text-sm font-black text-accent-ink shadow-[0_0_24px_var(--accent-glow)] transition-all hover:brightness-110 active:scale-[0.98] sm:w-auto"
               >
                 <Icon name="bolt" className="h-5 w-5" />
                 {copy.cta.primary}
               </a>
               <a
-                href="/projects/"
+                href={localizeUrl("/projects/", content.locale)}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-panel-deep px-7 py-3.5 text-sm font-bold text-ink transition-colors hover:bg-panel-soft hover:text-accent sm:w-auto"
               >
                 <Icon name="grid" className="h-5 w-5" />

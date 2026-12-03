@@ -10,9 +10,11 @@ const SERVICE_ICONS: Record<string, IconName> = {
 
 export function ServiceCard({
   service,
+  href,
   technologiesLabel,
 }: {
   service: Service;
+  href: string;
   technologiesLabel: string;
 }) {
   return (
@@ -34,7 +36,7 @@ export function ServiceCard({
         </div>
 
         <h3 className="mt-5 text-xl font-bold text-ink transition-colors group-hover:text-accent">
-          {service.title}
+          <a href={href}>{service.title}</a>
         </h3>
         <p className="mb-6 mt-2 text-[15px] leading-7 text-muted">
           {service.summary}

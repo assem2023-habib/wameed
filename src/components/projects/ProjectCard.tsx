@@ -1,6 +1,7 @@
 import { useState } from "react";
 
-import type { Project } from "../../content/types";
+import type { Locale, Project } from "../../content/types";
+import { localizeUrl } from "../../routes/locale";
 import { Icon } from "../ui/Icon";
 import { ProjectPreview } from "./ProjectPreview";
 
@@ -13,9 +14,11 @@ const TONE: Record<string, string> = {
 export function ProjectCard({
   project,
   mediaFirst,
+  locale,
 }: {
   project: Project;
   mediaFirst: boolean;
+  locale: Locale;
 }) {
   const [telemetryOpen, setTelemetryOpen] = useState(false);
   const telemetry = project.telemetry;
@@ -46,7 +49,7 @@ export function ProjectCard({
 
             <h2 className="text-xl font-bold leading-8 text-ink sm:text-2xl">
               <a
-                href={`/projects/${project.id}/`}
+                href={localizeUrl(`/projects/${project.id}/`, locale)}
                 className="transition-colors hover:text-accent"
               >
                 {project.title}
@@ -90,7 +93,7 @@ export function ProjectCard({
 
           <div className="flex flex-wrap items-center gap-4">
             <a
-              href="/#contact"
+              href={localizeUrl("/#contact", locale)}
               className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-accent-ink shadow-[0_0_16px_var(--accent-glow)] transition-all hover:shadow-[0_0_24px_var(--accent-glow)] hover:brightness-110 active:scale-[0.98]"
             >
               {project.cta}

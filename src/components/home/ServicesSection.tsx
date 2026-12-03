@@ -1,12 +1,15 @@
-import type { HomeServices, Service } from "../../content/types";
+import type { HomeServices, Locale, Service } from "../../content/types";
+import { servicePath } from "../../routes/services";
 import { ServiceCard } from "./ServiceCard";
 
 export function ServicesSection({
   copy,
   services,
+  locale,
 }: {
   copy: HomeServices;
   services: Service[];
+  locale: Locale;
 }) {
   return (
     <section id="services" className="scroll-mt-24 py-16 lg:py-24">
@@ -25,6 +28,7 @@ export function ServicesSection({
           <ServiceCard
             key={service.id}
             service={service}
+            href={servicePath(service.id, locale)}
             technologiesLabel={copy.technologies}
           />
         ))}

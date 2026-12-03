@@ -1,7 +1,8 @@
-import type { EngagementTier, SectionHeader } from "../../content/types";
+import type { EngagementTier, Locale, SectionHeader } from "../../content/types";
+import { localizeUrl } from "../../routes/locale";
 import { Icon } from "../ui/Icon";
 
-function TierCard({ tier }: { tier: EngagementTier }) {
+function TierCard({ tier, locale }: { tier: EngagementTier; locale: Locale }) {
   const featured = tier.featured === true;
 
   return (
@@ -87,7 +88,7 @@ function TierCard({ tier }: { tier: EngagementTier }) {
       </div>
 
       <a
-        href="/#contact"
+        href={localizeUrl("/#contact", locale)}
         className={`mt-2 inline-flex w-full items-center justify-center rounded-full py-2.5 text-sm font-bold transition-all ${
           featured
             ? "bg-accent text-accent-ink shadow-[0_0_16px_var(--accent-glow)] hover:shadow-[0_0_24px_var(--accent-glow)]"
@@ -103,9 +104,11 @@ function TierCard({ tier }: { tier: EngagementTier }) {
 export function EngagementOptions({
   copy,
   tiers,
+  locale,
 }: {
   copy: SectionHeader;
   tiers: EngagementTier[];
+  locale: Locale;
 }) {
   return (
     <section className="border-t border-line/60">
@@ -126,7 +129,7 @@ export function EngagementOptions({
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           {tiers.map((tier) => (
-            <TierCard key={tier.id} tier={tier} />
+            <TierCard key={tier.id} tier={tier} locale={locale} />
           ))}
         </div>
       </div>

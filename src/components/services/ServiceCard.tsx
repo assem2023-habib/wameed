@@ -10,12 +10,16 @@ const SERVICE_ICONS: Record<string, IconName> = {
 
 export function ServiceCard({
   card,
+  href,
   deliverablesLabel,
   technologiesLabel,
+  detailsLabel,
 }: {
   card: ServicePageCard;
+  href: string;
   deliverablesLabel: string;
   technologiesLabel: string;
+  detailsLabel: string;
 }) {
   return (
     <article className="group flex flex-col justify-between rounded-xl border border-line bg-panel/70 p-6 transition-all duration-300 hover:border-accent/60 hover:shadow-[0_0_24px_var(--accent-soft)]">
@@ -33,7 +37,7 @@ export function ServiceCard({
                 {card.module}
               </span>
               <h3 className="mt-1 text-lg font-bold leading-7 text-ink transition-colors group-hover:text-accent">
-                {card.title}
+                <a href={href}>{card.title}</a>
               </h3>
             </div>
           </div>
@@ -70,19 +74,29 @@ export function ServiceCard({
         </div>
       </div>
 
-      <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-line pt-4">
-        <span className="font-mono text-[11px] text-muted">
-          {technologiesLabel}
-        </span>
-        {card.technologies.map((technology) => (
-          <span
-            key={technology}
-            dir="ltr"
-            className="rounded-full border border-line bg-panel-deep px-2.5 py-0.5 font-mono text-[11px] leading-5 text-ink"
-          >
-            {technology}
+      <div>
+        <a
+          href={href}
+          className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-accent transition-colors hover:text-ink"
+        >
+          {detailsLabel}
+          <Icon name="arrow" className="h-4 w-4 rtl:rotate-180" />
+        </a>
+
+        <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-line pt-4">
+          <span className="font-mono text-[11px] text-muted">
+            {technologiesLabel}
           </span>
-        ))}
+          {card.technologies.map((technology) => (
+            <span
+              key={technology}
+              dir="ltr"
+              className="rounded-full border border-line bg-panel-deep px-2.5 py-0.5 font-mono text-[11px] leading-5 text-ink"
+            >
+              {technology}
+            </span>
+          ))}
+        </div>
       </div>
     </article>
   );

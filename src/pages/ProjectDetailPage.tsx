@@ -1,6 +1,7 @@
 import type { Project, SiteContent } from "../content/types";
 import { ProjectPreview } from "../components/projects/ProjectPreview";
 import { Icon } from "../components/ui/Icon";
+import { localizeUrl } from "../routes/locale";
 
 const TONE: Record<string, string> = {
   accent: "text-accent",
@@ -21,7 +22,7 @@ export function ProjectDetailPage({
     <>
       <section className="mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
         <a
-          href="/projects/"
+          href={localizeUrl("/projects/", content.locale)}
           className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-accent"
         >
           <Icon name="arrow" className="h-4 w-4 rtl:rotate-180" />
@@ -52,14 +53,14 @@ export function ProjectDetailPage({
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <a
-                href="/#contact"
+                href={localizeUrl("/#contact", content.locale)}
                 className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-accent-ink shadow-[0_0_16px_var(--accent-glow)] transition-all hover:shadow-[0_0_24px_var(--accent-glow)] hover:brightness-110 active:scale-[0.98]"
               >
                 {project.cta}
                 <Icon name="arrow" className="h-4 w-4 rtl:rotate-180" />
               </a>
               <a
-                href="/projects/"
+                href={localizeUrl("/projects/", content.locale)}
                 className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2.5 text-sm text-ink transition-colors hover:border-accent/60 hover:text-accent"
               >
                 {copy.reviewLink}
@@ -168,13 +169,13 @@ export function ProjectDetailPage({
             </div>
             <div className="flex flex-wrap gap-3">
               <a
-                href="/#contact"
+                href={localizeUrl("/#contact", content.locale)}
                 className="inline-flex items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-bold text-accent-ink"
               >
                 {project.cta}
               </a>
               <a
-                href="/projects/"
+                href={localizeUrl("/projects/", content.locale)}
                 className="inline-flex items-center justify-center rounded-full border border-line px-5 py-3 text-sm font-bold text-ink transition-colors hover:border-accent/60 hover:text-accent"
               >
                 {copy.notFoundAction}
@@ -196,7 +197,7 @@ export function ProjectNotFound({ content }: { content: SiteContent }) {
       <h1 className="text-3xl font-black text-ink">{copy.notFoundTitle}</h1>
       <p className="text-base leading-8 text-muted">{copy.notFoundSummary}</p>
       <a
-        href="/projects/"
+                        href={localizeUrl("/projects/", content.locale)}
         className="mt-2 inline-flex items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-bold text-accent-ink"
       >
         {copy.notFoundAction}

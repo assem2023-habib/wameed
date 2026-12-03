@@ -1,5 +1,5 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 
 import "@fontsource-variable/cairo";
 import "@fontsource/archivo-black";
@@ -8,9 +8,23 @@ import "@fontsource/ibm-plex-mono/latin-500.css";
 
 import "./index.css";
 import App from "./App";
+import { splitLocalePath } from "./routes/locale";
 
-createRoot(document.getElementById("root")!).render(
+const { locale, path } = splitLocalePath(window.location.pathname);
+
+document.documentElement.lang = locale;
+document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
+
+const container = document.getElementById("root")!;
+const tree = (
   <StrictMode>
-    <App />
-  </StrictMode>,
+    <App locale={locale} path={path} />
+  </StrictMode>
 );
+
+// الصفحات المولّدة مسبقًا تُرطَّب؛ وغيرها (التطوير) تُنشأ من الصفر.
+if (container.hasChildNodes()) {
+  hydrateRoot(container, tree);
+} else {
+  createRoot(container).render(tree);
+}

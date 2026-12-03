@@ -7,6 +7,7 @@ const STORAGE_KEY = "wameed-theme";
 type Theme = "dark" | "light";
 
 function readTheme(): Theme {
+  if (typeof document === "undefined") return "dark";
   return document.documentElement.dataset.theme === "light" ? "light" : "dark";
 }
 
@@ -15,7 +16,13 @@ export function ThemeToggle({
 }: {
   labels: { light: string; dark: string };
 }) {
-  const [theme, setTheme] = useState<Theme>(readTheme);
+  // يبدأ داكنًا ليتطابق HTML المولّد، ثم يقرأ الثيم المحفوظ بعد التركيب.
+  const [theme, setTheme] = useState<Theme>("dark");
+
+  useEffect(() => {
+    const stored = readTheme();
+    if (stored !== "dark") setTheme(stored);
+  }, []);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;

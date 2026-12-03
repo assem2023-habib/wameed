@@ -128,14 +128,56 @@ export interface SlaMetric {
   tone: "accent" | "ink";
 }
 
+export interface ServiceDetailMeta {
+  title: string;
+  description: string;
+  image?: string;
+}
+
 export interface ServicePageCard {
   serviceId: string;
   module: string;
   tag: string;
   title: string;
   summary: string;
+  /** نص تحريري أطول لصفحة التفاصيل؛ يعود إلى summary عند غيابه. */
+  longDescription?: string;
   deliverables: string[];
   technologies: string[];
+  /** بيانات SEO اختيارية؛ تُشتق من عنوان الخدمة عند غيابها. */
+  meta?: ServiceDetailMeta;
+}
+
+/** خدمة مكتملة بعد دمج سجل services مع بطاقة serviceCards. */
+export interface ServiceDetail {
+  id: string;
+  module: string;
+  tag: string;
+  title: string;
+  summary: string;
+  longDescription: string;
+  deliverables: string[];
+  technologies: string[];
+  meta: ServiceDetailMeta;
+}
+
+export interface ServiceDetailCopy {
+  back: string;
+  scopeTitle: string;
+  scopeNote: string;
+  technologiesTitle: string;
+  technologiesNote: string;
+  ctaBadge: string;
+  ctaTitle: string;
+  ctaSummary: string;
+  ctaPrimary: string;
+  ctaSecondary: string;
+  relatedTitle: string;
+  relatedSummary: string;
+  detailsLink: string;
+  notFoundTitle: string;
+  notFoundSummary: string;
+  notFoundAction: string;
 }
 
 export interface TierSpec {
@@ -181,6 +223,7 @@ export interface ServicesPageCopy {
     technologies: string;
   };
   serviceCards: ServicePageCard[];
+  detail: ServiceDetailCopy;
   engagements: SectionHeader;
   tiers: EngagementTier[];
   quality: SectionHeader;

@@ -14,10 +14,12 @@ interface SiteHeaderProps {
   brand: string;
   nav: NavItem[];
   cta: { label: string; href: string };
+  /** رابط التبديل إلى اللغة الأخرى وتسميته بلغة الصفحة الحالية. */
+  language: { label: string; href: string; lang: string };
   controls: { menu: string; light: string; dark: string };
 }
 
-export function SiteHeader({ brand, nav, cta, controls }: SiteHeaderProps) {
+export function SiteHeader({ brand, nav, cta, language, controls }: SiteHeaderProps) {
   const [open, setOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
 
@@ -67,6 +69,23 @@ export function SiteHeader({ brand, nav, cta, controls }: SiteHeaderProps) {
             {cta.label}
           </a>
 
+          <a
+            href={language.href}
+            hrefLang={language.lang}
+            lang={language.lang}
+            title={language.label}
+            aria-label={language.label}
+            className="inline-flex h-10 items-center gap-1.5 rounded-full border border-line/80 px-3 text-ink/80 transition-colors hover:border-accent/70 hover:text-accent"
+          >
+            <Icon name="globe" className="h-4 w-4" />
+            <span
+              dir="ltr"
+              className="font-mono text-[10px] font-bold uppercase tracking-[0.12em]"
+            >
+              {language.lang}
+            </span>
+          </a>
+
           <ThemeToggle labels={{ light: controls.light, dark: controls.dark }} />
 
           <button
@@ -88,6 +107,15 @@ export function SiteHeader({ brand, nav, cta, controls }: SiteHeaderProps) {
           id="mobile-nav"
           className="border-t border-line/70 bg-canvas/95 px-6 pb-6 pt-3 backdrop-blur-xl lg:hidden"
         >
+          <a
+            href={language.href}
+            hrefLang={language.lang}
+            lang={language.lang}
+            className="mb-2 inline-flex w-fit rounded-full border border-line/80 px-4 py-1.5 text-xs font-bold text-accent"
+          >
+            {language.label}
+          </a>
+
           <nav className="flex flex-col">
             {nav.map((item) => (
               <a

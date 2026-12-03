@@ -43,11 +43,11 @@ export function LightingStage({
   const active = useInView(stage);
   const telemetry = useRef({ progress: 0, opacity: 1 });
   // ارتفاع بكسلي صريح: نسبة 100% أو 100svh قد تُقاس قبل استقرار التخطيط.
-  const [viewportHeight, setViewportHeight] = useState(
-    () => (typeof window === "undefined" ? 720 : window.innerHeight),
-  );
+  // قيمة أولية ثابتة حتى يتطابق HTML المولّد مع الترطيب، ثم تُصحَّح بعد التركيب.
+  const [viewportHeight, setViewportHeight] = useState(720);
 
   useEffect(() => {
+    setViewportHeight(window.innerHeight);
     const frame = requestAnimationFrame(() => setMounted(true));
     const onResize = () => setViewportHeight(window.innerHeight);
     window.addEventListener("resize", onResize);

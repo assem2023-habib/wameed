@@ -6,6 +6,7 @@ import { Notice, type NoticeVariant } from "../components/feedback/Notice";
 import { SkeletonCard, SkeletonPipeline, SkeletonStats } from "../components/feedback/Skeleton";
 import { Icon, type IconName } from "../components/ui/Icon";
 import type { SiteContent } from "../content/types";
+import { localizeUrl } from "../routes/locale";
 
 const CHIP =
   "inline-flex items-center gap-1.5 rounded-full bg-panel-deep px-3 py-1.5 text-[11px] text-ink ring-1 ring-line/60 transition-colors hover:text-accent hover:ring-accent/40";
@@ -364,7 +365,7 @@ export function StatesPage({ content }: { content: SiteContent }) {
               </p>
 
               <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-                <a href="/" className={PRIMARY}>
+                <a href={localizeUrl("/", content.locale)} className={PRIMARY}>
                   {fallback.notFoundAction}
                 </a>
                 <button type="button" onClick={() => pushNotice("info")} className={SECONDARY}>

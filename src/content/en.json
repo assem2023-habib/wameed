@@ -287,6 +287,11 @@
           "tag": "CROSS-PLATFORM",
           "title": "Advanced mobile apps",
           "summary": "Android and iOS apps on a single, highly efficient codebase. We work offline-first with clean interactive interfaces running at 60 frames per second.",
+          "longDescription": "We build the mobile app as an independent, publishable product, not an accessory to another system. Work starts by mapping core journeys and offline states, then one codebase serves Android and iOS and is tested on real devices before launch.",
+          "meta": {
+            "title": "Mobile apps | Wameed",
+            "description": "Android and iOS apps on a single Flutter codebase, with offline support, notifications, payments and full store publishing."
+          },
           "deliverables": [
             "Polished interfaces with custom UX/UI",
             "Advanced push notifications (FCM)",
@@ -307,6 +312,11 @@
           "tag": "RTL FIRST",
           "title": "Web systems and cloud platforms",
           "summary": "Websites, stores and subscription platforms (SaaS) built to current performance and speed standards, with native right-to-left Arabic support and advanced search ranking.",
+          "longDescription": "We design the web platform around the business goal, not the template: clear information architecture, fast pages, and an admin panel your team can update without a developer. The interface is tested in Arabic and English across small and large screens before handover.",
+          "meta": {
+            "title": "Web systems and cloud platforms | Wameed",
+            "description": "Fast Arabic and English web platforms with an admin panel, SEO and ready payment integrations."
+          },
           "deliverables": [
             "Rich interfaces with an SPA/SSR experience",
             "Real-time data processing and live updates",
@@ -327,6 +337,11 @@
           "tag": "RBAC SECURITY",
           "title": "Control panels and operations",
           "summary": "Precise central dashboards for orders, staff, inventory and complex financial reports. Built for heavy daily workload and strict, multi-layered access control.",
+          "longDescription": "Our dashboard is a daily operating tool, not just tables. We start from the team's daily decisions and build permissions, reports and audit logs around them, so staff can finish the task without calling a developer.",
+          "meta": {
+            "title": "Control panels and operations | Wameed",
+            "description": "Operations dashboards for orders, inventory and reports with precise permissions, audit logs and Excel/PDF export."
+          },
           "deliverables": [
             "Live data panels and dynamic charts",
             "Direct report export to Excel / PDF",
@@ -346,6 +361,11 @@
           "tag": "HIGH-THROUGHPUT",
           "title": "Backend and cloud APIs",
           "summary": "Modern server architecture and strong databases designed to absorb hundreds of thousands of concurrent requests per second with minimal resource use and maximum stability and security.",
+          "longDescription": "We design the backend as a clear contract between apps and data: documented APIs, permission boundaries and an automated delivery path. We load-test before production and watch response times after it, because stability is system behaviour, not a marketing promise.",
+          "meta": {
+            "title": "Backend and cloud APIs | Wameed",
+            "description": "Documented API design with Redis, Docker, automated delivery and performance monitoring built to scale."
+          },
           "deliverables": [
             "RESTful and GraphQL API design",
             "High-speed caching layers with Redis",
@@ -361,6 +381,24 @@
           ]
         }
       ],
+      "detail": {
+        "back": "All services",
+        "scopeTitle": "Scope of delivery",
+        "scopeNote": "What delivery actually includes when this service is executed.",
+        "technologiesTitle": "Technologies",
+        "technologiesNote": "Tools chosen for the project's nature, not a fixed list.",
+        "ctaBadge": "Next step",
+        "ctaTitle": "Ready to discuss this service?",
+        "ctaSummary": "Tell us your requirements and we will propose the scope, timeline and estimate with no obligation.",
+        "ctaPrimary": "Discuss this service",
+        "ctaSecondary": "Back to services",
+        "relatedTitle": "Other services",
+        "relatedSummary": "Explore the rest of Wameed's engineering capabilities.",
+        "detailsLink": "Service details",
+        "notFoundTitle": "Service not found",
+        "notFoundSummary": "The link may be outdated, or the service has not been published yet.",
+        "notFoundAction": "Browse services"
+      },
       "engagements": {
         "eyebrow": "// COLLABORATION FRAMEWORKS",
         "title": "Engagement models and the delivery path",

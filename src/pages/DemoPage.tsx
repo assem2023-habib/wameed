@@ -2,6 +2,7 @@ import { useState } from "react";
 
 import { Icon } from "../components/ui/Icon";
 import type { SiteContent } from "../content/types";
+import { localizeUrl } from "../routes/locale";
 import {
   LIGHTING_PRESETS,
   LightingStage,
@@ -98,7 +99,7 @@ export function DemoPage({ content }: { content: SiteContent }) {
                   {copy.primary}
                   <Icon name="arrow" className="h-4 w-4 -rotate-90" />
                 </a>
-                <a href="/contact/" className={SECONDARY}>
+                <a href={localizeUrl("/contact/", content.locale)} className={SECONDARY}>
                   {copy.secondary}
                 </a>
               </div>
@@ -171,10 +172,10 @@ export function DemoPage({ content }: { content: SiteContent }) {
                 </div>
 
                 <div className="mt-6 flex flex-wrap gap-3">
-                  <a href="/contact/" className={PRIMARY}>
+                  <a href={localizeUrl("/contact/", content.locale)} className={PRIMARY}>
                     {copy.closing.primary}
                   </a>
-                  <a href="/process/" className={SECONDARY}>
+                  <a href={localizeUrl("/process/", content.locale)} className={SECONDARY}>
                     {copy.closing.secondary}
                   </a>
                 </div>

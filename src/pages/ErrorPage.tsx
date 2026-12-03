@@ -1,6 +1,7 @@
 import { FractureMark } from "../components/feedback/FractureMark";
 import { Icon } from "../components/ui/Icon";
 import type { SiteContent } from "../content/types";
+import { localizeUrl } from "../routes/locale";
 
 const PRIMARY =
   "inline-flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-bold text-accent-ink shadow-[0_0_16px_var(--accent-glow)] transition-all hover:shadow-[0_0_24px_var(--accent-glow)] hover:brightness-110 active:scale-[0.98]";
@@ -52,7 +53,7 @@ export function ErrorPage({
 
       <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
         {missing ? (
-          <a href="/" className={PRIMARY}>
+          <a href={localizeUrl("/", content.locale)} className={PRIMARY}>
             {page.action}
             <Icon name="arrow" className="h-4 w-4 rtl:rotate-180" />
           </a>
@@ -63,7 +64,10 @@ export function ErrorPage({
           </button>
         )}
 
-        <a href={missing ? "/projects/" : "/"} className={SECONDARY}>
+        <a
+          href={localizeUrl(missing ? "/projects/" : "/", content.locale)}
+          className={SECONDARY}
+        >
           {page.secondary}
         </a>
       </div>

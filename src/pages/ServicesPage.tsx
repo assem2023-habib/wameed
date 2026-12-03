@@ -3,10 +3,13 @@ import { EngagementOptions } from "../components/services/EngagementOptions";
 import { QualitySection } from "../components/services/QualitySection";
 import { ServiceCard } from "../components/services/ServiceCard";
 import { Icon } from "../components/ui/Icon";
+import { localizeUrl } from "../routes/locale";
+import { servicePath } from "../routes/services";
 
 export function ServicesPage({ content }: { content: SiteContent }) {
   const copy = content.pages.services;
-  const whatsapp = content.site.channelLinks?.whatsapp ?? "/#contact";
+  const whatsapp =
+    content.site.channelLinks?.whatsapp ?? localizeUrl("/#contact", content.locale);
 
   return (
     <>
@@ -102,14 +105,16 @@ export function ServicesPage({ content }: { content: SiteContent }) {
             <ServiceCard
               key={card.serviceId}
               card={card}
+              href={servicePath(card.serviceId, content.locale)}
               deliverablesLabel={copy.cards.deliverables}
               technologiesLabel={copy.cards.technologies}
+              detailsLabel={copy.detail.detailsLink}
             />
           ))}
         </div>
       </section>
 
-      <EngagementOptions copy={copy.engagements} tiers={copy.tiers} />
+      <EngagementOptions copy={copy.engagements} tiers={copy.tiers} locale={content.locale} />
 
       <QualitySection copy={copy.quality} items={copy.qualityItems} />
 
@@ -148,7 +153,7 @@ export function ServicesPage({ content }: { content: SiteContent }) {
                 {copy.cta.primary}
               </a>
               <a
-                href="/#contact"
+                href={localizeUrl("/#contact", content.locale)}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-line bg-panel-deep px-5 py-3 text-sm font-bold text-ink transition-colors hover:border-accent/70 hover:text-accent sm:w-auto"
               >
                 <Icon name="mail" className="h-4 w-4" />

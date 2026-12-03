@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 
 import { loadContent } from "./content/loadContent";
-import type { SiteContent } from "./content/types";
+import { resolveService } from "./content/resolveService";
+import type { Locale, SiteContent } from "./content/types";
 import { PageBackdrop } from "./components/layout/PageBackdrop";
 import { SiteFooter } from "./components/layout/SiteFooter";
 import { SiteHeader, type NavItem } from "./components/layout/SiteHeader";
@@ -10,6 +11,7 @@ import { ErrorBoundary } from "./components/feedback/ErrorBoundary";
 import { HomePage } from "./pages/HomePage";
 import { ErrorPage } from "./pages/ErrorPage";
 import { ProjectDetailPage, ProjectNotFound } from "./pages/ProjectDetailPage";
+import { ServiceDetailPage, ServiceNotFound } from "./pages/ServiceDetailPage";
 import { ContactPage } from "./pages/ContactPage";
 import { DemoPage } from "./pages/DemoPage";
 import { ProcessPage } from "./pages/ProcessPage";
@@ -17,42 +19,50 @@ import { ProjectsPage } from "./pages/ProjectsPage";
 import { ServicesPage } from "./pages/ServicesPage";
 import { StatesPage } from "./pages/StatesPage";
 import { TeamPage } from "./pages/TeamPage";
+import { localizeUrl } from "./routes/locale";
+import { parseServicePath } from "./routes/services";
 
-const content = loadContent("ar");
-
-const NAV: NavItem[] = [
-  { id: "home", label: content.site.nav.home, href: "/#top" },
-  { id: "services", label: content.site.nav.services, href: "/services/" },
-  { id: "projects", label: content.site.nav.projects, href: "/projects/" },
-  { id: "process", label: content.site.nav.process, href: "/process/" },
-  { id: "team", label: content.site.nav.team, href: "/team/" },
-  { id: "demo", label: content.site.nav.demo, href: "/demo/" },
-  { id: "contact", label: content.site.nav.contact, href: "/contact/" },
-];
-
-/** المسار الحالي بلا شرطة أخيرة، لاختيار الصفحة. */
-function currentPath(): string {
-  const path = window.location.pathname.replace(/\/+$/, "");
-  return path === "" ? "/" : path;
+export interface AppProps {
+  /** لغة الوثيقة، مشتقة من بادئة المسار. */
+  locale: Locale;
+  /** المسار المنطقي بلا بادئة اللغة وبلا شرطة أخيرة. */
+  path: string;
 }
 
 type ProjectLookup = SiteContent["pages"]["projects"]["projects"][number] | "missing" | null;
 
 /** يختار مشروع التفاصيل من المسار، أو "missing" لمعرّف مجهول. */
-function projectFromPath(content: SiteContent): ProjectLookup {
-  const match = currentPath().match(/^\/projects\/([^/]+)$/);
+function projectFromPath(content: SiteContent, path: string): ProjectLookup {
+  const match = path.match(/^\/projects\/([^/]+)$/);
   if (!match) return null;
 
   const id = decodeURIComponent(match[1]);
   return content.pages.projects.projects.find((item) => item.id === id) ?? "missing";
 }
 
-export default function App() {
-  const path = currentPath();
-  const project = projectFromPath(content);
+export default function App({ locale, path }: AppProps) {
+  const content = loadContent(locale);
+  const project = projectFromPath(content, path);
+  // المسار المنطقي بلا بادئة لغة؛ اللغة تأتي من prop، فنتجاهل لغة المحلل.
+  const serviceRoute = parseServicePath(path);
+  const service = serviceRoute ? resolveService(content, serviceRoute.id) : null;
   const [online, setOnline] = useState(() =>
     typeof navigator === "undefined" ? true : navigator.onLine,
   );
+
+  const nav: NavItem[] = [
+    { id: "home", label: content.site.nav.home, href: localizeUrl("/#top", locale) },
+    { id: "services", label: content.site.nav.services, href: localizeUrl("/services/", locale) },
+    { id: "projects", label: content.site.nav.projects, href: localizeUrl("/projects/", locale) },
+    { id: "process", label: content.site.nav.process, href: localizeUrl("/process/", locale) },
+    { id: "team", label: content.site.nav.team, href: localizeUrl("/team/", locale) },
+    { id: "demo", label: content.site.nav.demo, href: localizeUrl("/demo/", locale) },
+    { id: "contact", label: content.site.nav.contact, href: localizeUrl("/contact/", locale) },
+  ];
+
+  const otherLocale: Locale = locale === "ar" ? "en" : "ar";
+  const search = typeof window === "undefined" ? "" : window.location.search;
+  const languageHref = `${localizeUrl(path, otherLocale)}${search}`;
 
   useEffect(() => {
     const sync = () => setOnline(navigator.onLine);
@@ -64,6 +74,11 @@ export default function App() {
       window.removeEventListener("offline", sync);
     };
   }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+    document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
+  }, [locale]);
 
   useEffect(() => {
     const id = decodeURIComponent(window.location.hash.slice(1));
@@ -93,8 +108,13 @@ export default function App() {
 
       <SiteHeader
         brand={content.site.name}
-        nav={NAV}
-        cta={{ label: content.home.hero.primary, href: "/#contact" }}
+        nav={nav}
+        cta={{ label: content.home.hero.primary, href: localizeUrl("/#contact", locale) }}
+        language={{
+          label: content.site.controls.language,
+          href: languageHref,
+          lang: otherLocale,
+        }}
         controls={{
           menu: content.site.controls.menu,
           light: content.site.controls.light,
@@ -108,6 +128,12 @@ export default function App() {
             <HomePage content={content} />
           ) : path === "/services" ? (
             <ServicesPage content={content} />
+          ) : serviceRoute ? (
+            service ? (
+              <ServiceDetailPage content={content} service={service} />
+            ) : (
+              <ServiceNotFound content={content} />
+            )
           ) : path === "/projects" ? (
             <ProjectsPage content={content} />
           ) : path === "/team" ? (

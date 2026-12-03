@@ -4,6 +4,7 @@ import type { SiteContent } from "../content/types";
 import { ProjectCard } from "../components/projects/ProjectCard";
 import { ProjectFilters } from "../components/projects/ProjectFilters";
 import { Icon } from "../components/ui/Icon";
+import { localizeUrl } from "../routes/locale";
 
 export function ProjectsPage({ content }: { content: SiteContent }) {
   const copy = content.pages.projects;
@@ -77,6 +78,7 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
                   key={project.id}
                   project={project}
                   mediaFirst={index % 2 === 1}
+                  locale={content.locale}
                 />
               );
             })}
@@ -123,14 +125,14 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
 
             <div className="flex w-full flex-col items-center gap-3 sm:flex-row lg:w-auto">
               <a
-                href="/#contact"
+                href={localizeUrl("/#contact", content.locale)}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-6 py-3.5 text-sm font-bold text-accent-ink shadow-[0_0_24px_var(--accent-glow)] transition-all hover:brightness-110 active:scale-[0.98] sm:w-auto"
               >
                 {copy.closing.primary}
                 <Icon name="bolt" className="h-4 w-4" />
               </a>
               <a
-                href="/services/"
+                href={localizeUrl("/services/", content.locale)}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-accent bg-panel px-6 py-3.5 text-sm font-bold text-ink transition-colors hover:bg-accent/10 hover:text-accent sm:w-auto"
               >
                 <Icon name="code" className="h-4 w-4 text-accent" />
