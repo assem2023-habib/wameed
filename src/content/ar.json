@@ -227,24 +227,28 @@
     },
     {
       "id": "sama",
-      "name": "سما",
-      "role": "UI/UX & Mobile Engineer",
-      "bio": "تصمّم تجربة المستخدم وتطوّر تطبيقات الموبايل.",
+      "name": "سما الشومري",
+      "role": "Flutter App Developer",
+      "bio": "مطوّرة Flutter وخريجة هندسة تقانة معلومات؛ أربع سنوات عمل حر وسنتان ونصف في «فاتورة»، مع دمج واجهات الذكاء الاصطناعي داخل التطبيقات.",
       "skills": [
         "Flutter",
-        "Figma",
-        "Firebase"
+        "Dart",
+        "BLoC / GetX",
+        "REST APIs",
+        "Hive / SQLite"
       ]
     },
     {
       "id": "haidar",
-      "name": "حيدر",
-      "role": "Web & Systems Developer",
-      "bio": "يطوّر منصات الويب ولوحات التحكم.",
+      "name": "حيدر ناصر",
+      "role": "Flutter Team Lead",
+      "bio": "قائد فريق Flutter في «فاتورة»؛ يدير دورة التطوير كاملة من المعمارية إلى المراجعات وCI-CD وتكامل بوابات الدفع.",
       "skills": [
-        "Laravel",
-        "TypeScript",
-        "REST API"
+        "Flutter",
+        "Dart",
+        "Clean Architecture",
+        "CI/CD",
+        "Payments"
       ]
     }
   ],
@@ -898,7 +902,7 @@
         {
           "id": "team",
           "value": "{count} مهندسين مخصصين",
-          "label": "Full-Stack, Mobile, Web"
+          "label": "Backend · Mobile · Product"
         },
         {
           "id": "cycle",
@@ -965,11 +969,11 @@
             "memberId": "sama",
             "icon": "phone",
             "handle": "@Sama",
-            "role": "UI/UX & Mobile Engineer",
+            "role": "Flutter App Developer",
             "status": "ACTIVE",
             "philosophyLabel": "فلسفة العمل الفنية",
-            "philosophy": "واجهات موبايل فائقة السلاسة بمعدل 60 إطاراً في الثانية. تجربة استخدام مريحة نفسياً تجعل العميل يعود للتطبيق مرات متتالية دون تردد.",
-            "stackLabel": "حزم تطوير الموبايل وتجربة المستخدم:",
+            "philosophy": "تطبيقات Flutter سريعة وسهلة الصيانة، بإدارة حالة منظمة وتكامل ذكاء اصطناعي يضيف قيمة فعلية للمستخدم بدل الزخرفة.",
+            "stackLabel": "حزمة تطوير الموبايل:",
             "stacks": [
               {
                 "label": "Flutter"
@@ -978,65 +982,65 @@
                 "label": "Dart"
               },
               {
-                "label": "Firebase"
+                "label": "BLoC / GetX / Provider"
               },
               {
-                "label": "SQLite / Hive"
+                "label": "REST & Dio"
               },
               {
-                "label": "Figma Tokens"
+                "label": "Hive / SQLite"
               },
               {
-                "label": "60 FPS Native Motion",
+                "label": "AI APIs · OpenAI / Gemini",
                 "accent": true
               }
             ],
             "responsibilitiesLabel": "دورها الرئيسي في مشروعك:",
             "responsibilities": [
-              "تصميم النماذج التفاعلية التوجيهية وتجربة المستخدم المتقنة",
-              "برمجة تطبيقات iOS و Android بنسخة كود موحدة عالية الكفاءة",
-              "اعتماد ونشر التطبيقات على App Store و Google Play بأمان"
+              "بناء تطبيقات Flutter كاملة مع إدارة حالة منظمة (BLoC / GetX / Provider)",
+              "تكامل REST APIs وبوابات الدفع والإشعارات والتخزين المحلي",
+              "دمج قدرات الذكاء الاصطناعي (OpenAI / Gemini / ML Kit) داخل التطبيق"
             ],
-            "leadLabel": "Client Interface Lead",
+            "leadLabel": "Mobile App Developer",
             "coreTag": "SAMA_CORE // 02"
           },
           {
             "memberId": "haidar",
-            "icon": "code",
+            "icon": "rocket",
             "handle": "@Haidar",
-            "role": "Web & Systems Engineer",
+            "role": "Flutter Team Lead",
             "status": "ACTIVE",
             "philosophyLabel": "فلسفة العمل الفنية",
-            "philosophy": "لوحات تحكم تفاعلية تحول البيانات المعقدة إلى قرارات فورية، مع سرعة تصفح خاطفة ومزامنة حية لكل حركة داخل النظام.",
-            "stackLabel": "حزم تطوير الويب والأنظمة الإدارية:",
+            "philosophy": "تطبيقات إنتاجية يستخدمها عملاء حقيقيون: معمارية نظيفة، مراجعات وCI/CD، وتكاملات دفع وأجهزة تصمد تحت الضغط.",
+            "stackLabel": "حزمة قيادة تطوير الموبايل:",
             "stacks": [
               {
-                "label": "TypeScript"
+                "label": "Flutter"
               },
               {
-                "label": "React"
+                "label": "Dart"
               },
               {
-                "label": "Next.js SSR"
+                "label": "BLoC / GetX"
               },
               {
-                "label": "Laravel"
+                "label": "Clean Architecture"
               },
               {
-                "label": "REST & GraphQL"
+                "label": "CI/CD"
               },
               {
-                "label": "RBAC Security",
+                "label": "Payments & FCM",
                 "accent": true
               }
             ],
             "responsibilitiesLabel": "دوره الرئيسي في مشروعك:",
             "responsibilities": [
-              "تطوير لوحات التحكم الإدارية وحسابات المشرفين متعددة المستويات",
-              "بناء مواقع الويب التسويقية المتوافقة كلياً مع محركات البحث (SEO)",
-              "تكامل واجهات الـ API المتقدمة وحلول التقارير التحليلية الفورية"
+              "قيادة فريق Flutter وإدارة دورة التطوير كاملة من الكود إلى مراجعات الـPR",
+              "ضبط معمارية التطبيقات للتوسع والأداء وقابلية الصيانة",
+              "تكامل بوابات الدفع والأجهزة الخارجية والتحليلات ومعالجة الملفات (OCR)"
             ],
-            "leadLabel": "Web Platform Lead",
+            "leadLabel": "Flutter Team Lead",
             "coreTag": "HAIDAR_CORE // 03"
           }
         ]
@@ -1619,24 +1623,56 @@
       "summary": "محرك إضاءة يعمل خلف المحتوى: يلتفّ مع النزول، يتتبّع المؤشر، ويخفّ توهجه في المنتصف. كل حركة قابلة للإيقاف من لوحة التجربة أمامك.",
       "primary": "جرّب الحركات",
       "secondary": "اطلب عرضًا مشابهًا",
-      "chips": ["WebGL", "Bloom", "60 FPS", "Lazy 3D"],
+      "chips": [
+        "WebGL",
+        "Bloom",
+        "60 FPS",
+        "Lazy 3D"
+      ],
       "scrollHint": "↓ مرّر للأسفل",
       "console": {
         "title": "لوحة التجربة",
         "live": "LIVE",
         "qualityLabel": "الجودة",
         "quality": [
-          { "id": "auto", "label": "تلقائي" },
-          { "id": "desktop", "label": "حاسوب" },
-          { "id": "mobile", "label": "هاتف" }
+          {
+            "id": "auto",
+            "label": "تلقائي"
+          },
+          {
+            "id": "desktop",
+            "label": "حاسوب"
+          },
+          {
+            "id": "mobile",
+            "label": "هاتف"
+          }
         ],
         "features": [
-          { "id": "scroll", "label": "دوران مع السكرول" },
-          { "id": "fade", "label": "ظهور/اختفاء تدريجي" },
-          { "id": "float", "label": "طفو" },
-          { "id": "pointer", "label": "تتبّع الماوس / اللمس" },
-          { "id": "pulse", "label": "توهج نابض" },
-          { "id": "spin", "label": "دوران تلقائي" }
+          {
+            "id": "scroll",
+            "label": "دوران مع السكرول"
+          },
+          {
+            "id": "fade",
+            "label": "ظهور/اختفاء تدريجي"
+          },
+          {
+            "id": "float",
+            "label": "طفو"
+          },
+          {
+            "id": "pointer",
+            "label": "تتبّع الماوس / اللمس"
+          },
+          {
+            "id": "pulse",
+            "label": "توهج نابض"
+          },
+          {
+            "id": "spin",
+            "label": "دوران تلقائي"
+          }
         ],
         "reset": "إعادة الضبط",
         "hint": "كل تغيير يُطبّق فورًا على المشهد خلفك."
@@ -1710,8 +1746,16 @@
       "title": "معمارية ردود الفعل وحالات التحميل الشاملة لموقع وميض",
       "summary": "نظام متقدم يعالج كل ثانية يقضيها المستخدم على المنصة: من تمثيل الهيكل العظمي المتوهج (Skeleton Architecture) أثناء جلب البيانات، وحتى معالجة انقطاع الاتصال وأخطاء الخوادم 500 و 404 بأسلوب تقني عالي الموثوقية.",
       "metrics": [
-        { "id": "latency", "value": "0.3s", "label": "سرعة الاستجابة المتوقعة" },
-        { "id": "coverage", "value": "100%", "label": "تغطية حالات الأخطاء" }
+        {
+          "id": "latency",
+          "value": "0.3s",
+          "label": "سرعة الاستجابة المتوقعة"
+        },
+        {
+          "id": "coverage",
+          "value": "100%",
+          "label": "تغطية حالات الأخطاء"
+        }
       ],
       "skeletonToggle": "تبديل وضع الهيكل (Skeleton)",
       "offlineToggle": "محاكاة انقطاع الإنترنت",
@@ -1727,22 +1771,50 @@
           "tag": "Cloud Native Infrastructure",
           "status": "جاهز للنشر",
           "body": "نظام إدارة بنية تحتية سحابية هجينة مع معالجة حية للبيانات بمعدل 40,000 عملية في الثانية وتوزيع حمل ذكي متعدد المناطق.",
-          "chips": ["KUBERNETES", "TERRAFORM"],
+          "chips": [
+            "KUBERNETES",
+            "TERRAFORM"
+          ],
           "footer": "جاهزية: 99.99%",
           "cta": "استكشف المعمارية"
         },
         "stats": [
-          { "id": "memory", "icon": "server", "label": "استهلاك الذاكرة", "value": "28.4%" },
-          { "id": "nodes", "icon": "hub", "label": "عقد الشبكة", "value": "64 Node" }
+          {
+            "id": "memory",
+            "icon": "server",
+            "label": "استهلاك الذاكرة",
+            "value": "28.4%"
+          },
+          {
+            "id": "nodes",
+            "icon": "hub",
+            "label": "عقد الشبكة",
+            "value": "64 Node"
+          }
         ],
         "pipeline": {
           "title": "حالة خط الإنتاج",
           "tag": "PIPELINE #89",
           "progress": 68,
           "steps": [
-            { "id": "lint", "label": "فحص الشيفرة التلقائي (Lint)", "time": "0.4s", "state": "done" },
-            { "id": "build", "label": "بناء حزم Docker Container", "time": "جاري البناء...", "state": "active" },
-            { "id": "deploy", "label": "النشر على الخوادم الحية", "time": "قيد الانتظار", "state": "idle" }
+            {
+              "id": "lint",
+              "label": "فحص الشيفرة التلقائي (Lint)",
+              "time": "0.4s",
+              "state": "done"
+            },
+            {
+              "id": "build",
+              "label": "بناء حزم Docker Container",
+              "time": "جاري البناء...",
+              "state": "active"
+            },
+            {
+              "id": "deploy",
+              "label": "النشر على الخوادم الحية",
+              "time": "قيد الانتظار",
+              "state": "idle"
+            }
           ]
         }
       },
@@ -1819,10 +1891,22 @@
         "restore": "تمت استعادة الاتصال بخوادم وميض بنجاح."
       },
       "variants": [
-        { "id": "success", "label": "نجاح" },
-        { "id": "warning", "label": "تحذير" },
-        { "id": "error", "label": "خطأ" },
-        { "id": "info", "label": "معلومة" }
+        {
+          "id": "success",
+          "label": "نجاح"
+        },
+        {
+          "id": "warning",
+          "label": "تحذير"
+        },
+        {
+          "id": "error",
+          "label": "خطأ"
+        },
+        {
+          "id": "info",
+          "label": "معلومة"
+        }
       ],
       "notFound": {
         "code": "404 : NOT FOUND",

@@ -227,24 +227,28 @@
     },
     {
       "id": "sama",
-      "name": "Sama",
-      "role": "UI/UX & Mobile Engineer",
-      "bio": "Designs user experiences and builds mobile apps.",
+      "name": "Sama Alshoumary",
+      "role": "Flutter App Developer",
+      "bio": "Flutter developer and IT engineering graduate with four years of freelance work and 2.5 years at Fatoorah, integrating AI APIs into production apps.",
       "skills": [
         "Flutter",
-        "Figma",
-        "Firebase"
+        "Dart",
+        "BLoC / GetX",
+        "REST APIs",
+        "Hive / SQLite"
       ]
     },
     {
       "id": "haidar",
-      "name": "Haidar",
-      "role": "Web & Systems Developer",
-      "bio": "Builds web platforms and dashboards.",
+      "name": "Haidar Nasser",
+      "role": "Flutter Team Lead",
+      "bio": "Flutter team lead at Fatoorah, owning architecture, delivery and CI/CD along with payment and device integrations.",
       "skills": [
-        "Laravel",
-        "TypeScript",
-        "REST API"
+        "Flutter",
+        "Dart",
+        "Clean Architecture",
+        "CI/CD",
+        "Payments"
       ]
     }
   ],
@@ -898,7 +902,7 @@
         {
           "id": "team",
           "value": "{count} dedicated engineers",
-          "label": "Full-Stack, Mobile, Web"
+          "label": "Backend · Mobile · Product"
         },
         {
           "id": "cycle",
@@ -965,11 +969,11 @@
             "memberId": "sama",
             "icon": "phone",
             "handle": "@Sama",
-            "role": "UI/UX & Mobile Engineer",
+            "role": "Flutter App Developer",
             "status": "ACTIVE",
             "philosophyLabel": "Engineering philosophy",
-            "philosophy": "Mobile interfaces at a fluid 60 frames per second. A calm experience that brings the customer back to the app again and again.",
-            "stackLabel": "Mobile and UX stack:",
+            "philosophy": "Flutter apps that stay fast and maintainable, with disciplined state management and AI integrations that add real value rather than decoration.",
+            "stackLabel": "Mobile stack:",
             "stacks": [
               {
                 "label": "Flutter"
@@ -978,65 +982,65 @@
                 "label": "Dart"
               },
               {
-                "label": "Firebase"
+                "label": "BLoC / GetX / Provider"
               },
               {
-                "label": "SQLite / Hive"
+                "label": "REST & Dio"
               },
               {
-                "label": "Figma Tokens"
+                "label": "Hive / SQLite"
               },
               {
-                "label": "60 FPS Native Motion",
+                "label": "AI APIs · OpenAI / Gemini",
                 "accent": true
               }
             ],
             "responsibilitiesLabel": "Their role in your project:",
             "responsibilities": [
-              "Designing interactive prototypes and a precise user experience",
-              "Building iOS and Android apps from one efficient codebase",
-              "Publishing apps on the App Store and Google Play"
+              "Building complete Flutter apps with disciplined state management (BLoC / GetX / Provider)",
+              "Integrating REST APIs, payment flows, notifications and local storage",
+              "Adding AI capabilities (OpenAI / Gemini / ML Kit) inside the app"
             ],
-            "leadLabel": "Client Interface Lead",
+            "leadLabel": "Mobile App Developer",
             "coreTag": "SAMA_CORE // 02"
           },
           {
             "memberId": "haidar",
-            "icon": "code",
+            "icon": "rocket",
             "handle": "@Haidar",
-            "role": "Web & Systems Engineer",
+            "role": "Flutter Team Lead",
             "status": "ACTIVE",
             "philosophyLabel": "Engineering philosophy",
-            "philosophy": "Interactive dashboards that turn complex data into immediate decisions, with instant browsing and live sync across the system.",
-            "stackLabel": "Web and admin systems stack:",
+            "philosophy": "Production apps used by real customers: clean architecture, code review and CI/CD, and payment and device integrations that hold under load.",
+            "stackLabel": "Mobile leadership stack:",
             "stacks": [
               {
-                "label": "TypeScript"
+                "label": "Flutter"
               },
               {
-                "label": "React"
+                "label": "Dart"
               },
               {
-                "label": "Next.js SSR"
+                "label": "BLoC / GetX"
               },
               {
-                "label": "Laravel"
+                "label": "Clean Architecture"
               },
               {
-                "label": "REST & GraphQL"
+                "label": "CI/CD"
               },
               {
-                "label": "RBAC Security",
+                "label": "Payments & FCM",
                 "accent": true
               }
             ],
             "responsibilitiesLabel": "Their role in your project:",
             "responsibilities": [
-              "Building admin dashboards and multi-level operator accounts",
-              "Building marketing websites that fully support search engines (SEO)",
-              "Integrating advanced APIs and live analytics reporting"
+              "Leading the Flutter team and the full delivery cycle from code to pull-request review",
+              "Shaping app architecture for scale, performance and maintainability",
+              "Integrating payment gateways, hardware devices, analytics and OCR processing"
             ],
-            "leadLabel": "Web Platform Lead",
+            "leadLabel": "Flutter Team Lead",
             "coreTag": "HAIDAR_CORE // 03"
           }
         ]
@@ -1619,24 +1623,56 @@
       "summary": "A lighting engine behind the content: it winds with scroll, follows the pointer, and softens mid-page. Every motion can be switched off from the panel beside it.",
       "primary": "Try the motions",
       "secondary": "Request a similar build",
-      "chips": ["WebGL", "Bloom", "60 FPS", "Lazy 3D"],
+      "chips": [
+        "WebGL",
+        "Bloom",
+        "60 FPS",
+        "Lazy 3D"
+      ],
       "scrollHint": "↓ Scroll down",
       "console": {
         "title": "Demo panel",
         "live": "LIVE",
         "qualityLabel": "Quality",
         "quality": [
-          { "id": "auto", "label": "Auto" },
-          { "id": "desktop", "label": "Desktop" },
-          { "id": "mobile", "label": "Mobile" }
+          {
+            "id": "auto",
+            "label": "Auto"
+          },
+          {
+            "id": "desktop",
+            "label": "Desktop"
+          },
+          {
+            "id": "mobile",
+            "label": "Mobile"
+          }
         ],
         "features": [
-          { "id": "scroll", "label": "Scroll rotation" },
-          { "id": "fade", "label": "Fade in & out" },
-          { "id": "float", "label": "Float" },
-          { "id": "pointer", "label": "Pointer tracking" },
-          { "id": "pulse", "label": "Pulsing glow" },
-          { "id": "spin", "label": "Auto spin" }
+          {
+            "id": "scroll",
+            "label": "Scroll rotation"
+          },
+          {
+            "id": "fade",
+            "label": "Fade in & out"
+          },
+          {
+            "id": "float",
+            "label": "Float"
+          },
+          {
+            "id": "pointer",
+            "label": "Pointer tracking"
+          },
+          {
+            "id": "pulse",
+            "label": "Pulsing glow"
+          },
+          {
+            "id": "spin",
+            "label": "Auto spin"
+          }
         ],
         "reset": "Reset",
         "hint": "Every change applies to the scene behind you instantly."
@@ -1710,8 +1746,16 @@
       "title": "Wameed's feedback architecture and complete loading states",
       "summary": "A system that accounts for every second a visitor spends on the platform: from the glowing skeleton architecture while data loads to offline handling and 404/500 server errors in a high-reliability technical style.",
       "metrics": [
-        { "id": "latency", "value": "0.3s", "label": "Expected response speed" },
-        { "id": "coverage", "value": "100%", "label": "Error state coverage" }
+        {
+          "id": "latency",
+          "value": "0.3s",
+          "label": "Expected response speed"
+        },
+        {
+          "id": "coverage",
+          "value": "100%",
+          "label": "Error state coverage"
+        }
       ],
       "skeletonToggle": "Toggle skeleton mode",
       "offlineToggle": "Simulate an internet drop",
@@ -1727,22 +1771,50 @@
           "tag": "Cloud Native Infrastructure",
           "status": "Ready to ship",
           "body": "A hybrid cloud infrastructure manager with live processing at 40,000 operations per second and multi-region load distribution.",
-          "chips": ["KUBERNETES", "TERRAFORM"],
+          "chips": [
+            "KUBERNETES",
+            "TERRAFORM"
+          ],
           "footer": "Readiness: 99.99%",
           "cta": "Explore the architecture"
         },
         "stats": [
-          { "id": "memory", "icon": "server", "label": "Memory usage", "value": "28.4%" },
-          { "id": "nodes", "icon": "hub", "label": "Network nodes", "value": "64 Node" }
+          {
+            "id": "memory",
+            "icon": "server",
+            "label": "Memory usage",
+            "value": "28.4%"
+          },
+          {
+            "id": "nodes",
+            "icon": "hub",
+            "label": "Network nodes",
+            "value": "64 Node"
+          }
         ],
         "pipeline": {
           "title": "Pipeline status",
           "tag": "PIPELINE #89",
           "progress": 68,
           "steps": [
-            { "id": "lint", "label": "Automated code lint", "time": "0.4s", "state": "done" },
-            { "id": "build", "label": "Docker container build", "time": "Building...", "state": "active" },
-            { "id": "deploy", "label": "Deploy to live servers", "time": "Queued", "state": "idle" }
+            {
+              "id": "lint",
+              "label": "Automated code lint",
+              "time": "0.4s",
+              "state": "done"
+            },
+            {
+              "id": "build",
+              "label": "Docker container build",
+              "time": "Building...",
+              "state": "active"
+            },
+            {
+              "id": "deploy",
+              "label": "Deploy to live servers",
+              "time": "Queued",
+              "state": "idle"
+            }
           ]
         }
       },
@@ -1819,10 +1891,22 @@
         "restore": "Connection to Wameed servers restored."
       },
       "variants": [
-        { "id": "success", "label": "Success" },
-        { "id": "warning", "label": "Warning" },
-        { "id": "error", "label": "Error" },
-        { "id": "info", "label": "Information" }
+        {
+          "id": "success",
+          "label": "Success"
+        },
+        {
+          "id": "warning",
+          "label": "Warning"
+        },
+        {
+          "id": "error",
+          "label": "Error"
+        },
+        {
+          "id": "info",
+          "label": "Information"
+        }
       ],
       "notFound": {
         "code": "404 : NOT FOUND",
