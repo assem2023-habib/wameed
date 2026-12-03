@@ -160,7 +160,7 @@
       "title": "Web platforms",
       "summary": "Responsive web platforms for business operations.",
       "technologies": [
-        "Laravel",
+        "Node.js",
         "TypeScript",
         "Tailwind CSS"
       ]
@@ -328,7 +328,7 @@
             "Data protection with JWT/OAuth authentication"
           ],
           "technologies": [
-            "Laravel",
+            "NestJS",
             "TypeScript",
             "React / Next.js",
             "Tailwind CSS",
@@ -893,7 +893,7 @@
       "summary": "Wameed is a team of {count} engineers working in close sync to deliver modern, secure, high-performance software. We skip the agency model: you talk directly to the engineer building your system, inside agile and transparent cycles.",
       "roster": {
         "label": "Immediate assignment readiness",
-        "tag": "Q2 ACTIVE",
+        "tag": "Q4 ACTIVE",
         "headline": "Only {count} engineers",
         "note": "100% focus, no middlemen or sales managers",
         "progress": 94
