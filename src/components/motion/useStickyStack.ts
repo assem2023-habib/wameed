@@ -25,7 +25,7 @@ export function useStickyStack() {
 
       panels.forEach((panel) => {
         panel.removeAttribute("data-pin");
-        if (!enabled) return;
+        if (!enabled || panel.hasAttribute("data-no-pin")) return;
 
         const inner = panel.firstElementChild as HTMLElement | null;
         const height = inner ? inner.scrollHeight : panel.scrollHeight;

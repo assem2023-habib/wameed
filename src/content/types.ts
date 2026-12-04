@@ -52,6 +52,10 @@ export interface HomeHero {
   summary: string;
   primary: string;
   secondary: string;
+  /** بادئة السطر الحيّ في الواجهة (مثل «نبني»). */
+  typedLabel: string;
+  /** الكلمات التي تُكتب وتُمسح بالتناوب في السطر الحيّ. */
+  typed: string[];
   metrics: HeroMetric[];
 }
 

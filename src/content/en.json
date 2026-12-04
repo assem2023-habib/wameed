@@ -38,6 +38,13 @@
     "hero": {
       "lead": "We turn your idea into an app",
       "accent": "built for speed and quality",
+      "typedLabel": "We build",
+      "typed": [
+        "mobile apps",
+        "web systems",
+        "dashboards",
+        "APIs"
+      ],
       "summary": "We design and build mobile apps, web systems and dashboards, and support you after launch.",
       "primary": "Start your project",
       "secondary": "Explore our services",

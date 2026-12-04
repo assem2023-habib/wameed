@@ -13,7 +13,7 @@ import { useReveal } from "../components/motion/useReveal";
 import { useScrollSpy } from "../components/motion/useScrollSpy";
 import { useStickyStack } from "../components/motion/useStickyStack";
 
-const SECTION_IDS = ["services", "process", "team", "contact"] as const;
+const SECTION_IDS = ["top", "services", "process", "team", "contact"] as const;
 
 export function HomePage({ content }: { content: SiteContent }) {
   usePointerGlow();
@@ -24,6 +24,7 @@ export function HomePage({ content }: { content: SiteContent }) {
 
   const markers = useMemo(
     () => [
+      { id: "top", label: content.site.nav.home },
       { id: "services", label: content.site.nav.services },
       { id: "process", label: content.site.nav.process },
       { id: "team", label: content.site.nav.team },
@@ -34,17 +35,24 @@ export function HomePage({ content }: { content: SiteContent }) {
 
   return (
     <>
-      <div className="mx-auto w-full max-w-7xl px-6">
-        <HeroSection brand={content.site.name} hero={content.home.hero} />
-      </div>
-
-      <ValueStrip values={content.home.values} />
-
       {/*
         تكدّس الأقسام: كل لوحة تُثبَّت أعلى الشاشة فيصعد التالي فوقها،
         واللوحة المغطّاة تصغر وتعتِم. اللوحة الأطول من الشاشة تبقى في التمرير الطبيعي.
       */}
       <div ref={stack} className="stack">
+        <div id="top-panel" className="stack-panel">
+          <div className="stack-inner">
+            <div className="mx-auto w-full max-w-7xl px-6">
+              <HeroSection brand={content.site.name} hero={content.home.hero} />
+            </div>
+          </div>
+        </div>
+
+        {/* شريط القيم: يمشي في التمرير الطبيعي بين اللوحات المثبّتة. */}
+        <div className="stack-panel" data-no-pin>
+          <ValueStrip values={content.home.values} />
+        </div>
+
         <div id="services-panel" className="stack-panel">
           <div className="stack-inner">
             <div className="mx-auto w-full max-w-7xl px-6">

@@ -501,3 +501,37 @@
     animation: none;
   }
 }
+
+/* السطر الحيّ في الواجهة: مؤشر كتابة يومض أثناء العدّ فقط. */
+.hero-typer {
+  display: inline-flex;
+  align-items: baseline;
+  min-width: 1ch;
+  /* لا تتوارث تباعد الحروف من التسميات الرقمية، لأنه يفصل حروف العربية. */
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.hero-typer.is-typing::after {
+  content: "";
+  display: inline-block;
+  width: 0.06em;
+  height: 0.95em;
+  margin-inline-start: 0.14em;
+  border-radius: 1px;
+  background-color: var(--accent);
+  vertical-align: -0.08em;
+  animation: caret-blink 1s steps(1) infinite;
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-typer.is-typing::after {
+    animation: none;
+  }
+}

@@ -1,9 +1,18 @@
+import type { CSSProperties } from "react";
+
 import type { HomeHero } from "../../content/types";
 import { Icon } from "../ui/Icon";
 import { BrandEmblem } from "../layout/BrandMark";
 import { MetricsPanel } from "./MetricsPanel";
+import { Typewriter } from "../motion/Typewriter";
 import { useButtonFill } from "../motion/useButtonFill";
 import { useParallax } from "../motion/useParallax";
+
+// الستارة: العناصر تدخل من اليمين واليسار بالتناسب مع تأخر متدرّج.
+const fromRight = (index: number) =>
+  ({ "--i": index, "--reveal-x": "min(55vw, 420px)" }) as CSSProperties;
+const fromLeft = (index: number) =>
+  ({ "--i": index, "--reveal-x": "min(-55vw, -420px)" }) as CSSProperties;
 
 interface HeroSectionProps {
   brand: string;
@@ -32,7 +41,11 @@ export function HeroSection({ brand, hero }: HeroSectionProps) {
         </div>
       </div>
 
-      <div className="inline-flex items-center gap-3 rounded-full bg-panel/80 py-2 pe-5 ps-3 shadow-[0_0_28px_var(--accent-glow)] ring-1 ring-line/80 backdrop-blur-md">
+      <div
+        data-reveal
+        style={fromLeft(0)}
+        className="inline-flex items-center gap-3 rounded-full bg-panel/80 py-2 pe-5 ps-3 shadow-[0_0_28px_var(--accent-glow)] ring-1 ring-line/80 backdrop-blur-md"
+      >
         <span className="brand-tile shrink-0">
           <BrandEmblem className="h-10 w-10 drop-shadow-[0_0_12px_var(--accent-glow)]" />
         </span>
@@ -53,18 +66,45 @@ export function HeroSection({ brand, hero }: HeroSectionProps) {
         </span>
       </div>
 
-      <h1 className="mt-8 max-w-4xl text-balance text-[2.25rem] font-black leading-[1.25] tracking-tight text-ink sm:text-[3rem] lg:text-[3.5rem]">
+      <h1
+        data-reveal
+        style={fromRight(1)}
+        className="mt-8 max-w-4xl text-balance text-[2.25rem] font-black leading-[1.25] tracking-tight text-ink sm:text-[3rem] lg:text-[3.5rem]"
+      >
         {hero.lead}
         <span className="mt-1 block text-accent [text-shadow:0_0_30px_var(--accent-glow)]">
           {hero.accent}
         </span>
       </h1>
 
-      <p className="mt-6 max-w-3xl text-balance text-base leading-8 text-muted sm:text-lg">
+      {/* السطر الحيّ: بادئة ثابتة وكلمة تُكتب وتُمسح ثم تليها التالية. */}
+      <p
+        data-reveal
+        style={fromLeft(2)}
+        className="mt-5 flex min-h-[1.9em] flex-wrap items-center justify-center gap-x-2.5 gap-y-1"
+      >
+        <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+          {hero.typedLabel}
+        </span>
+        <Typewriter
+          words={hero.typed}
+          className="text-base font-bold text-accent [text-shadow:0_0_18px_var(--accent-glow)] sm:text-lg"
+        />
+      </p>
+
+      <p
+        data-reveal
+        style={fromRight(3)}
+        className="mt-4 max-w-3xl text-balance text-base leading-8 text-muted sm:text-lg"
+      >
         {hero.summary}
       </p>
 
-      <div className="mt-10 flex w-full max-w-md flex-col items-stretch gap-3 sm:max-w-none sm:flex-row sm:items-center sm:justify-center">
+      <div
+        data-reveal
+        style={fromLeft(4)}
+        className="mt-10 flex w-full max-w-md flex-col items-stretch gap-3 sm:max-w-none sm:flex-row sm:items-center sm:justify-center"
+      >
         <a
           ref={primary}
           href="#contact"
