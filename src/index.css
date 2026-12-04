@@ -253,6 +253,14 @@
   z-index: 1;
   border-radius: 0;
   box-shadow: none;
+  /* الشفافية تُبقي الخلفية الثابتة (شبكة المتاهة) ظاهرة خلف القسم الأول. */
+  background-color: transparent;
+}
+
+/* شريط القيم يحمل خلفيته الشفافة بنفسه، فلا تُغطّى الخلفية الثابتة. */
+.stack-panel[data-no-pin] {
+  background-color: transparent;
+  box-shadow: none;
 }
 
 .stack-panel:nth-child(2) { z-index: 2; }
