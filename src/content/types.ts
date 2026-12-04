@@ -244,6 +244,7 @@ export interface TeamMember {
   role: string;
   bio: string;
   skills: string[];
+  photo?: string;
 }
 
 export interface ProjectMetric {

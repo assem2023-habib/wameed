@@ -7,12 +7,17 @@ const AVATAR_ICONS: Record<string, IconName> = {
   code: "code",
 };
 
+const PHOTO_CLIP =
+  "polygon(33% 7%, 67% 7%, 93% 33%, 93% 67%, 67% 93%, 33% 93%, 7% 67%, 7% 33%)";
+
 export function MemberCard({
   profile,
   name,
+  photo,
 }: {
   profile: TeamProfile;
   name: string;
+  photo?: string;
 }) {
   return (
     <article className="group flex flex-col justify-between rounded-xl bg-panel p-5 shadow-[0_4px_24px_rgba(0,0,0,0.25)] transition-shadow duration-300 hover:shadow-[0_0_24px_var(--accent-soft)]">
@@ -32,10 +37,21 @@ export function MemberCard({
                   strokeWidth="3"
                 />
               </svg>
-              <Icon
-                name={AVATAR_ICONS[profile.icon] ?? "code"}
-                className="relative z-10 h-6 w-6 text-accent"
-              />
+              {photo ? (
+                <img
+                  src={photo}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  className="relative z-10 h-full w-full object-cover"
+                  style={{ clipPath: PHOTO_CLIP }}
+                />
+              ) : (
+                <Icon
+                  name={AVATAR_ICONS[profile.icon] ?? "code"}
+                  className="relative z-10 h-6 w-6 text-accent"
+                />
+              )}
             </span>
 
             <div>

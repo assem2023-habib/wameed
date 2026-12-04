@@ -130,6 +130,7 @@ export function TeamPage({ content }: { content: SiteContent }) {
                 key={profile.memberId}
                 profile={profile}
                 name={member?.name ?? profile.handle}
+                photo={member?.photo}
               />
             );
           })}

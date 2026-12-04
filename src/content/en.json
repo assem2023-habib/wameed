@@ -8,7 +8,8 @@
     "name": "Wameed",
     "channelLinks": {
       "whatsapp": "https://wa.me/AssemHb2026",
-      "telegram": "https://t.me/EngAssem2026"
+      "telegram": "https://t.me/EngAssem2026",
+      "github": "https://github.com/assem2023-habib"
     },
     "nav": {
       "home": "Home",
@@ -217,13 +218,16 @@
     {
       "id": "assem",
       "name": "Assem",
-      "role": "Full-Stack & Backend Architect",
-      "bio": "Designs backend and cloud systems.",
+      "role": "Full-Stack Developer",
+      "bio": "Full-stack developer delivering web and mobile products end to end: modular NestJS backends, PostgreSQL and Redis data layers, and Flutter apps. B.Sc. in Informatics Engineering from Tishreen University.",
       "skills": [
         "NestJS",
+        "Node.js",
+        "Flutter",
         "PostgreSQL",
-        "Docker"
-      ]
+        "Redis"
+      ],
+      "photo": "/team/assem.png"
     },
     {
       "id": "sama",
@@ -930,11 +934,11 @@
             "memberId": "assem",
             "icon": "server",
             "handle": "@Assem",
-            "role": "Full-Stack & Cloud Architect",
+            "role": "Full-Stack Developer",
             "status": "ACTIVE",
             "philosophyLabel": "Engineering philosophy",
-            "philosophy": "Cloud infrastructure that holds under heavy load; millisecond response times with the strongest encryption and process isolation.",
-            "stackLabel": "Cloud architecture stack:",
+            "philosophy": "From requirements to deployment: modular NestJS services with tight role-based access, and Flutter apps on clean architecture that talk to them over REST.",
+            "stackLabel": "Full-stack & mobile stack:",
             "stacks": [
               {
                 "label": "NestJS"
@@ -943,26 +947,26 @@
                 "label": "Node.js"
               },
               {
-                "label": "PostgreSQL"
+                "label": "TypeScript"
               },
               {
-                "label": "Docker"
+                "label": "PostgreSQL"
               },
               {
                 "label": "Redis"
               },
               {
-                "label": "Cloud Security",
+                "label": "Flutter",
                 "accent": true
               }
             ],
             "responsibilitiesLabel": "Their role in your project:",
             "responsibilities": [
-              "Planning and securing complex databases and microservice channels",
-              "Integrating payment gateways and hardening them against attacks",
-              "Automating cloud deployment, distribution and live backups"
+              "Building REST APIs with authentication and role-based access control",
+              "Delivery, e-commerce and wallet modules: orders, payments, notifications and background jobs",
+              "Building Flutter apps on clean architecture and wiring them to the APIs"
             ],
-            "leadLabel": "Architecture Lead",
+            "leadLabel": "Full-Stack Lead",
             "coreTag": "ASSEM_CORE // 01"
           },
           {

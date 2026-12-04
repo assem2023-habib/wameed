@@ -8,7 +8,8 @@
     "name": "وميض",
     "channelLinks": {
       "whatsapp": "https://wa.me/AssemHb2026",
-      "telegram": "https://t.me/EngAssem2026"
+      "telegram": "https://t.me/EngAssem2026",
+      "github": "https://github.com/assem2023-habib"
     },
     "nav": {
       "home": "الرئيسية",
@@ -217,13 +218,16 @@
     {
       "id": "assem",
       "name": "عاصم",
-      "role": "Full-Stack & Backend Architect",
-      "bio": "يتولى هندسة الباك إند والأنظمة السحابية.",
+      "role": "Full-Stack Developer",
+      "bio": "مطوّر Full-Stack يسلّم منتجات الويب والموبايل كاملة: باك إند NestJS وحداتي، وقواعد PostgreSQL وRedis، وتطبيقات Flutter. بكالوريوس هندسة معلوماتية من جامعة تشرين.",
       "skills": [
         "NestJS",
+        "Node.js",
+        "Flutter",
         "PostgreSQL",
-        "Docker"
-      ]
+        "Redis"
+      ],
+      "photo": "/team/assem.png"
     },
     {
       "id": "sama",
@@ -930,11 +934,11 @@
             "memberId": "assem",
             "icon": "server",
             "handle": "@Assem",
-            "role": "Full-Stack & Cloud Architect",
+            "role": "Full-Stack Developer",
             "status": "ACTIVE",
             "philosophyLabel": "فلسفة العمل الفنية",
-            "philosophy": "بناء بنية تحتية سحابية لا تنهار تحت الأحمال العالية؛ سرعة استجابة تقاس بالميلي ثانية مع أعلى معايير التشفير والعزل البرمجي.",
-            "stackLabel": "حزم المعمارية السحابية (Tech Stack):",
+            "philosophy": "من تحليل المتطلبات إلى النشر: خدمات NestJS وحداتية بأدوار وصلاحيات محكمة، وتطبيقات Flutter بمعمارية نظيفة تتكامل معها عبر REST.",
+            "stackLabel": "حزم الـ Full-Stack والموبايل (Tech Stack):",
             "stacks": [
               {
                 "label": "NestJS"
@@ -943,26 +947,26 @@
                 "label": "Node.js"
               },
               {
-                "label": "PostgreSQL"
+                "label": "TypeScript"
               },
               {
-                "label": "Docker"
+                "label": "PostgreSQL"
               },
               {
                 "label": "Redis"
               },
               {
-                "label": "Cloud Security",
+                "label": "Flutter",
                 "accent": true
               }
             ],
             "responsibilitiesLabel": "دوره الرئيسي في مشروعك:",
             "responsibilities": [
-              "تخطيط وتأمين قواعد البيانات المعقدة وقنوات الـ Microservices",
-              "ربط بوابات الدفع الإلكتروني وحمايتها من الاختراقات",
-              "أتمتة النشر والتوزيع السحابي والنسخ الاحتياطي اللحظي"
+              "بناء واجهات REST مع المصادقة وصلاحيات الأدوار (RBAC)",
+              "وحدات التوصيل والتجارة الإلكترونية والمحافظ: الطلبات والمدفوعات والإشعارات والمهام الخلفية",
+              "بناء تطبيقات Flutter بمعمارية نظيفة وربطها بالـ APIs"
             ],
-            "leadLabel": "Architecture Lead",
+            "leadLabel": "Full-Stack Lead",
             "coreTag": "ASSEM_CORE // 01"
           },
           {

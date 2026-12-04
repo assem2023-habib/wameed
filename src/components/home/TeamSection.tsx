@@ -7,8 +7,18 @@ function MemberCard({ member }: { member: TeamMember }) {
   return (
     <article className="group flex flex-col items-center rounded-2xl bg-panel p-7 text-center ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_30px_var(--accent-soft)] motion-safe:hover:-translate-y-0.5">
       <div className="relative">
-        <div className="flex h-24 w-24 items-center justify-center rounded-full bg-panel-deep p-1.5 ring-2 ring-accent/60 shadow-[0_0_18px_var(--accent-glow)] transition-transform duration-300 motion-safe:group-hover:scale-105">
-          <BrandEmblem className="h-14 w-14" />
+        <div className="flex h-24 w-24 items-center justify-center overflow-hidden rounded-full bg-panel-deep p-1.5 ring-2 ring-accent/60 shadow-[0_0_18px_var(--accent-glow)] transition-transform duration-300 motion-safe:group-hover:scale-105">
+          {member.photo ? (
+            <img
+              src={member.photo}
+              alt=""
+              loading="lazy"
+              decoding="async"
+              className="h-full w-full rounded-full object-cover"
+            />
+          ) : (
+            <BrandEmblem className="h-14 w-14" />
+          )}
         </div>
         <span
           aria-hidden="true"
