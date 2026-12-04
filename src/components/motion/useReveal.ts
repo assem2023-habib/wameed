@@ -12,10 +12,7 @@ export function useReveal(selector = "[data-reveal]") {
     let nodes = Array.from(document.querySelectorAll<HTMLElement>(selector));
     if (!nodes.length) return;
 
-    let frame = 0;
-
     const check = () => {
-      frame = 0;
       const viewport = window.innerHeight;
 
       nodes = nodes.filter((node) => {
@@ -27,9 +24,8 @@ export function useReveal(selector = "[data-reveal]") {
       });
     };
 
-    const schedule = () => {
-      if (!frame) frame = requestAnimationFrame(check);
-    };
+    // قراءة الإحداثيات رخيصة، والعناصر تُحذف من القائمة بعد كشفها، فلا داعي لتأجيلها.
+    const schedule = () => check();
 
     check();
     window.addEventListener("scroll", schedule, { passive: true });
@@ -51,7 +47,6 @@ export function useReveal(selector = "[data-reveal]") {
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("resize", schedule);
       document.removeEventListener("visibilitychange", schedule);
-      if (frame) cancelAnimationFrame(frame);
     };
   }, [selector]);
 }
