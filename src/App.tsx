@@ -59,6 +59,23 @@ export default function App({ locale, path }: AppProps) {
     { id: "contact", label: content.site.nav.contact, href: localizeUrl("/contact/", locale) },
   ];
 
+  // الرابط النشط في الهيدر، ليتحرّك القرص المنزلق تحته.
+  const activeNav = path === "/"
+    ? "home"
+    : path === "/services" || serviceRoute
+      ? "services"
+      : path === "/projects" || project !== null
+        ? "projects"
+        : path === "/process"
+          ? "process"
+          : path === "/team"
+            ? "team"
+            : path === "/contact"
+              ? "contact"
+              : path === "/demo"
+                ? "demo"
+                : undefined;
+
   const otherLocale: Locale = locale === "ar" ? "en" : "ar";
   const search = typeof window === "undefined" ? "" : window.location.search;
   const languageHref = `${localizeUrl(path, otherLocale)}${search}`;
@@ -108,6 +125,7 @@ export default function App({ locale, path }: AppProps) {
           light: content.site.controls.light,
           dark: content.site.controls.dark,
         }}
+        activeId={activeNav}
       />
 
       <main id="main" className="relative">

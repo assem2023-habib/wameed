@@ -18,12 +18,86 @@ interface SiteHeaderProps {
   /** رابط التبديل إلى اللغة الأخرى وتسميته بلغة الصفحة الحالية. */
   language: { label: string; href: string; lang: string };
   controls: { menu: string; light: string; dark: string };
+  /** معرّف رابط الصفحة الحالية، يحدّد القرص المنزلق. */
+  activeId?: string;
 }
 
-export function SiteHeader({ brand, nav, cta, language, controls }: SiteHeaderProps) {
+export function SiteHeader({
+  brand,
+  nav,
+  cta,
+  language,
+  controls,
+  activeId,
+}: SiteHeaderProps) {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [zap, setZap] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
   const ctaButton = useButtonFill<HTMLAnchorElement>();
+  const links = useRef<HTMLDivElement>(null);
+  const pill = useRef<HTMLSpanElement>(null);
+  const firstRender = useRef(true);
+
+  useEffect(() => {
+    let frame = 0;
+
+    const onScroll = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        setScrolled(window.scrollY > 8);
+      });
+    };
+
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (frame) cancelAnimationFrame(frame);
+    };
+  }, []);
+
+  // القرص المنزلق تحت رابط الصفحة الحالية.
+  useEffect(() => {
+    const place = () => {
+      const node = pill.current;
+      const container = links.current;
+      if (!node || !container) return;
+
+      const target = activeId
+        ? (container.querySelector<HTMLElement>(`[data-nav="${activeId}"]`) ?? null)
+        : null;
+
+      if (!target || !target.offsetWidth) {
+        node.removeAttribute("data-ready");
+        return;
+      }
+
+      node.style.width = `${target.offsetWidth}px`;
+      node.style.transform = `translateX(${target.offsetLeft}px)`;
+      node.setAttribute("data-ready", "");
+    };
+
+    place();
+    window.addEventListener("resize", place);
+    document.fonts?.ready.then(place).catch(() => undefined);
+
+    return () => window.removeEventListener("resize", place);
+  }, [activeId, nav]);
+
+  // وميض الشعار عند الانتقال إلى قسم آخر.
+  useEffect(() => {
+    if (!activeId) return;
+    if (firstRender.current) {
+      firstRender.current = false;
+      return;
+    }
+
+    setZap(true);
+    const timer = window.setTimeout(() => setZap(false), 900);
+    return () => window.clearTimeout(timer);
+  }, [activeId]);
 
   useEffect(() => {
     if (!open) return;
@@ -42,22 +116,40 @@ export function SiteHeader({ brand, nav, cta, language, controls }: SiteHeaderPr
     "text-[15px] text-muted transition-colors hover:text-accent focus-visible:text-accent";
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-line/70 bg-canvas/85 backdrop-blur-xl">
+    <header
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color] duration-500 ${
+        scrolled
+          ? "border-transparent bg-canvas/45 backdrop-blur-lg"
+          : "border-line/70 bg-canvas/85 backdrop-blur-xl"
+      }`}
+    >
       <div className="mx-auto grid h-20 w-full max-w-7xl grid-cols-[1fr_auto] items-center gap-4 px-6 lg:grid-cols-[1fr_auto_1fr]">
         <a
           href="#top"
           className="justify-self-start rounded-brand focus-visible:outline-2"
           aria-label={brand}
         >
-          <BrandLockup name={brand} />
+          <span className="nav-logo inline-flex" data-zap={zap ? "true" : "false"}>
+            <BrandLockup name={brand} />
+          </span>
         </a>
 
         <nav
+          ref={links}
           aria-label={brand}
-          className="hidden items-center gap-5 justify-self-center lg:flex"
+          className="nav-links-animate relative hidden items-center gap-5 justify-self-center lg:flex"
         >
+          <span ref={pill} aria-hidden="true" className="nav-pill" />
           {nav.map((item) => (
-            <a key={item.id} href={item.href} className={navLink}>
+            <a
+              key={item.id}
+              href={item.href}
+              data-nav={item.id}
+              aria-current={activeId === item.id ? "page" : undefined}
+              className={`${navLink} relative z-[1] rounded-full px-3 py-1.5 ${
+                activeId === item.id ? "text-accent" : ""
+              }`}
+            >
               {item.label}
             </a>
           ))}

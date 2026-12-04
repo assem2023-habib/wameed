@@ -9,6 +9,7 @@ export function BrandEmblem({ className }: { className?: string }) {
       className={className}
     >
       <polygon
+        className="emblem-outline"
         points="30,4 70,4 96,30 96,70 70,96 30,96 4,70 4,30"
         fill="var(--wameed-royal)"
         stroke="var(--wameed-neon)"
@@ -30,7 +31,11 @@ export function BrandEmblem({ className }: { className?: string }) {
         fill="var(--wameed-royal)"
         opacity="0.35"
       />
-      <path d="M54 18L32 52h16l-8 30 28-36H52l8-28z" fill="var(--wameed-neon)" />
+      <path
+        className="emblem-bolt"
+        d="M54 18L32 52h16l-8 30 28-36H52l8-28z"
+        fill="var(--wameed-neon)"
+      />
       <path
         d="M54 18L44 40h12l-6 22 18-24H52l8-20z"
         fill="var(--wameed-snow)"

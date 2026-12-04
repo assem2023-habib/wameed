@@ -155,20 +155,24 @@
   2) الظهور عند التمرير. الصنف js يُضاف في main.tsx فقط،
   فيبقى HTML المولّد مسبقاً ظاهراً بلا جافاسكربت.
 */
+/*
+  الستارة: عناصر القسم تدخل من اليمين واليسار بالتناوب (--reveal-x يحدّد الجهة)،
+  وبفارق 120ms بين العناصر كما في التوثيق (0.05 ثم 0.17 ثم 0.29 ثم 0.41).
+*/
 .js [data-reveal]:not([data-revealed]) {
   opacity: 0;
-  transform: translateY(26px);
+  transform: translateX(var(--reveal-x, min(55vw, 420px)));
 }
 
 .js [data-reveal][data-revealed] {
-  animation: reveal-in 700ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
-  animation-delay: calc(var(--i, 0) * 70ms);
+  animation: reveal-in 900ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  animation-delay: calc(var(--i, 0) * 120ms);
 }
 
 @keyframes reveal-in {
   from {
     opacity: 0;
-    transform: translateY(26px);
+    transform: translateX(var(--reveal-x, min(55vw, 420px)));
   }
   to {
     opacity: 1;
@@ -228,5 +232,272 @@
 
   [data-tilt]::after {
     display: none;
+  }
+}
+
+/* ===== تكدّس الأقسام: اللوحات المثبّتة، العمق، النقاط، الوميض، وحركات الهيدر ===== */
+
+.stack {
+  position: relative;
+}
+
+.stack-panel {
+  position: relative;
+  border-radius: 28px 28px 0 0;
+  background-color: var(--surface-canvas);
+  box-shadow: 0 -28px 60px rgb(0 0 0 / 0.45);
+  overflow: clip;
+}
+
+.stack-panel:nth-child(1) {
+  z-index: 1;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.stack-panel:nth-child(2) { z-index: 2; }
+.stack-panel:nth-child(3) { z-index: 3; }
+.stack-panel:nth-child(4) { z-index: 4; }
+.stack-panel:nth-child(5) { z-index: 5; }
+.stack-panel:nth-child(6) { z-index: 6; }
+
+/* التثبيت على الحواسيب فقط، وللوحات التي تناسب الشاشة (يحدّدها useStickyStack). */
+@media (min-width: 1024px) {
+  .stack-panel[data-pin] {
+    position: sticky;
+    top: 0;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+.stack-inner {
+  transform-origin: 50% 0;
+  will-change: transform, filter;
+}
+
+/* نقاط التقدم الجانبية. */
+.section-dots {
+  position: fixed;
+  inset-inline-end: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 40;
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+}
+
+@media (min-width: 1024px) {
+  .section-dots {
+    display: flex;
+  }
+}
+
+.section-dot {
+  position: relative;
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.section-dot > span {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: var(--ink-muted);
+  opacity: 0.55;
+  transition:
+    height 350ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    background-color 300ms,
+    opacity 300ms;
+}
+
+.section-dot:hover > span,
+.section-dot:focus-visible > span {
+  opacity: 1;
+}
+
+.section-dot[aria-current="true"] > span {
+  height: 22px;
+  background-color: var(--accent);
+  opacity: 1;
+}
+
+.section-dot::after {
+  content: attr(data-label);
+  position: absolute;
+  inset-inline-start: calc(100% + 8px);
+  top: 50%;
+  padding: 4px 10px;
+  border: 1px solid var(--surface-line);
+  border-radius: 8px;
+  background-color: var(--surface-panel-soft);
+  color: var(--ink);
+  font-size: 11px;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate(-6px, -50%);
+  pointer-events: none;
+  transition:
+    opacity 200ms,
+    transform 250ms ease;
+}
+
+.section-dot:hover::after,
+.section-dot:focus-visible::after {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
+
+/* وميض الانتقال على تغيّر القسم. */
+.section-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(100%);
+  background: linear-gradient(
+    100deg,
+    transparent 36%,
+    color-mix(in srgb, var(--accent) 26%, transparent) 50%,
+    transparent 64%
+  );
+}
+
+.section-flash.go {
+  animation: flash-sweep 700ms cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+@keyframes flash-sweep {
+  0% {
+    opacity: 1;
+    transform: translateX(100%);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+}
+
+/* القرص المنزلق تحت رابط الصفحة الحالية. */
+.nav-pill {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 34px;
+  width: 0;
+  margin-top: -17px;
+  border-radius: 9999px;
+  background-color: color-mix(in srgb, var(--accent) 16%, transparent);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 600ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    width 600ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    opacity 400ms ease;
+}
+
+.nav-pill[data-ready] {
+  opacity: 1;
+}
+
+/* وميض الشعار عند تغيّر الصفحة. */
+.nav-logo[data-zap="true"] {
+  animation: logo-zap 800ms ease;
+}
+
+@keyframes logo-zap {
+  0% {
+    transform: scale(1) rotate(0);
+    filter: none;
+  }
+  35% {
+    transform: scale(1.12) rotate(-6deg);
+    filter: drop-shadow(0 0 10px var(--accent-glow));
+  }
+  70% {
+    transform: scale(0.97) rotate(3deg);
+  }
+  100% {
+    transform: scale(1) rotate(0);
+    filter: none;
+  }
+}
+
+/* رسم إطار الشعار ثم وميض البرق عند أول تحميل. */
+.js .emblem-outline {
+  stroke-dasharray: 320;
+  animation: emblem-draw 1100ms ease-out 300ms both;
+}
+
+@keyframes emblem-draw {
+  from {
+    stroke-dashoffset: 320;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.js .emblem-bolt {
+  animation: emblem-bolt 1000ms ease 900ms both;
+}
+
+@keyframes emblem-bolt {
+  0% { opacity: 0; }
+  25% { opacity: 1; }
+  42% { opacity: 0.25; }
+  58%, 100% { opacity: 1; }
+}
+
+/* ظهور روابط الهيدر واحدًا بعد الآخر عند فتح الصفحة. */
+@media (prefers-reduced-motion: no-preference) {
+  .nav-links-animate a {
+    animation: nav-item-in 600ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+
+  .nav-links-animate a:nth-child(2) { animation-delay: 0.4s; }
+  .nav-links-animate a:nth-child(3) { animation-delay: 0.46s; }
+  .nav-links-animate a:nth-child(4) { animation-delay: 0.52s; }
+  .nav-links-animate a:nth-child(5) { animation-delay: 0.58s; }
+  .nav-links-animate a:nth-child(6) { animation-delay: 0.64s; }
+  .nav-links-animate a:nth-child(7) { animation-delay: 0.7s; }
+  .nav-links-animate a:nth-child(8) { animation-delay: 0.76s; }
+}
+
+@keyframes nav-item-in {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-flash,
+  .nav-pill {
+    display: none;
+  }
+
+  .stack-inner {
+    transform: none !important;
+    filter: none !important;
+  }
+
+  .js .emblem-outline,
+  .js .emblem-bolt,
+  .nav-logo[data-zap="true"] {
+    animation: none;
   }
 }

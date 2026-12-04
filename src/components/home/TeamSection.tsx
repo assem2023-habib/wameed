@@ -13,7 +13,12 @@ function MemberCard({ member, index }: { member: TeamMember; index: number }) {
       ref={tilt}
       data-tilt
       data-reveal
-      style={{ "--i": index } as CSSProperties}
+      style={
+        {
+          "--i": index,
+          "--reveal-x": index % 2 ? "min(-55vw, -420px)" : "min(55vw, 420px)",
+        } as CSSProperties
+      }
       className="group flex flex-col items-center rounded-2xl bg-panel p-7 text-center ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_30px_var(--accent-soft)] motion-safe:hover:-translate-y-0.5"
     >
       <div className="relative">

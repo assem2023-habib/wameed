@@ -36,7 +36,12 @@ export function ProcessSection({
             <li
               key={step.id}
               data-reveal
-              style={{ "--i": index } as CSSProperties}
+              style={
+                {
+                  "--i": index,
+                  "--reveal-x": index % 2 ? "min(-55vw, -420px)" : "min(55vw, 420px)",
+                } as CSSProperties
+              }
               className="group relative overflow-hidden rounded-2xl bg-panel p-6 ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_28px_var(--accent-soft)]"
             >
               <span

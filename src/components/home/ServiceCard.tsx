@@ -29,7 +29,12 @@ export function ServiceCard({
       ref={tilt}
       data-tilt
       data-reveal
-      style={{ "--i": index } as CSSProperties}
+      style={
+        {
+          "--i": index,
+          "--reveal-x": index % 2 ? "min(-55vw, -420px)" : "min(55vw, 420px)",
+        } as CSSProperties
+      }
       className="group relative flex flex-col overflow-hidden rounded-2xl bg-panel ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_36px_var(--accent-soft)]"
     >
       <div className="flex flex-1 flex-col p-7">
