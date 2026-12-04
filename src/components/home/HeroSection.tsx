@@ -2,6 +2,8 @@ import type { HomeHero } from "../../content/types";
 import { Icon } from "../ui/Icon";
 import { BrandEmblem } from "../layout/BrandMark";
 import { MetricsPanel } from "./MetricsPanel";
+import { useButtonFill } from "../motion/useButtonFill";
+import { useParallax } from "../motion/useParallax";
 
 interface HeroSectionProps {
   brand: string;
@@ -9,16 +11,25 @@ interface HeroSectionProps {
 }
 
 export function HeroSection({ brand, hero }: HeroSectionProps) {
+  const glow = useParallax<HTMLDivElement>();
+  const primary = useButtonFill<HTMLAnchorElement>();
+  const secondary = useButtonFill<HTMLAnchorElement>();
+
   return (
     <section
       id="top"
+      data-glow
       className="relative isolate flex w-full flex-col items-center overflow-x-clip pb-16 pt-28 text-center sm:pt-32 lg:pb-24 lg:pt-36"
     >
       <div
+        ref={glow}
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 -top-8 -z-10 flex justify-center"
       >
-        <div className="h-[24rem] w-[44rem] max-w-[95vw] rounded-full bg-accent/15 blur-[110px] motion-safe:animate-hero-glow" />
+        <div className="relative h-[24rem] w-[44rem] max-w-[95vw]">
+          <div className="absolute inset-0 rounded-full bg-accent/15 blur-[110px] motion-safe:animate-hero-glow" />
+          <div className="absolute inset-x-12 bottom-8 top-12 rounded-full bg-accent/10 blur-[90px] motion-safe:animate-hero-glow [animation-delay:-8s]" />
+        </div>
       </div>
 
       <div className="inline-flex items-center gap-3 rounded-full bg-panel/80 py-2 pe-5 ps-3 shadow-[0_0_28px_var(--accent-glow)] ring-1 ring-line/80 backdrop-blur-md">
@@ -55,16 +66,20 @@ export function HeroSection({ brand, hero }: HeroSectionProps) {
 
       <div className="mt-10 flex w-full max-w-md flex-col items-stretch gap-3 sm:max-w-none sm:flex-row sm:items-center sm:justify-center">
         <a
+          ref={primary}
           href="#contact"
-          className="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-8 py-3.5 text-lg font-black text-accent-ink shadow-[0_0_26px_var(--accent-glow)] transition-all hover:brightness-110 hover:shadow-[0_0_36px_var(--accent-glow)] active:scale-[0.98]"
+          className="relative isolate inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-accent px-8 py-3.5 text-lg font-black text-accent-ink shadow-[0_0_26px_var(--accent-glow)] transition-all hover:brightness-110 hover:shadow-[0_0_36px_var(--accent-glow)] active:scale-[0.98]"
         >
+          <span aria-hidden="true" className="btn-fill" />
           <Icon name="bolt" className="h-5 w-5" />
           {hero.primary}
         </a>
         <a
+          ref={secondary}
           href="#services"
-          className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-accent bg-panel/80 px-8 py-3.5 text-lg font-bold text-ink shadow-[0_0_18px_var(--accent-glow)] transition-all hover:bg-accent/10 hover:text-accent active:scale-[0.98]"
+          className="relative isolate inline-flex items-center justify-center gap-2 overflow-hidden rounded-full border-2 border-accent bg-panel/80 px-8 py-3.5 text-lg font-bold text-ink shadow-[0_0_18px_var(--accent-glow)] transition-all hover:bg-accent/10 hover:text-accent active:scale-[0.98]"
         >
+          <span aria-hidden="true" className="btn-fill" />
           <Icon name="terminal" className="h-5 w-5" />
           {hero.secondary}
         </a>

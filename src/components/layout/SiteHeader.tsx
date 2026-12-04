@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Icon } from "../ui/Icon";
 import { BrandLockup } from "./BrandMark";
 import { ThemeToggle } from "./ThemeToggle";
+import { useButtonFill } from "../motion/useButtonFill";
 
 export interface NavItem {
   id: string;
@@ -22,6 +23,7 @@ interface SiteHeaderProps {
 export function SiteHeader({ brand, nav, cta, language, controls }: SiteHeaderProps) {
   const [open, setOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
+  const ctaButton = useButtonFill<HTMLAnchorElement>();
 
   useEffect(() => {
     if (!open) return;
@@ -63,9 +65,11 @@ export function SiteHeader({ brand, nav, cta, language, controls }: SiteHeaderPr
 
         <div className="flex items-center gap-2.5 justify-self-end">
           <a
+            ref={ctaButton}
             href={cta.href}
-            className="hidden items-center justify-center rounded-full bg-accent px-6 py-2.5 text-sm font-bold text-accent-ink shadow-[0_0_20px_var(--accent-glow)] transition-all hover:brightness-110 hover:shadow-[0_0_30px_var(--accent-glow)] active:scale-[0.98] sm:inline-flex"
+            className="relative isolate hidden items-center justify-center overflow-hidden rounded-full bg-accent px-6 py-2.5 text-sm font-bold text-accent-ink shadow-[0_0_20px_var(--accent-glow)] transition-all hover:brightness-110 hover:shadow-[0_0_30px_var(--accent-glow)] active:scale-[0.98] sm:inline-flex"
           >
+            <span aria-hidden="true" className="btn-fill" />
             {cta.label}
           </a>
 

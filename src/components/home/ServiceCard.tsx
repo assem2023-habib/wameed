@@ -1,5 +1,8 @@
+import type { CSSProperties } from "react";
+
 import type { Service } from "../../content/types";
 import { Icon, type IconName } from "../ui/Icon";
+import { useTilt } from "../motion/useTilt";
 
 const SERVICE_ICONS: Record<string, IconName> = {
   mobile: "phone",
@@ -12,13 +15,23 @@ export function ServiceCard({
   service,
   href,
   technologiesLabel,
+  index = 0,
 }: {
   service: Service;
   href: string;
   technologiesLabel: string;
+  index?: number;
 }) {
+  const tilt = useTilt<HTMLElement>();
+
   return (
-    <article className="group relative flex flex-col overflow-hidden rounded-2xl bg-panel ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_36px_var(--accent-soft)]">
+    <article
+      ref={tilt}
+      data-tilt
+      data-reveal
+      style={{ "--i": index } as CSSProperties}
+      className="group relative flex flex-col overflow-hidden rounded-2xl bg-panel ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_36px_var(--accent-soft)]"
+    >
       <div className="flex flex-1 flex-col p-7">
         <div className="flex items-start justify-between gap-4">
           <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-panel-deep text-accent ring-1 ring-line/60 transition-transform duration-300 group-hover:scale-105">

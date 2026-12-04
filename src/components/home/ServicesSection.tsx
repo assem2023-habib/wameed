@@ -12,8 +12,8 @@ export function ServicesSection({
   locale: Locale;
 }) {
   return (
-    <section id="services" className="scroll-mt-24 py-16 lg:py-24">
-      <div className="max-w-2xl">
+    <section id="services" data-glow className="scroll-mt-24 py-16 lg:py-24">
+      <div className="max-w-2xl" data-reveal>
         <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-accent">
           <bdi>Technical capabilities</bdi>
         </p>
@@ -24,12 +24,13 @@ export function ServicesSection({
       </div>
 
       <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2 lg:gap-6">
-        {services.map((service) => (
+        {services.map((service, index) => (
           <ServiceCard
             key={service.id}
             service={service}
             href={servicePath(service.id, locale)}
             technologiesLabel={copy.technologies}
+            index={index}
           />
         ))}
       </div>

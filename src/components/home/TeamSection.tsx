@@ -1,11 +1,21 @@
+import type { CSSProperties } from "react";
+
 import type { SectionCopy, TeamMember } from "../../content/types";
 import { BrandEmblem } from "../layout/BrandMark";
+import { useTilt } from "../motion/useTilt";
 
-function MemberCard({ member }: { member: TeamMember }) {
+function MemberCard({ member, index }: { member: TeamMember; index: number }) {
   const initial = member.name.trim().charAt(0);
+  const tilt = useTilt<HTMLElement>();
 
   return (
-    <article className="group flex flex-col items-center rounded-2xl bg-panel p-7 text-center ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_30px_var(--accent-soft)] motion-safe:hover:-translate-y-0.5">
+    <article
+      ref={tilt}
+      data-tilt
+      data-reveal
+      style={{ "--i": index } as CSSProperties}
+      className="group flex flex-col items-center rounded-2xl bg-panel p-7 text-center ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_30px_var(--accent-soft)] motion-safe:hover:-translate-y-0.5"
+    >
       <div className="relative">
         <div className="flex h-24 w-24 items-center justify-center overflow-hidden rounded-full bg-panel-deep p-1.5 ring-2 ring-accent/60 shadow-[0_0_18px_var(--accent-glow)] transition-transform duration-300 motion-safe:group-hover:scale-105">
           {member.photo ? (
@@ -76,8 +86,8 @@ export function TeamSection({
       </div>
 
       <div className="grid grid-cols-1 gap-4 md:grid-cols-3 lg:gap-6">
-        {members.map((member) => (
-          <MemberCard key={member.id} member={member} />
+        {members.map((member, index) => (
+          <MemberCard key={member.id} member={member} index={index} />
         ))}
       </div>
     </section>

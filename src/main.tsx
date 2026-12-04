@@ -14,6 +14,8 @@ const { locale, path } = splitLocalePath(window.location.pathname);
 
 document.documentElement.lang = locale;
 document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
+// الأنماط الأولية للحركات مشروطة بهذا الصنف، فيبقى المحتوى ظاهراً بلا جافاسكربت.
+document.documentElement.classList.add("js");
 
 const container = document.getElementById("root")!;
 const tree = (

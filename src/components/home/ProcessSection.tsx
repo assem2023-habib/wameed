@@ -1,3 +1,5 @@
+import type { CSSProperties } from "react";
+
 import type { ProcessStep, SectionCopy } from "../../content/types";
 
 export function ProcessSection({
@@ -30,9 +32,11 @@ export function ProcessSection({
         </div>
 
         <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {ordered.map((step) => (
+          {ordered.map((step, index) => (
             <li
               key={step.id}
+              data-reveal
+              style={{ "--i": index } as CSSProperties}
               className="group relative overflow-hidden rounded-2xl bg-panel p-6 ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_28px_var(--accent-soft)]"
             >
               <span

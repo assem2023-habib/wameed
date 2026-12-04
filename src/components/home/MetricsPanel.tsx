@@ -1,8 +1,12 @@
 import type { HeroMetric } from "../../content/types";
+import { CountUp } from "../motion/CountUp";
 
 export function MetricsPanel({ metrics }: { metrics: HeroMetric[] }) {
   return (
-    <dl className="mt-14 grid w-full max-w-4xl grid-cols-2 gap-2 rounded-2xl border border-line/70 bg-panel-soft/90 p-2 backdrop-blur-sm md:grid-cols-4">
+    <dl
+      data-reveal
+      className="mt-14 grid w-full max-w-4xl grid-cols-2 gap-2 rounded-2xl border border-line/70 bg-panel-soft/90 p-2 backdrop-blur-sm md:grid-cols-4"
+    >
       {metrics.map((metric, index) => (
         <div
           key={metric.id}
@@ -15,7 +19,7 @@ export function MetricsPanel({ metrics }: { metrics: HeroMetric[] }) {
                 index % 2 === 0 ? "text-accent" : "text-ink"
               }`}
             >
-              {metric.value}
+              <CountUp value={metric.value} />
             </span>
             <span className="mt-1 block text-xs leading-5 text-ink/70">
               {metric.note}
