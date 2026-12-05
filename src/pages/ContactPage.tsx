@@ -40,7 +40,10 @@ export function ContactPage({ content }: { content: SiteContent }) {
       />
 
       <div className="mx-auto mb-10 w-full max-w-7xl">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line/60 pb-4">
+        <div
+          data-reveal
+          className="flex flex-wrap items-center justify-between gap-3 border-b border-line/60 pb-4"
+        >
           <div className="flex items-center gap-2.5">
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-panel-soft text-accent shadow-[0_0_12px_var(--accent-soft)]">
               <Icon name="bolt" className="h-4 w-4" />
@@ -65,17 +68,24 @@ export function ContactPage({ content }: { content: SiteContent }) {
           </div>
         </div>
 
-        <div className="mt-7 max-w-3xl">
-          <p className="mb-2 text-sm text-accent">{copy.eyebrow}</p>
-          <h1 className="text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl">
+        <div className="mt-7 max-w-3xl" data-reveal-group>
+          <p data-reveal className="mb-2 text-sm text-accent">
+            {copy.eyebrow}
+          </p>
+          <h1
+            data-reveal
+            className="text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl"
+          >
             {copy.title}
           </h1>
-          <p className="mt-3 text-sm leading-7 text-muted sm:text-base">{copy.summary}</p>
+          <p data-reveal className="mt-3 text-sm leading-7 text-muted sm:text-base">
+            {copy.summary}
+          </p>
         </div>
       </div>
 
       <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-start gap-8 lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="lg:col-span-8" data-reveal>
           <BriefForm
             copy={copy}
             systems={systems}
@@ -92,7 +102,10 @@ export function ContactPage({ content }: { content: SiteContent }) {
           />
         </div>
 
-        <aside className="flex flex-col gap-4 lg:sticky lg:top-24 lg:col-span-4">
+        <aside
+          data-reveal
+          className="flex flex-col gap-4 lg:sticky lg:top-24 lg:col-span-4"
+        >
           <BriefConsole
             copy={copy.summaryPanel}
             lines={form.briefLines()}

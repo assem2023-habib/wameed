@@ -543,3 +543,18 @@
     animation: none;
   }
 }
+
+/* ظهور متتابع لمجموعة: الطرف يتناوب والفارق 120ms بين العناصر (حتى ثمانية). */
+[data-reveal-group] > [data-reveal]:nth-child(1) { --i: 0; --reveal-x: min(55vw, 420px); }
+[data-reveal-group] > [data-reveal]:nth-child(2) { --i: 1; --reveal-x: min(-55vw, -420px); }
+[data-reveal-group] > [data-reveal]:nth-child(3) { --i: 2; --reveal-x: min(55vw, 420px); }
+[data-reveal-group] > [data-reveal]:nth-child(4) { --i: 3; --reveal-x: min(-55vw, -420px); }
+[data-reveal-group] > [data-reveal]:nth-child(5) { --i: 4; --reveal-x: min(55vw, 420px); }
+[data-reveal-group] > [data-reveal]:nth-child(6) { --i: 5; --reveal-x: min(-55vw, -420px); }
+[data-reveal-group] > [data-reveal]:nth-child(7) { --i: 6; --reveal-x: min(55vw, 420px); }
+[data-reveal-group] > [data-reveal]:nth-child(8) { --i: 7; --reveal-x: min(-55vw, -420px); }
+[data-reveal-group] > [data-reveal]:nth-child(n + 9) { --i: 8; }
+
+/* مجموعات البطاقات: انزلاق أقصر لأن البطاقات كثيرة ومتقاربة. */
+[data-reveal-group~="soft"] > [data-reveal]:nth-child(odd) { --reveal-x: min(12vw, 120px); }
+[data-reveal-group~="soft"] > [data-reveal]:nth-child(even) { --reveal-x: min(-12vw, -120px); }

@@ -4,7 +4,8 @@ import { useEffect } from "react";
  * يمرّر موضع المؤشر إلى كل عنصر `[data-glow]` عبر `--mx`/`--my`،
  * فيرسم CSS توهجاً يتبع المؤشر. لا يعمل على اللمس ولا مع تقليل الحركة.
  */
-export function usePointerGlow(selector = "[data-glow]") {
+/** `key` يعيد الربط عند تغيير المسار (تمريره عند الاستدعاء العام في App). */
+export function usePointerGlow(selector = "[data-glow]", key?: string) {
   useEffect(() => {
     const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -50,5 +51,5 @@ export function usePointerGlow(selector = "[data-glow]") {
       if (frame) cancelAnimationFrame(frame);
       clear();
     };
-  }, [selector]);
+  }, [selector, key]);
 }

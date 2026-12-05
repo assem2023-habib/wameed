@@ -1,5 +1,6 @@
 import type { ServicePageCard } from "../../content/types";
 import { Icon, type IconName } from "../ui/Icon";
+import { useTilt } from "../motion/useTilt";
 
 const SERVICE_ICONS: Record<string, IconName> = {
   mobile: "phone",
@@ -21,8 +22,15 @@ export function ServiceCard({
   technologiesLabel: string;
   detailsLabel: string;
 }) {
+  const tilt = useTilt<HTMLElement>();
+
   return (
-    <article className="group flex flex-col justify-between rounded-xl border border-line bg-panel/70 p-6 transition-all duration-300 hover:border-accent/60 hover:shadow-[0_0_24px_var(--accent-soft)]">
+    <article
+      ref={tilt}
+      data-tilt
+      data-reveal
+      className="group relative flex flex-col justify-between rounded-xl border border-line bg-panel/70 p-6 transition-all duration-300 hover:border-accent/60 hover:shadow-[0_0_24px_var(--accent-soft)]"
+    >
       <div>
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-center gap-3">

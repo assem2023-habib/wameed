@@ -48,20 +48,32 @@ export function ServicesPage({ content }: { content: SiteContent }) {
         </div>
 
         <div className="flex flex-col gap-8 border-b border-line/60 pb-10 lg:flex-row lg:items-end lg:justify-between">
-          <div className="max-w-3xl">
-            <span className="inline-flex items-center gap-2 rounded border border-accent/30 bg-accent/10 px-3 py-1 font-mono text-[11px] tracking-wide text-accent">
+          <div className="max-w-3xl" data-reveal-group>
+            <span
+              data-reveal
+              className="inline-flex items-center gap-2 rounded border border-accent/30 bg-accent/10 px-3 py-1 font-mono text-[11px] tracking-wide text-accent"
+            >
               <span className="h-2 w-2 animate-pulse rounded-full bg-accent" />
               <bdi>{copy.eyebrow}</bdi>
             </span>
-            <h1 className="mt-5 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl">
+            <h1
+              data-reveal
+              className="mt-5 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl"
+            >
               {copy.title}
             </h1>
-            <p className="mt-4 text-base leading-8 text-muted lg:text-lg lg:leading-9">
+            <p
+              data-reveal
+              className="mt-4 text-base leading-8 text-muted lg:text-lg lg:leading-9"
+            >
               {copy.summary}
             </p>
           </div>
 
-          <dl className="grid w-full shrink-0 grid-cols-3 gap-1 rounded-xl border border-line/80 bg-panel/70 p-2 text-center lg:w-[23rem]">
+          <dl
+            data-reveal
+            className="grid w-full shrink-0 grid-cols-3 gap-1 rounded-xl border border-line/80 bg-panel/70 p-2 text-center lg:w-[23rem]"
+          >
             {copy.sla.map((metric, index) => (
               <div
                 key={metric.id}
@@ -86,21 +98,30 @@ export function ServicesPage({ content }: { content: SiteContent }) {
 
       <section className="mx-auto w-full max-w-7xl px-6 py-12 lg:py-16">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <p className="font-mono text-[11px] uppercase tracking-widest text-accent">
+          <div data-reveal-group>
+            <p
+              data-reveal
+              className="font-mono text-[11px] uppercase tracking-widest text-accent"
+            >
               <bdi>{copy.cards.eyebrow}</bdi>
             </p>
-            <h2 className="mt-2 text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h2
+              data-reveal
+              className="mt-2 text-2xl font-bold tracking-tight text-ink sm:text-3xl"
+            >
               {copy.cards.title}
             </h2>
           </div>
-          <p className="flex items-center gap-2 text-xs text-muted">
+          <p data-reveal className="flex items-center gap-2 text-xs text-muted">
             <Icon name="verified" className="h-4 w-4 text-accent" />
             <span>{copy.cards.note}</span>
           </p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div
+          data-reveal-group="soft"
+          className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2"
+        >
           {copy.serviceCards.map((card) => (
             <ServiceCard
               key={card.serviceId}
@@ -122,7 +143,10 @@ export function ServicesPage({ content }: { content: SiteContent }) {
         id="contact"
         className="mx-auto w-full max-w-7xl scroll-mt-24 px-6 py-16 lg:py-20"
       >
-        <div className="relative overflow-hidden rounded-2xl border border-accent/50 bg-panel p-7 shadow-[0_0_32px_var(--accent-soft)] sm:p-10">
+        <div
+          data-reveal-group
+          className="relative overflow-hidden rounded-2xl border border-accent/50 bg-panel p-7 shadow-[0_0_32px_var(--accent-soft)] sm:p-10"
+        >
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -bottom-12 -start-12 h-64 w-64 text-accent opacity-10"
@@ -131,15 +155,23 @@ export function ServicesPage({ content }: { content: SiteContent }) {
           </div>
 
           <div className="relative z-10 flex flex-col items-center justify-between gap-7 md:flex-row">
-            <div className="max-w-2xl space-y-3 text-center md:text-start">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-accent/20 px-2.5 py-1 text-[11px] font-bold text-accent">
+            <div className="max-w-2xl space-y-3 text-center md:text-start" data-reveal-group>
+              <span
+                data-reveal
+                className="inline-flex items-center gap-1.5 rounded-full bg-accent/20 px-2.5 py-1 text-[11px] font-bold text-accent"
+              >
                 <Icon name="bolt" className="h-3.5 w-3.5" />
                 {copy.cta.badge}
               </span>
-              <h2 className="text-2xl font-black leading-tight tracking-tight text-ink sm:text-3xl">
+              <h2
+                data-reveal
+                className="text-2xl font-black leading-tight tracking-tight text-ink sm:text-3xl"
+              >
                 {copy.cta.title}
               </h2>
-              <p className="text-sm leading-7 text-muted">{copy.cta.summary}</p>
+              <p data-reveal className="text-sm leading-7 text-muted">
+                {copy.cta.summary}
+              </p>
             </div>
 
             <div className="flex w-full flex-col items-center gap-3 sm:flex-row md:w-auto">

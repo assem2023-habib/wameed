@@ -7,7 +7,7 @@ export function ProcessComparison({
   copy: ProcessPageCopy["comparison"];
 }) {
   return (
-    <div className="rounded-3xl bg-panel p-5 shadow-xl lg:p-9">
+    <div data-reveal className="rounded-3xl bg-panel p-5 shadow-xl lg:p-9">
       <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
         <div>
           <h3 className="text-xl font-bold text-ink">{copy.title}</h3>

@@ -7,7 +7,8 @@ import { useEffect } from "react";
  * ولا يتأخر عندما يخنق المتصفح مراقبات التقاطع، فلا تبقى لوحة مثبّتة فارغة.
  * الأنماط الأولية مشروطة بصنف `js`، فيبقى HTML المولّد مسبقاً ظاهراً بلا جافاسكربت.
  */
-export function useReveal(selector = "[data-reveal]") {
+/** `key` يعيد الفحص عند تغيير المسار (تمريره عند الاستدعاء العام في App). */
+export function useReveal(selector = "[data-reveal]", key?: string) {
   useEffect(() => {
     let nodes = Array.from(document.querySelectorAll<HTMLElement>(selector));
     if (!nodes.length) return;
@@ -17,8 +18,9 @@ export function useReveal(selector = "[data-reveal]") {
 
       nodes = nodes.filter((node) => {
         if (node.hasAttribute("data-revealed")) return false;
-        const rect = node.getBoundingClientRect();
-        const visible = rect.top < viewport - 40 && rect.bottom > 0;
+        // يكفي أن يدخل أعلى العنصر نطاق الشاشة: من قفز فوقه (مرساة أو شريط تمرير)
+        // لا يجوز أن يعود إليه فيجده مخفيًا.
+        const visible = node.getBoundingClientRect().top < viewport - 40;
         if (visible) node.setAttribute("data-revealed", "");
         return !visible;
       });
@@ -48,5 +50,5 @@ export function useReveal(selector = "[data-reveal]") {
       window.removeEventListener("resize", schedule);
       document.removeEventListener("visibilitychange", schedule);
     };
-  }, [selector]);
+  }, [selector, key]);
 }

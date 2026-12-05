@@ -8,17 +8,12 @@ import { SectionProgress } from "../components/home/SectionProgress";
 import { ServicesSection } from "../components/home/ServicesSection";
 import { TeamSection } from "../components/home/TeamSection";
 import { ValueStrip } from "../components/home/ValueStrip";
-import { usePointerGlow } from "../components/motion/usePointerGlow";
-import { useReveal } from "../components/motion/useReveal";
 import { useScrollSpy } from "../components/motion/useScrollSpy";
 import { useStickyStack } from "../components/motion/useStickyStack";
 
 const SECTION_IDS = ["top", "services", "process", "team", "contact"] as const;
 
 export function HomePage({ content }: { content: SiteContent }) {
-  usePointerGlow();
-  useReveal();
-
   const stack = useStickyStack();
   const active = useScrollSpy(SECTION_IDS);
 

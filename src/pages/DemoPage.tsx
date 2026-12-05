@@ -49,8 +49,11 @@ export function DemoPage({ content }: { content: SiteContent }) {
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-16 pt-28 lg:pt-32">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           <div className="lg:col-span-9">
-            <header className="flex min-h-[72svh] flex-col justify-center py-10">
-              <div className="flex flex-wrap items-center justify-between gap-3">
+            <header
+              data-reveal-group
+              className="flex min-h-[72svh] flex-col justify-center py-10"
+            >
+              <div data-reveal className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-2.5">
                   <span className="h-2 w-2 animate-pulse rounded-full bg-accent shadow-[0_0_10px_var(--accent-glow)]" />
                   <bdi
@@ -71,18 +74,26 @@ export function DemoPage({ content }: { content: SiteContent }) {
                 </bdi>
               </div>
 
-              <p className="mt-10 text-sm text-accent">{copy.eyebrow}</p>
-              <h1 className="mt-3 text-4xl font-black leading-[1.15] tracking-tight text-ink sm:text-5xl xl:text-6xl">
+              <p data-reveal className="mt-10 text-sm text-accent">
+                {copy.eyebrow}
+              </p>
+              <h1
+                data-reveal
+                className="mt-3 text-4xl font-black leading-[1.15] tracking-tight text-ink sm:text-5xl xl:text-6xl"
+              >
                 {copy.titleLead}{" "}
                 <span className="text-accent drop-shadow-[0_0_24px_var(--accent-glow)]">
                   {copy.titleAccent}
                 </span>
               </h1>
-              <p className="mt-5 max-w-xl text-sm leading-8 text-muted sm:text-base">
+              <p
+                data-reveal
+                className="mt-5 max-w-xl text-sm leading-8 text-muted sm:text-base"
+              >
                 {copy.summary}
               </p>
 
-              <div className="mt-6 flex flex-wrap gap-2">
+              <div data-reveal className="mt-6 flex flex-wrap gap-2">
                 {copy.chips.map((chip) => (
                   <bdi
                     key={chip}
@@ -94,7 +105,7 @@ export function DemoPage({ content }: { content: SiteContent }) {
                 ))}
               </div>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3">
+              <div data-reveal className="mt-8 flex flex-wrap items-center gap-3">
                 <a href="#console" className={PRIMARY}>
                   {copy.primary}
                   <Icon name="arrow" className="h-4 w-4 -rotate-90" />
@@ -104,7 +115,7 @@ export function DemoPage({ content }: { content: SiteContent }) {
                 </a>
               </div>
 
-              <p className="mt-10 flex items-center gap-3 text-[11px] text-muted">
+              <p data-reveal className="mt-10 flex items-center gap-3 text-[11px] text-muted">
                 <span aria-hidden="true" className="h-px w-10 bg-line" />
                 {copy.scrollHint}
               </p>
@@ -115,6 +126,7 @@ export function DemoPage({ content }: { content: SiteContent }) {
               return (
                 <section
                   key={section.id}
+                  data-reveal
                   className={`flex min-h-[70svh] flex-col justify-center border-t border-line/30 py-14 ${
                     end ? "lg:items-end lg:text-end" : ""
                   }`}
@@ -142,7 +154,10 @@ export function DemoPage({ content }: { content: SiteContent }) {
             })}
 
             <section className="border-t border-line/40 py-16">
-              <div className="rounded-2xl bg-panel/85 p-6 ring-1 ring-line/70 backdrop-blur-md lg:p-8">
+              <div
+                data-reveal
+                className="rounded-2xl bg-panel/85 p-6 ring-1 ring-line/70 backdrop-blur-md lg:p-8"
+              >
                 <bdi
                   dir="ltr"
                   className="font-mono text-[10px] uppercase tracking-[0.2em] text-accent"
@@ -185,7 +200,10 @@ export function DemoPage({ content }: { content: SiteContent }) {
 
           <aside className="lg:col-span-3">
             <div id="console" className="scroll-mt-28 lg:sticky lg:top-24">
-              <div className="rounded-2xl bg-panel/90 p-5 shadow-[0_0_32px_rgb(0_0_0/0.35)] ring-1 ring-line/70 backdrop-blur-xl">
+              <div
+                data-reveal
+                className="rounded-2xl bg-panel/90 p-5 shadow-[0_0_32px_rgb(0_0_0/0.35)] ring-1 ring-line/70 backdrop-blur-xl"
+              >
                 <div className="flex items-center justify-between border-b border-line/60 pb-3">
                   <span className="flex items-center gap-2">
                     <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-panel-deep text-accent">

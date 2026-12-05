@@ -1,5 +1,6 @@
 import type { TeamProfile } from "../../content/types";
 import { Icon, type IconName } from "../ui/Icon";
+import { useTilt } from "../motion/useTilt";
 
 const AVATAR_ICONS: Record<string, IconName> = {
   server: "server",
@@ -19,8 +20,15 @@ export function MemberCard({
   name: string;
   photo?: string;
 }) {
+  const tilt = useTilt<HTMLElement>();
+
   return (
-    <article className="group flex flex-col justify-between rounded-xl bg-panel p-5 shadow-[0_4px_24px_rgba(0,0,0,0.25)] transition-shadow duration-300 hover:shadow-[0_0_24px_var(--accent-soft)]">
+    <article
+      ref={tilt}
+      data-tilt
+      data-reveal
+      className="group relative flex flex-col justify-between rounded-xl bg-panel p-5 shadow-[0_4px_24px_rgba(0,0,0,0.25)] transition-shadow duration-300 hover:shadow-[0_0_24px_var(--accent-soft)]"
+    >
       <div className="flex flex-col gap-4">
         <div className="flex items-start justify-between gap-2">
           <div className="flex items-center gap-3">

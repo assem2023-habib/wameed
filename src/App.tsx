@@ -8,6 +8,8 @@ import { SiteFooter } from "./components/layout/SiteFooter";
 import { SiteHeader, type NavItem } from "./components/layout/SiteHeader";
 import { ConnectionBanner } from "./components/feedback/ConnectionBanner";
 import { useConnectionStatus } from "./components/feedback/useConnectionStatus";
+import { usePointerGlow } from "./components/motion/usePointerGlow";
+import { useReveal } from "./components/motion/useReveal";
 import { ErrorBoundary } from "./components/feedback/ErrorBoundary";
 import { HomePage } from "./pages/HomePage";
 import { ErrorPage } from "./pages/ErrorPage";
@@ -48,6 +50,11 @@ export default function App({ locale, path }: AppProps) {
   const serviceRoute = parseServicePath(path);
   const service = serviceRoute ? resolveService(content, serviceRoute.id) : null;
   const { online, retry } = useConnectionStatus();
+
+  // الحركة مشتركة بين كل المسارات: الظهور عند التمرير والتوهج الذي يتبع المؤشر.
+  // المفتاح هو المسار، فتُعاد المعالجة بعد كل انتقال بين الشاشات.
+  useReveal("[data-reveal]", path);
+  usePointerGlow("[data-glow]", path);
 
   const nav: NavItem[] = [
     { id: "home", label: content.site.nav.home, href: localizeUrl("/#top", locale) },
@@ -128,7 +135,7 @@ export default function App({ locale, path }: AppProps) {
         activeId={activeNav}
       />
 
-      <main id="main" className="relative">
+      <main id="main" className="relative overflow-x-clip">
         <ErrorBoundary fallback={<ErrorPage kind="internalError" content={content} />}>
           {path === "/" ? (
             <HomePage content={content} />

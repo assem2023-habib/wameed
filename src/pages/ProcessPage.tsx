@@ -23,27 +23,39 @@ export function ProcessPage({ content }: { content: SiteContent }) {
   return (
     <>
       <section className="relative mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
-        <div className="mx-auto flex max-w-5xl flex-col items-center gap-6 text-center">
-          <span className="inline-flex items-center gap-2.5 rounded-full bg-panel px-5 py-2 shadow-[0_0_20px_var(--accent-soft)]">
+        <div className="mx-auto flex max-w-5xl flex-col items-center gap-6 text-center" data-reveal-group>
+          <span
+            data-reveal
+            className="inline-flex items-center gap-2.5 rounded-full bg-panel px-5 py-2 shadow-[0_0_20px_var(--accent-soft)]"
+          >
             <span className="h-2 w-2 animate-ping rounded-full bg-accent" />
             <bdi className="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">
               {copy.eyebrow}
             </bdi>
           </span>
 
-          <h1 className="text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl">
+          <h1
+            data-reveal
+            className="text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl"
+          >
             {copy.titleLead}{" "}
             <span className="text-accent drop-shadow-[0_0_18px_var(--accent-glow)]">
               {copy.titleAccent}
             </span>{" "}
             {copy.titleTail}
           </h1>
-          <p className="max-w-3xl text-base leading-8 text-muted">{copy.summary}</p>
+          <p data-reveal className="max-w-3xl text-base leading-8 text-muted">
+            {copy.summary}
+          </p>
 
-          <dl className="mt-2 grid w-full grid-cols-1 gap-3 rounded-3xl bg-panel p-3 sm:grid-cols-2 lg:grid-cols-4">
+          <dl
+            data-reveal-group="soft"
+            className="mt-2 grid w-full grid-cols-1 gap-3 rounded-3xl bg-panel p-3 sm:grid-cols-2 lg:grid-cols-4"
+          >
             {copy.metrics.map((metric) => (
               <div
                 key={metric.id}
+                data-reveal
                 className="flex items-center gap-3 rounded-full bg-panel-deep px-4 py-3 text-start transition-colors hover:bg-panel-soft"
               >
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent">
@@ -63,16 +75,21 @@ export function ProcessPage({ content }: { content: SiteContent }) {
 
       <section className="mx-auto w-full max-w-7xl px-6 py-14 lg:py-16">
         <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
-          <div>
-            <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-panel-soft px-4 py-1.5 font-mono text-[10px] text-accent">
+          <div data-reveal-group>
+            <span
+              data-reveal
+              className="mb-3 inline-flex items-center gap-2 rounded-full bg-panel-soft px-4 py-1.5 font-mono text-[10px] text-accent"
+            >
               <Icon name="hub" className="h-3.5 w-3.5" />
               <bdi>{copy.stages.eyebrow}</bdi>
             </span>
-            <h2 className="text-2xl font-black tracking-tight text-ink sm:text-3xl">
+            <h2 data-reveal className="text-2xl font-black tracking-tight text-ink sm:text-3xl">
               {copy.stages.title}
             </h2>
           </div>
-          <p className="max-w-md text-sm leading-7 text-muted">{copy.stages.note}</p>
+          <p data-reveal className="max-w-md text-sm leading-7 text-muted">
+            {copy.stages.note}
+          </p>
         </div>
 
         <div className="mt-8">
@@ -82,21 +99,30 @@ export function ProcessPage({ content }: { content: SiteContent }) {
 
       <section className="border-t border-line/60">
         <div className="mx-auto w-full max-w-7xl px-6 py-14 lg:py-16">
-          <div className="mx-auto max-w-2xl space-y-2 text-center">
-            <span className="inline-flex items-center gap-2 rounded-full bg-panel-soft px-4 py-1.5 font-mono text-[10px] text-accent">
+          <div className="mx-auto max-w-2xl space-y-2 text-center" data-reveal-group>
+            <span
+              data-reveal
+              className="inline-flex items-center gap-2 rounded-full bg-panel-soft px-4 py-1.5 font-mono text-[10px] text-accent"
+            >
               <Icon name="hub" className="h-3.5 w-3.5" />
               <bdi>{copy.channels.eyebrow}</bdi>
             </span>
-            <h2 className="text-2xl font-black tracking-tight text-ink sm:text-3xl">
+            <h2 data-reveal className="text-2xl font-black tracking-tight text-ink sm:text-3xl">
               {copy.channels.title}
             </h2>
-            <p className="text-sm leading-7 text-muted">{copy.channels.summary}</p>
+            <p data-reveal className="text-sm leading-7 text-muted">
+              {copy.channels.summary}
+            </p>
           </div>
 
-          <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+          <div
+            data-reveal-group="soft"
+            className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3"
+          >
             {copy.channels.items.map((channel) => (
               <article
                 key={channel.id}
+                data-reveal
                 className="flex flex-col justify-between gap-5 rounded-3xl bg-panel p-6 transition-shadow hover:shadow-[0_0_24px_var(--accent-soft)]"
               >
                 <div className="flex flex-col gap-4">
@@ -121,7 +147,10 @@ export function ProcessPage({ content }: { content: SiteContent }) {
       </section>
 
       <section className="mx-auto w-full max-w-5xl px-6 py-14 pb-24">
-        <div className="relative overflow-hidden rounded-3xl bg-panel p-8 text-center shadow-[0_0_40px_var(--accent-soft)] lg:p-12">
+        <div
+          data-reveal
+          className="relative overflow-hidden rounded-3xl bg-panel p-8 text-center shadow-[0_0_40px_var(--accent-soft)] lg:p-12"
+        >
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -bottom-16 -start-16 h-64 w-64 rounded-full bg-accent/15 blur-3xl"

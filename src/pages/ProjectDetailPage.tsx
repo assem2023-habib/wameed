@@ -22,6 +22,7 @@ export function ProjectDetailPage({
     <>
       <section className="mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
         <a
+          data-reveal
           href={localizeUrl("/projects/", content.locale)}
           className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-accent"
         >
@@ -30,8 +31,8 @@ export function ProjectDetailPage({
         </a>
 
         <div className="mt-6 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
-          <div className="flex flex-col gap-4 lg:col-span-7">
-            <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-col gap-4 lg:col-span-7" data-reveal-group>
+            <div data-reveal className="flex flex-wrap items-center justify-between gap-3">
               <span
                 dir="ltr"
                 className="rounded bg-panel px-2.5 py-1 font-mono text-[10px] tracking-wider text-accent"
@@ -46,12 +47,17 @@ export function ProjectDetailPage({
               </span>
             </div>
 
-            <h1 className="text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl">
+            <h1
+              data-reveal
+              className="text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl"
+            >
               {project.title}
             </h1>
-            <p className="text-base leading-8 text-muted">{project.summary}</p>
+            <p data-reveal className="text-base leading-8 text-muted">
+              {project.summary}
+            </p>
 
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+            <div data-reveal className="flex flex-wrap items-center gap-3 pt-2">
               <a
                 href={localizeUrl("/#contact", content.locale)}
                 className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-accent-ink shadow-[0_0_16px_var(--accent-glow)] transition-all hover:shadow-[0_0_24px_var(--accent-glow)] hover:brightness-110 active:scale-[0.98]"
@@ -68,7 +74,10 @@ export function ProjectDetailPage({
             </div>
           </div>
 
-          <div className="flex flex-col gap-3 rounded-xl bg-panel-deep p-4 lg:col-span-5">
+          <div
+            data-reveal
+            className="flex flex-col gap-3 rounded-xl bg-panel-deep p-4 lg:col-span-5"
+          >
             <ProjectPreview preview={project.preview} />
           </div>
         </div>
@@ -81,10 +90,14 @@ export function ProjectDetailPage({
               {copy.featuresTitle}
             </h2>
 
-            <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+            <div
+              data-reveal-group="soft"
+              className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3"
+            >
               {project.features.map((feature, index) => (
                 <article
                   key={feature.id}
+                  data-reveal
                   className="rounded-xl border border-line bg-panel/70 p-6 transition-colors hover:border-accent/50"
                 >
                   <span
@@ -108,11 +121,17 @@ export function ProjectDetailPage({
 
       <section className="border-t border-line/60 bg-panel-soft/40">
         <div className="mx-auto w-full max-w-7xl px-6 py-14 lg:py-16">
-          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+          <h2
+            data-reveal
+            className="text-2xl font-bold tracking-tight text-ink sm:text-3xl"
+          >
             {copy.technicalTitle}
           </h2>
 
-          <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
+          <div
+            data-reveal-group="soft"
+            className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12"
+          >
             <div className="lg:col-span-5">
               <p className="text-[11px] text-muted">{project.techLabel}</p>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -153,7 +172,10 @@ export function ProjectDetailPage({
       </section>
 
       <section className="mx-auto w-full max-w-7xl px-6 py-14 lg:py-16">
-        <div className="relative overflow-hidden rounded-2xl border border-accent/40 bg-panel p-7 lg:p-10">
+        <div
+          data-reveal
+          className="relative overflow-hidden rounded-2xl border border-accent/40 bg-panel p-7 lg:p-10"
+        >
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -bottom-16 -start-10 h-56 w-56 rounded-full bg-accent/10 blur-3xl"

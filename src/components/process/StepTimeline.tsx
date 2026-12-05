@@ -137,10 +137,11 @@ function StageVisual({ visual }: { visual: Visual }) {
 
 export function StepTimeline({ stages }: { stages: ProcessStage[] }) {
   return (
-    <div className="flex flex-col gap-6">
+    <div data-reveal-group="soft" className="flex flex-col gap-6">
       {stages.map((stage) => (
         <article
           key={stage.id}
+          data-reveal
           id={stage.id}
           className="scroll-mt-28 rounded-3xl bg-panel p-6 shadow-xl transition-shadow duration-300 hover:shadow-[0_0_30px_var(--accent-soft)] lg:p-9"
         >

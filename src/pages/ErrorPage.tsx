@@ -21,13 +21,16 @@ export function ErrorPage({
   const page = missing ? copy.notFound : copy.internalError;
 
   return (
-    <section className="relative mx-auto flex w-full max-w-3xl flex-col items-center px-6 pb-24 pt-32 text-center lg:pt-40">
+    <section
+      data-reveal-group
+      className="relative mx-auto flex w-full max-w-3xl flex-col items-center px-6 pb-24 pt-32 text-center lg:pt-40"
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-10 left-1/2 -z-10 h-64 w-64 -translate-x-1/2 rounded-full bg-accent/10 blur-[90px]"
       />
 
-      <div className="relative h-36 w-36">
+      <div data-reveal className="relative h-36 w-36">
         {missing ? (
           <FractureMark />
         ) : (
@@ -41,17 +44,23 @@ export function ErrorPage({
       </div>
 
       <bdi
+        data-reveal
         dir="ltr"
         className="mt-7 font-mono text-[10px] tracking-[0.2em] text-accent"
       >
         {page.eyebrow}
       </bdi>
-      <h1 className="mt-2 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl">
+      <h1
+        data-reveal
+        className="mt-2 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl"
+      >
         {page.title}
       </h1>
-      <p className="mt-3 max-w-md text-sm leading-8 text-muted">{page.body}</p>
+      <p data-reveal className="mt-3 max-w-md text-sm leading-8 text-muted">
+        {page.body}
+      </p>
 
-      <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+      <div data-reveal className="mt-7 flex flex-wrap items-center justify-center gap-3">
         {missing ? (
           <a href={localizeUrl("/", content.locale)} className={PRIMARY}>
             {page.action}

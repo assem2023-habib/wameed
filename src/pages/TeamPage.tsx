@@ -20,15 +20,21 @@ export function TeamPage({ content }: { content: SiteContent }) {
   return (
     <>
       <section className="mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <span className="inline-flex items-center gap-2 rounded-full bg-panel px-3 py-1 shadow-[0_0_12px_var(--accent-soft)]">
+        <div className="flex flex-wrap items-center justify-between gap-3" data-reveal-group>
+          <span
+            data-reveal
+            className="inline-flex items-center gap-2 rounded-full bg-panel px-3 py-1 shadow-[0_0_12px_var(--accent-soft)]"
+          >
             <span className="h-2 w-2 animate-pulse rounded-full bg-accent" />
             <bdi className="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">
               {copy.eyebrow}
             </bdi>
           </span>
 
-          <span className="flex items-center gap-2 rounded-full bg-panel-deep px-3 py-1">
+          <span
+            data-reveal
+            className="flex items-center gap-2 rounded-full bg-panel-deep px-3 py-1"
+          >
             <Icon name="terminal" className="h-3.5 w-3.5 text-accent" />
             <span dir="ltr" className="font-mono text-[10px] text-muted">
               {copy.status}
@@ -41,20 +47,26 @@ export function TeamPage({ content }: { content: SiteContent }) {
         </div>
 
         <div className="mt-6 grid grid-cols-1 items-end gap-6 lg:grid-cols-12">
-          <div className="lg:col-span-8">
-            <h1 className="text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl">
+          <div className="lg:col-span-8" data-reveal-group>
+            <h1
+              data-reveal
+              className="text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl"
+            >
               {copy.titleLead}{" "}
               <span className="text-accent drop-shadow-[0_0_18px_var(--accent-glow)]">
                 {copy.titleAccent}
               </span>{" "}
               {copy.titleTail}
             </h1>
-            <p className="mt-4 max-w-3xl text-base leading-8 text-muted">
+            <p data-reveal className="mt-4 max-w-3xl text-base leading-8 text-muted">
               {fill(copy.summary)}
             </p>
           </div>
 
-          <aside className="rounded-xl bg-panel p-4 shadow-[0_0_20px_var(--accent-soft)] lg:col-span-4">
+          <aside
+            data-reveal
+            className="rounded-xl bg-panel p-4 shadow-[0_0_20px_var(--accent-soft)] lg:col-span-4"
+          >
             <div className="flex items-center justify-between pb-2">
               <span className="text-[11px] text-muted">{copy.roster.label}</span>
               <span dir="ltr" className="font-mono text-[10px] font-bold tracking-widest text-accent">
@@ -83,10 +95,14 @@ export function TeamPage({ content }: { content: SiteContent }) {
           </aside>
         </div>
 
-        <div className="mt-8 grid grid-cols-2 gap-2 md:grid-cols-4">
+        <div
+          data-reveal-group="soft"
+          className="mt-8 grid grid-cols-2 gap-2 md:grid-cols-4"
+        >
           {copy.stats.map((stat) => (
             <div
               key={stat.id}
+              data-reveal
               className="flex items-center gap-2.5 rounded-lg bg-panel-soft p-3 transition-colors hover:bg-panel"
             >
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-panel text-accent">
@@ -107,22 +123,28 @@ export function TeamPage({ content }: { content: SiteContent }) {
 
       <section className="mx-auto w-full max-w-7xl px-6 py-14 lg:py-16">
         <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
-          <div>
-            <p className="mb-1 flex items-center gap-2 font-mono text-[11px] font-bold text-accent">
+          <div data-reveal-group>
+            <p
+              data-reveal
+              className="mb-1 flex items-center gap-2 font-mono text-[11px] font-bold text-accent"
+            >
               <Icon name="terminal" className="h-3.5 w-3.5" />
               <bdi>{copy.members.eyebrow}</bdi>
             </p>
-            <h2 className="text-2xl font-black tracking-tight text-ink sm:text-3xl">
+            <h2 data-reveal className="text-2xl font-black tracking-tight text-ink sm:text-3xl">
               {copy.members.title}{" "}
               <span className="text-accent">{fill(copy.members.accent)}</span>
             </h2>
           </div>
-          <p className="max-w-md text-sm leading-7 text-muted">
+          <p data-reveal className="max-w-md text-sm leading-7 text-muted">
             {copy.members.summary}
           </p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-4 lg:grid-cols-3">
+        <div
+          data-reveal-group="soft"
+          className="mt-8 grid grid-cols-1 gap-4 lg:grid-cols-3"
+        >
           {copy.members.profiles.map((profile) => {
             const member = content.team.find((item) => item.id === profile.memberId);
             return (
@@ -142,7 +164,10 @@ export function TeamPage({ content }: { content: SiteContent }) {
       <TeamCharter copy={copy.charter} />
 
       <section className="mx-auto w-full max-w-5xl px-6 py-14 pb-24">
-        <div className="relative overflow-hidden rounded-2xl bg-panel p-8 text-center shadow-[0_0_40px_var(--accent-soft)] lg:p-12">
+        <div
+          data-reveal
+          className="relative overflow-hidden rounded-2xl bg-panel p-8 text-center shadow-[0_0_40px_var(--accent-soft)] lg:p-12"
+        >
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -top-24 start-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-accent/15 blur-3xl"

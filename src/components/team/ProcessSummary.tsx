@@ -7,7 +7,7 @@ export function ProcessSummary({
   copy: TeamPageCopy["process"];
 }) {
   return (
-    <section className="border-t border-line/60 bg-panel-deep/60">
+    <section data-reveal className="border-t border-line/60 bg-panel-deep/60">
       <div className="mx-auto w-full max-w-7xl px-6 py-16 lg:py-20">
         <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
           <div>

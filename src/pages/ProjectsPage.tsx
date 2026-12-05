@@ -24,22 +24,31 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
         />
 
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-          <div className="max-w-3xl">
-            <span className="inline-flex items-center gap-2 rounded-full bg-panel px-3 py-1.5">
+          <div className="max-w-3xl" data-reveal-group>
+            <span
+              data-reveal
+              className="inline-flex items-center gap-2 rounded-full bg-panel px-3 py-1.5"
+            >
               <span className="h-2 w-2 animate-ping rounded-full bg-accent" />
               <bdi className="font-mono text-[10px] uppercase tracking-widest text-accent">
                 {copy.eyebrow}
               </bdi>
             </span>
-            <h1 className="mt-5 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl">
+            <h1
+              data-reveal
+              className="mt-5 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl"
+            >
               {copy.title}
             </h1>
-            <p className="mt-4 text-base leading-8 text-muted lg:text-lg lg:leading-9">
+            <p
+              data-reveal
+              className="mt-4 text-base leading-8 text-muted lg:text-lg lg:leading-9"
+            >
               {copy.summary}
             </p>
           </div>
 
-          <div className="flex flex-col items-start gap-1 lg:items-end">
+          <div data-reveal className="flex flex-col items-start gap-1 lg:items-end">
             <span className="text-[11px] text-muted">{copy.stat.label}</span>
             <span className="flex items-center gap-2">
               <bdi dir="ltr" className="font-mono text-2xl font-bold text-accent">
@@ -53,7 +62,7 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
           </div>
         </div>
 
-        <div className="mt-10 border-b border-line/60 pb-4">
+        <div data-reveal className="mt-10 border-b border-line/60 pb-4">
           <ProjectFilters
             filters={copy.filters}
             active={active}
@@ -70,7 +79,7 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
 
       <section className="mx-auto w-full max-w-7xl px-6 py-10 lg:py-14">
         {projects.length > 0 ? (
-          <div className="flex flex-col gap-8">
+          <div className="flex flex-col gap-8" data-reveal-group="soft">
             {projects.map((project) => {
               const index = copy.projects.indexOf(project);
               return (
@@ -84,7 +93,10 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
             })}
           </div>
         ) : (
-          <div className="flex flex-col items-center gap-4 rounded-xl border border-line bg-panel/60 p-10 text-center">
+          <div
+            data-reveal
+            className="flex flex-col items-center gap-4 rounded-xl border border-line bg-panel/60 p-10 text-center"
+          >
             <Icon name="alert" className="h-8 w-8 text-accent" />
             <p className="text-base text-ink">{copy.empty}</p>
             <button
@@ -99,7 +111,10 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
       </section>
 
       <section className="mx-auto w-full max-w-7xl px-6 pb-20">
-        <div className="relative overflow-hidden rounded-2xl bg-panel-deep p-7 lg:p-10">
+        <div
+          data-reveal
+          className="relative overflow-hidden rounded-2xl bg-panel-deep p-7 lg:p-10"
+        >
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -top-20 end-0 h-72 w-72 rounded-full bg-accent/5 blur-[100px]"

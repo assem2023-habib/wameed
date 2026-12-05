@@ -16,7 +16,7 @@ export function QualitySection({
   items: QualityItem[];
 }) {
   return (
-    <section className="border-t border-line/60 bg-panel-soft/40">
+    <section data-reveal className="border-t border-line/60 bg-panel-soft/40">
       <div className="mx-auto w-full max-w-7xl px-6 py-16 lg:py-20">
         <div className="flex flex-col gap-2 pb-8">
           <p className="font-mono text-[11px] uppercase tracking-widest text-accent">

@@ -127,7 +127,10 @@ export function StatesPage({ content }: { content: SiteContent }) {
         <div className="mt-7 grid grid-cols-1 items-end gap-8 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <p className="text-sm text-accent">{copy.eyebrow}</p>
-            <h1 className="mt-2 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl">
+            <h1
+              data-reveal
+              className="mt-2 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl"
+            >
               {copy.title}
             </h1>
             <p className="mt-3 max-w-3xl text-sm leading-8 text-muted">{copy.summary}</p>
@@ -161,7 +164,9 @@ export function StatesPage({ content }: { content: SiteContent }) {
                   {skeleton.eyebrow}
                 </bdi>
               </div>
-              <h2 className="mt-2 text-2xl font-black text-ink">{skeleton.title}</h2>
+              <h2 data-reveal className="mt-2 text-2xl font-black text-ink">
+                {skeleton.title}
+              </h2>
               <p className="mt-2 max-w-2xl text-sm leading-7 text-muted">{skeleton.summary}</p>
             </div>
 
@@ -337,7 +342,9 @@ export function StatesPage({ content }: { content: SiteContent }) {
               {fallback.eyebrow}
             </bdi>
           </div>
-          <h2 className="mt-2 text-2xl font-black text-ink">{fallback.title}</h2>
+          <h2 data-reveal className="mt-2 text-2xl font-black text-ink">
+            {fallback.title}
+          </h2>
           <p className="mt-2 max-w-2xl text-sm leading-7 text-muted">{fallback.summary}</p>
         </div>
 
@@ -461,7 +468,9 @@ export function StatesPage({ content }: { content: SiteContent }) {
                   {copy.notices.eyebrow}
                 </bdi>
               </div>
-              <h2 className="mt-2 text-2xl font-black text-ink">{copy.notices.title}</h2>
+              <h2 data-reveal className="mt-2 text-2xl font-black text-ink">
+                {copy.notices.title}
+              </h2>
               <p className="mt-2 max-w-2xl text-sm leading-7 text-muted">{copy.notices.summary}</p>
             </div>
             <bdi

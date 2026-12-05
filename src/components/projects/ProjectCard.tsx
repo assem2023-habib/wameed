@@ -3,6 +3,7 @@ import { useState } from "react";
 import type { Locale, Project } from "../../content/types";
 import { localizeUrl } from "../../routes/locale";
 import { Icon } from "../ui/Icon";
+import { useTilt } from "../motion/useTilt";
 import { ProjectPreview } from "./ProjectPreview";
 
 const TONE: Record<string, string> = {
@@ -22,9 +23,15 @@ export function ProjectCard({
 }) {
   const [telemetryOpen, setTelemetryOpen] = useState(false);
   const telemetry = project.telemetry;
+  const tilt = useTilt<HTMLElement>(5);
 
   return (
-    <article className="overflow-hidden rounded-xl bg-panel shadow-[0_18px_40px_rgba(0,0,0,0.35)] transition-shadow duration-300 hover:shadow-[0_0_28px_var(--accent-soft)]">
+    <article
+      ref={tilt}
+      data-tilt
+      data-reveal
+      className="relative overflow-hidden rounded-xl bg-panel shadow-[0_18px_40px_rgba(0,0,0,0.35)] transition-shadow duration-300 hover:shadow-[0_0_28px_var(--accent-soft)]"
+    >
       <div className="grid grid-cols-1 lg:grid-cols-12">
         <div
           className={`flex flex-col justify-between gap-5 p-6 lg:col-span-7 lg:p-8 ${

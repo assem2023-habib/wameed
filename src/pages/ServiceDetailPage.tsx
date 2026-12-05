@@ -101,8 +101,8 @@ export function ServiceDetailPage({
         </nav>
 
         <div className="mt-8 grid grid-cols-1 gap-8 border-b border-line/60 pb-12 lg:grid-cols-12 lg:items-start">
-          <div className="lg:col-span-7">
-            <div className="flex flex-wrap items-center gap-3">
+          <div className="lg:col-span-7" data-reveal-group>
+            <div data-reveal className="flex flex-wrap items-center gap-3">
               <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-line bg-panel-deep text-accent">
                 <Icon name={icon} className="h-7 w-7" />
               </span>
@@ -117,19 +117,25 @@ export function ServiceDetailPage({
               </span>
             </div>
 
-            <h1 className="mt-5 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl">
+            <h1
+              data-reveal
+              className="mt-5 text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl"
+            >
               {service.title}
             </h1>
-            <p className="mt-4 text-base leading-8 text-muted lg:text-lg lg:leading-9">
+            <p
+              data-reveal
+              className="mt-4 text-base leading-8 text-muted lg:text-lg lg:leading-9"
+            >
               {service.summary}
             </p>
             {service.longDescription !== service.summary ? (
-              <p className="mt-3 text-sm leading-8 text-muted">
+              <p data-reveal className="mt-3 text-sm leading-8 text-muted">
                 {service.longDescription}
               </p>
             ) : null}
 
-            <div className="mt-7 flex flex-wrap items-center gap-3">
+            <div data-reveal className="mt-7 flex flex-wrap items-center gap-3">
               <a
                 href={`${contactPath}?service=${encodeURIComponent(service.id)}`}
                 className={PRIMARY}
@@ -143,7 +149,10 @@ export function ServiceDetailPage({
             </div>
           </div>
 
-          <aside className="rounded-2xl border border-line bg-panel/70 p-6 lg:col-span-5">
+          <aside
+            data-reveal
+            className="rounded-2xl border border-line bg-panel/70 p-6 lg:col-span-5"
+          >
             <h2 className="flex items-center gap-2 text-sm font-bold text-ink">
               <Icon name="check" className="h-4 w-4 text-accent" />
               {copy.scopeTitle}
@@ -168,13 +177,18 @@ export function ServiceDetailPage({
       </section>
 
       <section className="mx-auto w-full max-w-7xl px-6 py-12 lg:py-16">
-        <div className="flex flex-col gap-2">
-          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+        <div className="flex flex-col gap-2" data-reveal-group>
+          <h2
+            data-reveal
+            className="text-2xl font-bold tracking-tight text-ink sm:text-3xl"
+          >
             {copy.technologiesTitle}
           </h2>
-          <p className="text-sm leading-7 text-muted">{copy.technologiesNote}</p>
+          <p data-reveal className="text-sm leading-7 text-muted">
+            {copy.technologiesNote}
+          </p>
         </div>
-        <div className="mt-5 flex flex-wrap gap-2">
+        <div data-reveal-group="soft" className="mt-5 flex flex-wrap gap-2">
           {service.technologies.map((technology) => (
             <span
               key={technology}
@@ -190,19 +204,26 @@ export function ServiceDetailPage({
       {related.length > 0 ? (
         <section className="border-t border-line/60">
           <div className="mx-auto w-full max-w-7xl px-6 py-12 lg:py-16">
-            <div className="flex flex-col gap-2">
-              <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <div className="flex flex-col gap-2" data-reveal-group>
+              <h2
+                data-reveal
+                className="text-2xl font-bold tracking-tight text-ink sm:text-3xl"
+              >
                 {copy.relatedTitle}
               </h2>
-              <p className="text-sm leading-7 text-muted">
+              <p data-reveal className="text-sm leading-7 text-muted">
                 {copy.relatedSummary}
               </p>
             </div>
 
-            <div className="mt-7 grid grid-cols-1 gap-4 md:grid-cols-3">
+            <div
+              data-reveal-group="soft"
+              className="mt-7 grid grid-cols-1 gap-4 md:grid-cols-3"
+            >
               {related.map((item) => (
                 <a
                   key={item.id}
+                  data-reveal
                   href={servicePath(item.id, content.locale)}
                   className="group flex flex-col rounded-xl border border-line bg-panel/60 p-5 transition-colors hover:border-accent/60"
                 >
@@ -231,7 +252,10 @@ export function ServiceDetailPage({
       ) : null}
 
       <section className="mx-auto w-full max-w-7xl px-6 py-12 lg:py-16">
-        <div className="relative overflow-hidden rounded-2xl border border-accent/50 bg-panel p-7 shadow-[0_0_32px_var(--accent-soft)] sm:p-10">
+        <div
+          data-reveal
+          className="relative overflow-hidden rounded-2xl border border-accent/50 bg-panel p-7 shadow-[0_0_32px_var(--accent-soft)] sm:p-10"
+        >
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -bottom-12 -start-12 h-64 w-64 text-accent opacity-10"
