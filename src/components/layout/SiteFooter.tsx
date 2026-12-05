@@ -17,13 +17,14 @@ export function SiteFooter({
   return (
     <footer className="border-t border-line/60 bg-panel">
       <div className="mx-auto w-full max-w-7xl px-6 py-12">
-        <div className="grid gap-8 md:grid-cols-4">
-          <div>
+        {/* على الهاتف عمودان لكل سطر بدل عمود واحد: الهوية بجانب الجاهزية، ثم الاستوديو بجانب القنوات. */}
+        <div className="grid grid-cols-2 gap-x-5 gap-y-8 md:grid-cols-4 md:gap-x-8">
+          <div className="min-w-0">
             <BrandLockup name={site.name} />
             <p className="mt-4 text-sm leading-7 text-muted">{footer.intro}</p>
           </div>
 
-          <div>
+          <div className="min-w-0 max-md:order-3">
             <h2 className="text-sm font-bold text-ink">{footer.studio}</h2>
             <ul className="mt-3 space-y-2">
               {services.map((service) => (
@@ -39,7 +40,7 @@ export function SiteFooter({
             </ul>
           </div>
 
-          <div>
+          <div className="min-w-0 max-md:order-4">
             <h2 className="text-sm font-bold text-ink">{footer.channels}</h2>
             <ul className="mt-3 space-y-2">
               {CHANNEL_KEYS.map((key) => {
@@ -65,7 +66,7 @@ export function SiteFooter({
             </ul>
           </div>
 
-          <div>
+          <div className="min-w-0 max-md:order-2">
             <h2 className="text-sm font-bold text-ink">{footer.availability}</h2>
             <div className="mt-3 rounded-xl bg-panel-deep p-3 ring-1 ring-line/60">
               <span className="flex items-center gap-2">
