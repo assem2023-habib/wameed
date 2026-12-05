@@ -36,16 +36,22 @@ export function useStickyStack() {
     const paint = () => {
       frame = 0;
       const viewport = window.innerHeight;
+      // على الشاشات الصغيرة لا تثبيت (الأقسام أطول من الشاشة)،
+      // فيُبقى أثر العمق وحده: القسم يرتد إلى الخلف حين يصعد التالي فوقه.
+      const depthOnly = !desktop.matches && !reduced.matches;
 
       panels.forEach((panel, index) => {
         const inner = panel.firstElementChild as HTMLElement | null;
         if (!inner) return;
 
         const next = panels[index + 1];
-        if (!panel.hasAttribute("data-pin") || !next) {
+        const pinned = panel.hasAttribute("data-pin");
+
+        if (!next || (!pinned && !depthOnly)) {
           if (inner.style.transform) {
             inner.style.removeProperty("transform");
             inner.style.removeProperty("filter");
+            inner.style.removeProperty("opacity");
           }
           return;
         }
@@ -54,8 +60,15 @@ export function useStickyStack() {
           1,
           Math.max(0, 1 - next.getBoundingClientRect().top / viewport),
         );
-        inner.style.transform = `scale(${(1 - 0.07 * progress).toFixed(4)}) translateY(${(progress * -14).toFixed(1)}px)`;
-        inner.style.filter = `brightness(${(1 - 0.55 * progress).toFixed(3)})`;
+
+        if (pinned) {
+          inner.style.transform = `scale(${(1 - 0.07 * progress).toFixed(4)}) translateY(${(progress * -14).toFixed(1)}px)`;
+          inner.style.filter = `brightness(${(1 - 0.55 * progress).toFixed(3)})`;
+          return;
+        }
+
+        inner.style.transform = `scale(${(1 - 0.04 * progress).toFixed(4)}) translateY(${(progress * -10).toFixed(1)}px)`;
+        inner.style.opacity = (1 - 0.3 * progress).toFixed(3);
       });
     };
 
@@ -99,6 +112,7 @@ export function useStickyStack() {
         const inner = panel.firstElementChild as HTMLElement | null;
         inner?.style.removeProperty("transform");
         inner?.style.removeProperty("filter");
+        inner?.style.removeProperty("opacity");
       });
     };
   }, []);
