@@ -4,6 +4,7 @@ import { loadContent } from "./content/loadContent";
 import { resolveService } from "./content/resolveService";
 import type { Locale, SiteContent } from "./content/types";
 import { PageBackdrop } from "./components/layout/PageBackdrop";
+import { CursorLayer } from "./components/motion/CursorLayer";
 import { SiteFooter } from "./components/layout/SiteFooter";
 import { SiteHeader, type NavItem } from "./components/layout/SiteHeader";
 import { ConnectionBanner } from "./components/feedback/ConnectionBanner";
@@ -117,6 +118,7 @@ export default function App({ locale, path }: AppProps) {
       </a>
 
       <PageBackdrop />
+      <CursorLayer />
 
       <SiteHeader
         brand={content.site.name}
