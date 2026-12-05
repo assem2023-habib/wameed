@@ -1,4 +1,5 @@
 import type { SiteContent } from "../content/types";
+import { PageStack } from "../components/motion/PageStack";
 import { ProcessComparison } from "../components/process/ProcessComparison";
 import { StepTimeline } from "../components/process/StepTimeline";
 import { Icon, type IconName } from "../components/ui/Icon";
@@ -21,7 +22,7 @@ export function ProcessPage({ content }: { content: SiteContent }) {
   const copy = content.pages.process;
 
   return (
-    <>
+    <PageStack>
       <section className="relative mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
         <div className="mx-auto flex max-w-5xl flex-col items-center gap-6 text-center" data-reveal-group>
           <span
@@ -189,6 +190,6 @@ export function ProcessPage({ content }: { content: SiteContent }) {
           </div>
         </div>
       </section>
-    </>
+    </PageStack>
   );
 }

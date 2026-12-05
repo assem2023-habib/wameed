@@ -2,6 +2,7 @@ import { useState } from "react";
 
 import type { SiteContent } from "../content/types";
 import { ProjectCard } from "../components/projects/ProjectCard";
+import { PageStack } from "../components/motion/PageStack";
 import { ProjectFilters } from "../components/projects/ProjectFilters";
 import { Icon } from "../components/ui/Icon";
 import { localizeUrl } from "../routes/locale";
@@ -16,7 +17,7 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
       : copy.projects.filter((project) => project.category === active);
 
   return (
-    <>
+    <PageStack>
       <section className="relative mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
         <div
           aria-hidden="true"
@@ -157,6 +158,6 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
           </div>
         </div>
       </section>
-    </>
+    </PageStack>
   );
 }

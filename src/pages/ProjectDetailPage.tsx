@@ -1,4 +1,5 @@
 import type { Project, SiteContent } from "../content/types";
+import { PageStack } from "../components/motion/PageStack";
 import { ProjectPreview } from "../components/projects/ProjectPreview";
 import { Icon } from "../components/ui/Icon";
 import { localizeUrl } from "../routes/locale";
@@ -19,7 +20,7 @@ export function ProjectDetailPage({
   const copy = content.pages.projectDetail;
 
   return (
-    <>
+    <PageStack>
       <section className="mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
         <a
           data-reveal
@@ -206,7 +207,7 @@ export function ProjectDetailPage({
           </div>
         </div>
       </section>
-    </>
+    </PageStack>
   );
 }
 

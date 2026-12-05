@@ -1,4 +1,5 @@
 import type { SiteContent } from "../content/types";
+import { PageStack } from "../components/motion/PageStack";
 import { MemberCard } from "../components/team/MemberCard";
 import { ProcessSummary } from "../components/team/ProcessSummary";
 import { TeamCharter } from "../components/team/TeamCharter";
@@ -18,7 +19,7 @@ export function TeamPage({ content }: { content: SiteContent }) {
   const fill = (text: string) => text.replaceAll("{count}", String(count));
 
   return (
-    <>
+    <PageStack>
       <section className="mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
         <div className="flex flex-wrap items-center justify-between gap-3" data-reveal-group>
           <span
@@ -219,6 +220,6 @@ export function TeamPage({ content }: { content: SiteContent }) {
           </div>
         </div>
       </section>
-    </>
+    </PageStack>
   );
 }

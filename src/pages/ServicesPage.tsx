@@ -1,4 +1,5 @@
 import type { SiteContent } from "../content/types";
+import { PageStack } from "../components/motion/PageStack";
 import { EngagementOptions } from "../components/services/EngagementOptions";
 import { QualitySection } from "../components/services/QualitySection";
 import { ServiceCard } from "../components/services/ServiceCard";
@@ -12,7 +13,7 @@ export function ServicesPage({ content }: { content: SiteContent }) {
     content.site.channelLinks?.whatsapp ?? localizeUrl("/#contact", content.locale);
 
   return (
-    <>
+    <PageStack>
       <section className="relative mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
         <div
           aria-hidden="true"
@@ -195,6 +196,6 @@ export function ServicesPage({ content }: { content: SiteContent }) {
           </div>
         </div>
       </section>
-    </>
+    </PageStack>
   );
 }

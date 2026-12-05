@@ -2,6 +2,7 @@ import { useEffect } from "react";
 
 import { relatedServices } from "../content/resolveService";
 import type { ServiceDetail, SiteContent } from "../content/types";
+import { PageStack } from "../components/motion/PageStack";
 import { Icon, type IconName } from "../components/ui/Icon";
 import { localizeUrl } from "../routes/locale";
 import { servicePath } from "../routes/services";
@@ -46,7 +47,7 @@ export function ServiceDetailPage({
   useDocumentMeta(service);
 
   return (
-    <>
+    <PageStack>
       <section className="relative mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
         <div
           aria-hidden="true"
@@ -285,7 +286,7 @@ export function ServiceDetailPage({
           </div>
         </div>
       </section>
-    </>
+    </PageStack>
   );
 }
 
