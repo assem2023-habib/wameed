@@ -1,0 +1,392 @@
+{
+  "meta": {
+    "title": "ساما الشومري | مطوّرة تطبيقات Flutter",
+    "description": "بورتفوليو ساما الشومري، مطوّرة Flutter ومهندسة تقانة معلومات: تطبيقات جوال متجاوبة، دمج ذكاء اصطناعي، لوحات تحكم، ونقاط بيع."
+  },
+  "nav": {
+    "brand": "ساما",
+    "brandSub": "FLUTTER DEVELOPER",
+    "items": [
+      { "id": "p1", "label": "الرئيسية" },
+      { "id": "p2", "label": "من أنا" },
+      { "id": "p3", "label": "المهارات" },
+      { "id": "p4", "label": "الخدمات" },
+      { "id": "p5", "label": "المشاريع" },
+      { "id": "p6", "label": "التواصل" }
+    ],
+    "cta": "تواصل معي",
+    "menu": "القائمة",
+    "theme": { "light": "الوضع الفاتح", "dark": "الوضع الداكن", "switchLabel": "تبديل المظهر" },
+    "language": { "label": "English", "short": "EN" }
+  },
+  "hero": {
+    "eyebrow": "FLUTTER DEVELOPER · AS-SUWAYDA",
+    "titleBefore": "أبني تطبيقات جوال بـ",
+    "titleAfter": "حقيقي",
+    "typewriterWords": ["ذكاء", "سرعة", "دقة", "وضوح"],
+    "role": "App Developer | Information Technology Engineer",
+    "lead": "مطوّرة Flutter بخبرة تجمع العمل الحر والعمل داخل شركة، أحوّل فكرتك إلى تطبيق متجاوب وموثوق، وأدمج فيه الذكاء الاصطناعي حين يخدم المستخدم فعلًا.",
+    "actions": {
+      "primary": "ابدأ مشروعك",
+      "secondary": "استعرض أعمالي",
+      "cv": "تحميل السيرة الذاتية"
+    },
+    "stats": [
+      { "id": "freelance", "count": 4, "suffix": "+", "label": "سنوات عمل حر" },
+      { "id": "fatoorah", "count": 2.5, "decimals": 1, "label": "سنة في Fatoorah" },
+      { "id": "projects", "count": 10, "label": "مشاريع منفّذة" }
+    ],
+    "phone": {
+      "title": "Smart Assistant",
+      "status": "● online",
+      "question": "اقترح لي وجبة خفيفة من القائمة",
+      "answer": "جرّب سلطة الدجاج المشوي، خفيفة وسريعة التحضير.",
+      "composer": "اكتب رسالتك...",
+      "chips": ["Flutter", "Gemini · OpenAI", "Clean Architecture"]
+    },
+    "scrollHint": "SCROLL"
+  },
+  "about": {
+    "eyebrow": "ABOUT · 02",
+    "titleLead": "من أنا؟",
+    "titleAccent": "وماذا أفعل",
+    "summary": "مطوّرة Flutter ومهندسة تقانة معلومات، أعمل على التطبيقات المتجاوبة وربط الـ API وإدارة الحالة والمعماريات القابلة للتوسع، وأدمج ميزات الذكاء الاصطناعي (LLMs وML Kit) لتحسين تجربة المستخدم، مع تركيز على التنفيذ النظيف والتعاون وتسليم حلول موثوقة.",
+    "timeline": [
+      {
+        "id": "fatoorah",
+        "role": "مطوّرة تطبيقات",
+        "org": "Fatoorah",
+        "period": "2024 – PRESENT",
+        "note": "تطوير وصيانة تطبيقات Flutter وDart، منها Fatoorah POS لإدارة نقاط البيع، مع واجهات متجاوبة وربط API وإدارة حالة، والاستعانة بأدوات الذكاء الاصطناعي في تسريع العمل وتصحيح الأخطاء."
+      },
+      {
+        "id": "freelance",
+        "role": "مطوّرة مستقلة",
+        "org": "عمل حر",
+        "period": "2022 – PRESENT",
+        "note": "عمل مباشر مع العملاء من فهم المتطلبات إلى التسليم، وبناء تطبيقات ولوحات تحكم، ودمج OpenAI وGemini في تطبيقات Flutter."
+      },
+      {
+        "id": "support",
+        "role": "دعم فني",
+        "org": "خدمة العملاء",
+        "period": "2023",
+        "note": "مساعدة المستخدمين في حل مشكلات البرمجيات والعتاد عبر الهاتف والمحادثة والحضور، وتثبيت وإعداد البرامج والأنظمة."
+      }
+    ],
+    "profile": {
+      "name": "Sama Alshoumary",
+      "role": "APP DEVELOPER · IT ENGINEER",
+      "location": "As-Suwayda, Syria",
+      "email": "Alshomarysama@gmail.com",
+      "university": "University of Latakia · 2021–2025",
+      "badges": ["Flutter", "Dart", "BLoC", "GetX", "REST"]
+    }
+  },
+  "skills": {
+    "eyebrow": "SKILLS · 03",
+    "titleLead": "أدواتي",
+    "titleAccent": "وتقنياتي",
+    "note": "من لغات البرمجة إلى المعماريات وخدمات الذكاء الاصطناعي: الأدوات التي أبني بها تطبيقات سريعة وسهلة الصيانة.",
+    "stats": [
+      { "id": "fields", "count": 6, "label": "مجالات" },
+      { "id": "tools", "count": 31, "suffix": "+", "label": "أداة وتقنية" }
+    ],
+    "groups": [
+      {
+        "id": "ai",
+        "title": "الذكاء الاصطناعي والأدوات",
+        "titleAlt": "AI Integrations & Tools",
+        "items": ["OpenAI API", "Gemini API", "Google ML Kit", "Prompt Engineering", "GitHub Copilot", "ChatGPT"]
+      },
+      {
+        "id": "programming",
+        "title": "البرمجة",
+        "titleAlt": "Programming",
+        "items": ["Dart", "C++", "Java", "MySQL"]
+      },
+      {
+        "id": "flutter",
+        "title": "Flutter وإدارة الحالة",
+        "titleAlt": "State Management",
+        "items": ["Flutter", "BLoC", "GetX", "Provider"]
+      },
+      {
+        "id": "architecture",
+        "title": "المعمارية",
+        "titleAlt": "Architecture",
+        "items": ["MVC", "MVVM", "Clean Architecture"]
+      },
+      {
+        "id": "networking",
+        "title": "الشبكات والبيانات",
+        "titleAlt": "Networking & Data",
+        "items": ["Dio", "HTTP", "REST API", "Shared Preferences", "SQFLite", "Hive"]
+      },
+      {
+        "id": "ui",
+        "title": "الواجهات وأخرى",
+        "titleAlt": "UI/UX & Other",
+        "items": ["Responsive UI", "Material Design", "JSON Serialization", "Error Handling", "Payments", "FCM & Notifications", "Git", "GitHub"]
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "SERVICES · 04",
+    "titleLead": "ماذا",
+    "titleAccent": "أقدّم لك",
+    "note": "أعمل مباشرة مع العملاء من الفكرة حتى التسليم، وهذه طريقة العمل:",
+    "steps": [
+      { "id": "discover", "title": "فهم المتطلبات", "note": "نجلس معًا لنحوّل فكرتك إلى متطلبات واضحة." },
+      { "id": "advise", "title": "توصية تقنية", "note": "أقترح الحل الأنسب بناءً على احتياجك." },
+      { "id": "build", "title": "التطوير والتسليم", "note": "بناء التطبيق وتسليمه ضمن المواعيد المتفق عليها." },
+      { "id": "care", "title": "التحسين والمتابعة", "note": "إصلاح وتطوير مستمر بعد التسليم." }
+    ],
+    "items": [
+      {
+        "id": "flutter-apps",
+        "title": "تطبيقات جوال بـ Flutter",
+        "summary": "واجهات متجاوبة وربط API وإدارة حالة بمعمارية نظيفة قابلة للتوسع.",
+        "points": [
+          "واجهات متجاوبة تعمل على أحجام الشاشات المختلفة",
+          "ربط مع REST API وتخزين محلي (Shared Preferences وSQFLite وHive)",
+          "إدارة حالة بـ BLoC أو GetX أو Provider بحسب حاجة المشروع",
+          "معمارية MVC أو MVVM أو Clean Architecture",
+          "إشعارات FCM وبوابات الدفع عند الحاجة"
+        ],
+        "chips": ["Flutter", "Dart", "BLoC", "GetX", "Provider", "Dio", "REST API"],
+        "example": "Fatoorah POS · Zawada · Plug Cars"
+      },
+      {
+        "id": "ai",
+        "title": "دمج الذكاء الاصطناعي",
+        "summary": "روبوتات محادثة وتوليد محتوى وبحث ذكي عبر OpenAI وGemini وML Kit.",
+        "points": [
+          "روبوت محادثة داخل التطبيق بواجهة سريعة الاستجابة",
+          "توليد محتوى آلي",
+          "بحث ذكي يفهم الاستعلامات بلغة طبيعية",
+          "صياغة الأوامر (Prompt Engineering) للحصول على إجابات أدق"
+        ],
+        "chips": ["OpenAI API", "Gemini API", "Google ML Kit", "Prompt Engineering"],
+        "example": "AI Smart Assistant · البحث الذكي في Zawada"
+      },
+      {
+        "id": "dashboards",
+        "title": "لوحات تحكم وأنظمة إدارة",
+        "summary": "لوحات تدعم تطبيقات الجوال، وتطبيقات ويندوز للمخزون والعضويات.",
+        "points": [
+          "لوحة إدارة مرتبطة بتطبيق الجوال",
+          "تسجيل الموظفين والعملاء وإدارة المخزون",
+          "إدارة العضويات وتسجيل الدورات وشؤون العاملين",
+          "تطبيقات ويندوز لحاجات الأنشطة التي تعمل من مكان واحد"
+        ],
+        "chips": ["Dashboard", "Windows", "MySQL", "REST API"],
+        "example": "Private Commerce Dashboard · Danac · نادي الفيحاء"
+      },
+      {
+        "id": "commerce",
+        "title": "نقاط البيع والتجارة",
+        "summary": "تطبيقات POS وحلول تجارية خاصة من التطبيق إلى لوحة الإدارة.",
+        "points": [
+          "إدارة عمليات البيع اليومية",
+          "تطبيق جوال مع لوحة إدارة لحل تجاري متكامل",
+          "إدارة الطلبات والحجوزات",
+          "دعم الدفع الإلكتروني"
+        ],
+        "chips": ["POS", "Payments", "Orders", "Dashboard"],
+        "example": "Fatoorah POS · Kbsh · Private Commerce · Animal Slaughtering"
+      },
+      {
+        "id": "maintenance",
+        "title": "صيانة وتطوير مستمر",
+        "summary": "تصحيح الأخطاء وتحسينات متتابعة بعد التسليم.",
+        "points": [
+          "تصحيح الأخطاء ومعالجة مشكلات إدارة الحالة المعقدة",
+          "تحسين الشيفرة وتنظيفها",
+          "تحسينات وميزات جديدة بعد التسليم",
+          "معالجة الأخطاء بحيث لا ينهار التطبيق أمام المستخدم"
+        ],
+        "chips": ["Debugging", "Error Handling", "Git", "GitHub"],
+        "example": "تطبيقات الشركة والعملاء بعد إطلاقها"
+      },
+      {
+        "id": "consulting",
+        "title": "استشارة تقنية",
+        "summary": "توصيات وإرشاد تقني مبني على متطلبات مشروعك.",
+        "points": [
+          "فهم المتطلبات وتحويلها إلى حل تقني قابل للتنفيذ",
+          "توصية بالمعمارية والتقنيات المناسبة لمشروعك",
+          "توضيح الخيارات وما يترتب عليها قبل البدء",
+          "التسليم ضمن المواعيد المتفق عليها"
+        ],
+        "chips": ["MVC", "MVVM", "Clean Architecture"],
+        "example": "خطوة «توصية تقنية» في طريقة العمل"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "PROJECTS · 05",
+    "titleLead": "مشاريع",
+    "titleAccent": "نُفّذت فعليًا",
+    "items": [
+      {
+        "id": "ai-assistant",
+        "indexLabel": "01",
+        "type": "MOBILE · AI",
+        "platform": "جوال",
+        "title": "AI Smart Assistant App",
+        "summary": "تطبيق Flutter بواجهة محادثة ذكية عبر OpenAI وGemini.",
+        "description": "تطبيق جوال مبني بـ Flutter يستخدم واجهات REST (OpenAI/Gemini) ليقدّم للمستخدم واجهة محادثة ذكية متجاوبة.",
+        "hue": 200
+      },
+      {
+        "id": "zawada",
+        "indexLabel": "02",
+        "type": "MOBILE · AI",
+        "platform": "جوال",
+        "title": "Zawada App",
+        "summary": "تطبيقان منفصلان (زبون/سائق ومطعم/إدارة) مع بحث ذكي.",
+        "description": "مشروع تطبيقات جوال يضم تطبيقين منفصلين: تطبيق للزبون والسائق، وتطبيق للمطعم والإدارة. دُمج فيه بحث ذكي بالذكاء الاصطناعي يساعد المستخدمين على إيجاد أصناف القائمة عبر استعلامات بلغة طبيعية.",
+        "hue": 260,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.zawada.zawada"
+      },
+      {
+        "id": "fatoorah-pos",
+        "indexLabel": "03",
+        "type": "MOBILE · POS",
+        "platform": "جوال",
+        "where": "السعودية · شركة Fatoorah",
+        "title": "Fatoorah POS",
+        "summary": "تطبيق نقاط بيع لإدارة عمليات البيع لشركة Fatoorah.",
+        "description": "تطبيق نقاط بيع (POS) لإدارة عمليات البيع لشركة Fatoorah في السعودية، وهو من الأعمال التي نُفّذت خلال العمل في الشركة.",
+        "hue": 160,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app"
+      },
+      {
+        "id": "kbsh",
+        "indexLabel": "04",
+        "type": "MOBILE · ORDERS",
+        "platform": "جوال",
+        "where": "السعودية",
+        "title": "Kbsh App",
+        "summary": "تطبيق لإدارة جميع طلبات Kbsh في السعودية.",
+        "description": "تطبيق لإدارة جميع طلبات Kbsh في السعودية.",
+        "hue": 100,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.kbshapp.android"
+      },
+      {
+        "id": "private-commerce",
+        "indexLabel": "05",
+        "type": "MOBILE · DASHBOARD",
+        "platform": "جوال + لوحة تحكم",
+        "title": "Private Commerce App & Dashboard",
+        "summary": "حل تجاري خاص: تطبيق جوال ولوحة تحكم للإدارة.",
+        "description": "حل تجاري خاص يتكوّن من تطبيق جوال ولوحة تحكم لإدارة النشاط.",
+        "hue": 225
+      },
+      {
+        "id": "plug-cars",
+        "indexLabel": "06",
+        "type": "MOBILE",
+        "platform": "جوال",
+        "where": "العراق · شركة Al-Qabis",
+        "title": "Plug Cars",
+        "summary": "تطبيق لتأجير السيارات وبيعها لشركة Al-Qabis في العراق.",
+        "description": "تطبيق جوال لشركة Al-Qabis في العراق يدعم عمليات تأجير السيارات وبيعها.",
+        "hue": 30,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar"
+      },
+      {
+        "id": "slaughter",
+        "indexLabel": "07",
+        "type": "APP · BOOKING",
+        "platform": "تطبيق",
+        "where": "السعودية",
+        "title": "Animal Slaughtering App",
+        "summary": "تطبيق لحجز طلبات الذبح في السعودية.",
+        "description": "تطبيق لحجز طلبات الذبح في السعودية.",
+        "hue": 330
+      },
+      {
+        "id": "shahrazad",
+        "indexLabel": "08",
+        "type": "MOBILE",
+        "platform": "جوال",
+        "title": "Shahrazad App",
+        "summary": "مشروع تطبيق جوال ثانوي.",
+        "description": "مشروع تطبيق جوال ثانوي (Shahrazad).",
+        "hue": 55
+      },
+      {
+        "id": "danac",
+        "indexLabel": "09",
+        "type": "WINDOWS",
+        "platform": "ويندوز",
+        "title": "Danac Warehouse Management System",
+        "summary": "تطبيق ويندوز لتسجيل الموظفين والعملاء وإدارة المخزون.",
+        "description": "تطبيق ويندوز لتسجيل الموظفين والعملاء وإدارة المخزون.",
+        "hue": 290
+      },
+      {
+        "id": "fayhaa",
+        "indexLabel": "10",
+        "type": "WINDOWS",
+        "platform": "ويندوز",
+        "where": "نادي الفيحاء الرياضي",
+        "title": "Al-Fayhaa Sports Club Management System",
+        "summary": "تطبيق ويندوز للعضويات وتسجيل الدورات وإدارة الموظفين.",
+        "description": "تطبيق ويندوز لإدارة العضويات وتسجيل الدورات وشؤون العاملين في نادي الفيحاء الرياضي.",
+        "hue": 130
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "EDUCATION & CONTACT · 06",
+    "titleLead": "عندك فكرة؟",
+    "titleAccent": "لنبدأ بها",
+    "summary": "أخبرني بما تريد بناءه، وسأعود إليك بخطة واضحة. أرسل رسالة قصيرة من النموذج أو راسلني مباشرة.",
+    "form": {
+      "nameLabel": "الاسم",
+      "namePlaceholder": "اسمك",
+      "messageLabel": "ما فكرتك؟",
+      "messagePlaceholder": "اكتب نبذة عن المشروع...",
+      "submit": "أرسل عبر البريد",
+      "hint": "سيفتح تطبيق البريد لديك والرسالة جاهزة.",
+      "errorRequired": "أكمل الاسم والرسالة أولًا.",
+      "copyLabel": "Alshomarysama@gmail.com",
+      "copiedLabel": "تم النسخ ✓"
+    },
+    "channels": {
+      "email": "نسخ البريد",
+      "linkedin": "LinkedIn",
+      "cv": "CV · PDF"
+    },
+    "education": [
+      {
+        "id": "it-degree",
+        "degree": "هندسة تقانة المعلومات (هندسة البرمجيات)",
+        "institution": "جامعة اللاذقية، اللاذقية",
+        "period": "2021 – 2025"
+      },
+      {
+        "id": "high-school",
+        "degree": "الشهادة الثانوية العامة (الفرع العلمي)",
+        "institution": "اللاذقية",
+        "period": "2019 – 2020"
+      }
+    ],
+    "backToTop": "العودة إلى الأعلى"
+  },
+  "modal": {
+    "close": "إغلاق",
+    "platform": "المنصة",
+    "where": "الجهة",
+    "openStore": "فتح في Google Play",
+    "startProject": "ابدأ مشروعك",
+    "serviceTag": "SERVICE",
+    "examples": "أمثلة من أعمالي:",
+    "defaultArt": "صورة افتراضية"
+  },
+  "cvHref": "/team/sama/Sama_Alshoumary_CV.pdf",
+  "email": "Alshomarysama@gmail.com"
+}

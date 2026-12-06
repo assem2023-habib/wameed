@@ -23,6 +23,7 @@ import { ProjectsPage } from "./pages/ProjectsPage";
 import { ServicesPage } from "./pages/ServicesPage";
 import { StatesPage } from "./pages/StatesPage";
 import { TeamPage } from "./pages/TeamPage";
+import { SamaPortfolioPage } from "./pages/SamaPortfolioPage";
 import { localizeUrl } from "./routes/locale";
 import { parseServicePath } from "./routes/services";
 
@@ -107,6 +108,11 @@ export default function App({ locale, path }: AppProps) {
 
     return () => window.clearTimeout(timer);
   }, [path]);
+
+  // شاشة ساما بورتفوليو مستقل: بلا ترويسة وميض أو تذييل أو خلفية أو مؤشر برق.
+  if (path === "/sama") {
+    return <SamaPortfolioPage locale={locale} />;
+  }
 
   return (
     <>

@@ -11,16 +11,25 @@ const AVATAR_ICONS: Record<string, IconName> = {
 const PHOTO_CLIP =
   "polygon(33% 7%, 67% 7%, 93% 33%, 93% 67%, 67% 93%, 33% 93%, 7% 67%, 7% 33%)";
 
+export interface MemberLinks {
+  portfolio?: { href: string; label: string };
+  cv?: { href: string; label: string };
+}
+
 export function MemberCard({
   profile,
   name,
   photo,
+  links,
 }: {
   profile: TeamProfile;
   name: string;
   photo?: string;
+  links?: MemberLinks;
 }) {
   const tilt = useTilt<HTMLElement>();
+  const linkClass =
+    "inline-flex items-center gap-1.5 rounded-full border border-accent/40 px-2.5 py-1 font-mono text-[10px] font-bold text-accent transition-colors hover:bg-accent/10";
 
   return (
     <article
@@ -128,6 +137,23 @@ export function MemberCard({
           </ul>
         </div>
       </div>
+
+      {links?.portfolio || links?.cv ? (
+        <div className="mt-3 flex flex-wrap items-center gap-1.5">
+          {links.portfolio ? (
+            <a className={linkClass} href={links.portfolio.href}>
+              <Icon name="grid" className="h-3 w-3" />
+              {links.portfolio.label}
+            </a>
+          ) : null}
+          {links.cv ? (
+            <a className={linkClass} href={links.cv.href} download="Sama_Alshoumary_CV.pdf">
+              <Icon name="arrow" className="h-3 w-3" />
+              {links.cv.label}
+            </a>
+          ) : null}
+        </div>
+      ) : null}
 
       <div className="mt-4 flex items-center justify-between border-t border-line/60 pt-3">
         <span className="flex items-center gap-1.5 text-[10px] text-muted">

@@ -1013,7 +1013,11 @@
               "Adding AI capabilities (OpenAI / Gemini / ML Kit) inside the app"
             ],
             "leadLabel": "Mobile App Developer",
-            "coreTag": "SAMA_CORE // 02"
+            "coreTag": "SAMA_CORE // 02",
+            "portfolioHref": "/sama",
+            "portfolioLabel": "View portfolio",
+            "cvHref": "/team/sama/Sama_Alshoumary_CV.pdf",
+            "cvLabel": "Download CV"
           },
           {
             "memberId": "haidar",

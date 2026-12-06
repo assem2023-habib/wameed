@@ -31,6 +31,7 @@ function routesFor(locale) {
     "/projects",
     ...copy.pages.projects.projects.map((project) => `/projects/${project.id}`),
     "/team",
+    "/sama",
     "/process",
     "/contact",
     "/demo",

@@ -1,0 +1,337 @@
+/* توكنات ساما: مقيّدة بنطاق الصفحة حتى لا تلمس بقية شاشات وميض. */
+
+.sama-scope {
+  --ink: #0a1128;
+  --ink-2: #101a3a;
+  --text: #eaf0ff;
+  --muted: #9aa8cc;
+  --line: rgba(160, 185, 255, 0.16);
+  --accent: #22e4ff;
+  --accent-ink: #04121f;
+  --accent-2: #8b7bff;
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+  --display: "Reem Kufi", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --body: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --nav-h: 76px;
+
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: var(--ink);
+  color: var(--text);
+  font: 400 1.05rem/1.8 var(--body);
+  -webkit-font-smoothing: antialiased;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] .sama-scope {
+  --ink: #f4f7ff;
+  --ink-2: #ffffff;
+  --text: #0a1128;
+  --muted: #4b5878;
+  --line: rgba(10, 17, 40, 0.14);
+  --accent: #0a84c9;
+  --accent-ink: #ffffff;
+  --accent-2: #6a4dff;
+  --shadow: 0 30px 70px rgba(30, 50, 110, 0.18);
+  color-scheme: light;
+}
+
+.sama-scope *,
+.sama-scope *::before,
+.sama-scope *::after {
+  box-sizing: border-box;
+}
+
+.sama-scope h1,
+.sama-scope h2 {
+  font-family: var(--display);
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.sama-scope p {
+  margin: 0;
+}
+
+.sama-scope a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.sama-scope :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.sama-scope .s-accent {
+  color: var(--accent);
+}
+
+/* ===== الشريط ===== */
+.sama-scope .s-nav {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 40;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 max(24px, env(safe-area-inset-right, 0px)) 0 max(24px, env(safe-area-inset-left, 0px));
+  background: var(--ink);
+  border-bottom: 1px solid var(--line);
+  transition: background-color 0.6s, border-color 0.6s;
+}
+
+.sama-scope .s-nav.is-clear {
+  background: transparent;
+  border-color: transparent;
+}
+
+.sama-scope .s-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 700 1.5rem var(--display);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.sama-scope .s-logo-mark {
+  display: block;
+  width: 24px;
+  height: 46px;
+}
+
+.sama-scope .s-logo small {
+  display: block;
+  font: 500 0.62rem var(--mono);
+  letter-spacing: 0.22em;
+  color: var(--accent);
+  line-height: 1;
+  margin-top: 3px;
+}
+
+.sama-scope .s-links {
+  display: flex;
+  gap: 4px;
+}
+
+.sama-scope .s-links button {
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 99px;
+  background: transparent;
+  font: 500 0.92rem var(--body);
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.3s, background-color 0.3s;
+}
+
+.sama-scope .s-links button:hover {
+  color: var(--text);
+}
+
+.sama-scope .s-links button[aria-current="true"] {
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+.sama-scope .s-nav-end {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sama-scope .s-theme,
+.sama-scope .s-lang {
+  min-width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
+  font: 500 0.78rem var(--mono);
+  cursor: pointer;
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s;
+}
+
+.sama-scope .s-theme {
+  width: 44px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.sama-scope .s-theme:hover {
+  border-color: var(--accent);
+  transform: rotate(35deg);
+}
+
+.sama-scope .s-theme svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.sama-scope .s-theme .moon {
+  display: none;
+}
+
+:root[data-theme="light"] .sama-scope .s-theme .sun {
+  display: none;
+}
+
+:root[data-theme="light"] .sama-scope .s-theme .moon {
+  display: block;
+}
+
+/* نقاط التنقل بين اللوحات */
+.sama-scope .s-dots {
+  position: fixed;
+  z-index: 41;
+  inset-inline-start: 24px;
+  top: 50%;
+  translate: 0 -50%;
+  display: grid;
+  gap: 10px;
+}
+
+.sama-scope .s-dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1.5px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  background: transparent;
+  cursor: pointer;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s;
+}
+
+.sama-scope .s-dot:hover {
+  transform: scale(1.35);
+}
+
+.sama-scope .s-dot[aria-current="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 10px var(--accent);
+}
+
+/* ===== الأزرار بملء من نقطة الدخول ===== */
+.sama-scope .s-btn {
+  --btn-bg: var(--accent);
+  --btn-fg: var(--accent-ink);
+  --btn-border: var(--accent);
+  --btn-fill-bg: var(--ink-2);
+  --btn-fill-fg: var(--accent);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 30px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1.5px solid var(--btn-border);
+  border-radius: 99px;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font: 600 1.05rem var(--body);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sama-scope .s-btn.s-ghost {
+  --btn-bg: transparent;
+  --btn-fg: var(--text);
+  --btn-border: var(--line);
+  --btn-fill-bg: var(--accent);
+  --btn-fill-fg: var(--accent-ink);
+}
+
+.sama-scope .s-btn-label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sama-scope .s-btn-label svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sama-scope .s-btn-fill {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--btn-fill-bg);
+  color: var(--btn-fill-fg);
+  clip-path: circle(0 at 50% 50%);
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .sama-scope {
+    --nav-h: 64px;
+  }
+
+  .sama-scope .s-nav {
+    padding: 0 16px;
+    gap: 8px;
+  }
+
+  .sama-scope .s-links,
+  .sama-scope .s-dots {
+    display: none;
+  }
+
+  .sama-scope .s-logo {
+    gap: 8px;
+    font-size: 1.25rem;
+  }
+
+  .sama-scope .s-logo small {
+    display: none;
+  }
+
+  .sama-scope .s-logo-mark {
+    width: 20px;
+    height: 40px;
+  }
+
+  .sama-scope .s-theme {
+    width: 40px;
+    height: 40px;
+  }
+
+  .sama-scope .s-nav .s-btn {
+    min-height: 42px;
+    padding: 0 16px;
+    font-size: 0.92rem;
+  }
+
+  .sama-scope .s-nav .s-btn svg {
+    display: none;
+  }
+}

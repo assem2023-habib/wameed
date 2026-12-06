@@ -1,0 +1,392 @@
+{
+  "meta": {
+    "title": "Sama Alshoumary | Flutter App Developer",
+    "description": "Portfolio of Sama Alshoumary, Flutter developer and information technology engineer: responsive mobile apps, AI integrations, dashboards and point-of-sale systems."
+  },
+  "nav": {
+    "brand": "Sama",
+    "brandSub": "FLUTTER DEVELOPER",
+    "items": [
+      { "id": "p1", "label": "Home" },
+      { "id": "p2", "label": "About" },
+      { "id": "p3", "label": "Skills" },
+      { "id": "p4", "label": "Services" },
+      { "id": "p5", "label": "Projects" },
+      { "id": "p6", "label": "Contact" }
+    ],
+    "cta": "Get in touch",
+    "menu": "Menu",
+    "theme": { "light": "Light mode", "dark": "Dark mode", "switchLabel": "Switch theme" },
+    "language": { "label": "العربية", "short": "AR" }
+  },
+  "hero": {
+    "eyebrow": "FLUTTER DEVELOPER · AS-SUWAYDA",
+    "titleBefore": "I build mobile apps with real",
+    "titleAfter": "",
+    "typewriterWords": ["intelligence", "speed", "precision", "clarity"],
+    "role": "App Developer | Information Technology Engineer",
+    "lead": "A Flutter developer with both freelance and in-house experience. I turn an idea into a responsive, dependable app, and add AI only where it genuinely serves the user.",
+    "actions": {
+      "primary": "Start your project",
+      "secondary": "See my work",
+      "cv": "Download my CV"
+    },
+    "stats": [
+      { "id": "freelance", "count": 4, "suffix": "+", "label": "years freelancing" },
+      { "id": "fatoorah", "count": 2.5, "decimals": 1, "label": "years at Fatoorah" },
+      { "id": "projects", "count": 10, "label": "projects delivered" }
+    ],
+    "phone": {
+      "title": "Smart Assistant",
+      "status": "● online",
+      "question": "Suggest a light meal from the menu",
+      "answer": "Try the grilled chicken salad — light and quick to prepare.",
+      "composer": "Write your message...",
+      "chips": ["Flutter", "Gemini · OpenAI", "Clean Architecture"]
+    },
+    "scrollHint": "SCROLL"
+  },
+  "about": {
+    "eyebrow": "ABOUT · 02",
+    "titleLead": "Who I am",
+    "titleAccent": "and what I do",
+    "summary": "A Flutter developer and information technology engineer working on responsive apps, API integration, state management and scalable architectures. I add AI features (LLMs and ML Kit) to improve the user experience, with a focus on clean implementation, collaboration and dependable delivery.",
+    "timeline": [
+      {
+        "id": "fatoorah",
+        "role": "App Developer",
+        "org": "Fatoorah",
+        "period": "2024 – PRESENT",
+        "note": "Building and maintaining Flutter and Dart apps, including Fatoorah POS for point-of-sale management, with responsive interfaces, API integration and state management, using AI tools to speed up work and fix bugs."
+      },
+      {
+        "id": "freelance",
+        "role": "Independent developer",
+        "org": "Freelance",
+        "period": "2022 – PRESENT",
+        "note": "Working directly with clients from requirements to delivery, building apps and dashboards, and integrating OpenAI and Gemini into Flutter apps."
+      },
+      {
+        "id": "support",
+        "role": "Technical support",
+        "org": "Customer service",
+        "period": "2023",
+        "note": "Helping users solve software and hardware problems by phone, chat and in person, and installing and configuring programs and systems."
+      }
+    ],
+    "profile": {
+      "name": "Sama Alshoumary",
+      "role": "APP DEVELOPER · IT ENGINEER",
+      "location": "As-Suwayda, Syria",
+      "email": "Alshomarysama@gmail.com",
+      "university": "University of Latakia · 2021–2025",
+      "badges": ["Flutter", "Dart", "BLoC", "GetX", "REST"]
+    }
+  },
+  "skills": {
+    "eyebrow": "SKILLS · 03",
+    "titleLead": "My tools",
+    "titleAccent": "and technologies",
+    "note": "From programming languages to architectures and AI services: the tools I use to build fast apps that stay easy to maintain.",
+    "stats": [
+      { "id": "fields", "count": 6, "label": "fields" },
+      { "id": "tools", "count": 31, "suffix": "+", "label": "tools & technologies" }
+    ],
+    "groups": [
+      {
+        "id": "ai",
+        "title": "AI & tooling",
+        "titleAlt": "AI Integrations & Tools",
+        "items": ["OpenAI API", "Gemini API", "Google ML Kit", "Prompt Engineering", "GitHub Copilot", "ChatGPT"]
+      },
+      {
+        "id": "programming",
+        "title": "Programming",
+        "titleAlt": "Languages & data",
+        "items": ["Dart", "C++", "Java", "MySQL"]
+      },
+      {
+        "id": "flutter",
+        "title": "Flutter & state",
+        "titleAlt": "State Management",
+        "items": ["Flutter", "BLoC", "GetX", "Provider"]
+      },
+      {
+        "id": "architecture",
+        "title": "Architecture",
+        "titleAlt": "Patterns",
+        "items": ["MVC", "MVVM", "Clean Architecture"]
+      },
+      {
+        "id": "networking",
+        "title": "Networking & data",
+        "titleAlt": "Storage",
+        "items": ["Dio", "HTTP", "REST API", "Shared Preferences", "SQFLite", "Hive"]
+      },
+      {
+        "id": "ui",
+        "title": "UI/UX & other",
+        "titleAlt": "Delivery",
+        "items": ["Responsive UI", "Material Design", "JSON Serialization", "Error Handling", "Payments", "FCM & Notifications", "Git", "GitHub"]
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "SERVICES · 04",
+    "titleLead": "What",
+    "titleAccent": "I offer",
+    "note": "I work directly with clients from idea to delivery. This is how the work moves:",
+    "steps": [
+      { "id": "discover", "title": "Understand the requirements", "note": "We sit together and turn your idea into clear requirements." },
+      { "id": "advise", "title": "Technical recommendation", "note": "I propose the fit that matches what you actually need." },
+      { "id": "build", "title": "Build & deliver", "note": "The app is built and handed over within the agreed dates." },
+      { "id": "care", "title": "Refine & follow up", "note": "Fixes and steady improvements after delivery." }
+    ],
+    "items": [
+      {
+        "id": "flutter-apps",
+        "title": "Flutter mobile apps",
+        "summary": "Responsive interfaces, API integration and clean, scalable state management.",
+        "points": [
+          "Responsive interfaces that hold up across screen sizes",
+          "REST API integration and local storage (Shared Preferences, SQFLite and Hive)",
+          "State management with BLoC, GetX or Provider to suit the project",
+          "MVC, MVVM or Clean Architecture",
+          "FCM notifications and payment gateways when needed"
+        ],
+        "chips": ["Flutter", "Dart", "BLoC", "GetX", "Provider", "Dio", "REST API"],
+        "example": "Fatoorah POS · Zawada · Plug Cars"
+      },
+      {
+        "id": "ai",
+        "title": "AI integration",
+        "summary": "Chat assistants, generated content and smart search through OpenAI, Gemini and ML Kit.",
+        "points": [
+          "An in-app chat assistant with a responsive interface",
+          "Automated content generation",
+          "Smart search that understands natural-language queries",
+          "Prompt engineering for more accurate answers"
+        ],
+        "chips": ["OpenAI API", "Gemini API", "Google ML Kit", "Prompt Engineering"],
+        "example": "AI Smart Assistant · smart search in Zawada"
+      },
+      {
+        "id": "dashboards",
+        "title": "Dashboards & management systems",
+        "summary": "Dashboards that back mobile apps, plus Windows tools for stock and memberships.",
+        "points": [
+          "An admin dashboard connected to the mobile app",
+          "Registering staff and customers and managing stock",
+          "Membership, course registration and staff administration",
+          "Windows apps for businesses that run from one place"
+        ],
+        "chips": ["Dashboard", "Windows", "MySQL", "REST API"],
+        "example": "Private Commerce Dashboard · Danac · Al-Fayhaa Club"
+      },
+      {
+        "id": "commerce",
+        "title": "Point of sale & commerce",
+        "summary": "POS apps and tailored commerce solutions from the app to the admin dashboard.",
+        "points": [
+          "Managing day-to-day sales",
+          "A mobile app with a dashboard for one complete commerce solution",
+          "Order and booking management",
+          "Online payment support"
+        ],
+        "chips": ["POS", "Payments", "Orders", "Dashboard"],
+        "example": "Fatoorah POS · Kbsh · Private Commerce · Animal Slaughtering"
+      },
+      {
+        "id": "maintenance",
+        "title": "Maintenance & steady improvement",
+        "summary": "Bug fixes and continuous enhancements after delivery.",
+        "points": [
+          "Fixing bugs and untangling complex state-management issues",
+          "Cleaning up and refining the code",
+          "New features and improvements after delivery",
+          "Error handling so the app never collapses in front of the user"
+        ],
+        "chips": ["Debugging", "Error Handling", "Git", "GitHub"],
+        "example": "Company and client apps after launch"
+      },
+      {
+        "id": "consulting",
+        "title": "Technical consulting",
+        "summary": "Recommendations and technical guidance grounded in your project's requirements.",
+        "points": [
+          "Turning requirements into a solution that can actually be built",
+          "Advice on the architecture and technologies that fit your project",
+          "Clear trade-offs before any work starts",
+          "Delivery within the agreed dates"
+        ],
+        "chips": ["MVC", "MVVM", "Clean Architecture"],
+        "example": "The “technical recommendation” step in how I work"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "PROJECTS · 05",
+    "titleLead": "Work",
+    "titleAccent": "actually shipped",
+    "items": [
+      {
+        "id": "ai-assistant",
+        "indexLabel": "01",
+        "type": "MOBILE · AI",
+        "platform": "Mobile",
+        "title": "AI Smart Assistant App",
+        "summary": "A Flutter app with a smart chat interface over OpenAI and Gemini.",
+        "description": "A Flutter mobile app that uses REST APIs (OpenAI/Gemini) to give the user a responsive, intelligent chat interface.",
+        "hue": 200
+      },
+      {
+        "id": "zawada",
+        "indexLabel": "02",
+        "type": "MOBILE · AI",
+        "platform": "Mobile",
+        "title": "Zawada App",
+        "summary": "Two separate apps (customer/driver and restaurant/admin) with smart search.",
+        "description": "A mobile project with two separate apps: one for customers and drivers, one for the restaurant and administration. Smart AI search helps users find menu items through natural-language queries.",
+        "hue": 260,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.zawada.zawada"
+      },
+      {
+        "id": "fatoorah-pos",
+        "indexLabel": "03",
+        "type": "MOBILE · POS",
+        "platform": "Mobile",
+        "where": "Saudi Arabia · Fatoorah",
+        "title": "Fatoorah POS",
+        "summary": "A point-of-sale app for Fatoorah's sales operations.",
+        "description": "A point-of-sale (POS) app for managing Fatoorah's sales in Saudi Arabia, built during her time at the company.",
+        "hue": 160,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app"
+      },
+      {
+        "id": "kbsh",
+        "indexLabel": "04",
+        "type": "MOBILE · ORDERS",
+        "platform": "Mobile",
+        "where": "Saudi Arabia",
+        "title": "Kbsh App",
+        "summary": "An app for managing all Kbsh orders in Saudi Arabia.",
+        "description": "An app for managing all Kbsh orders in Saudi Arabia.",
+        "hue": 100,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.kbshapp.android"
+      },
+      {
+        "id": "private-commerce",
+        "indexLabel": "05",
+        "type": "MOBILE · DASHBOARD",
+        "platform": "Mobile + dashboard",
+        "title": "Private Commerce App & Dashboard",
+        "summary": "A private commerce solution: a mobile app and a management dashboard.",
+        "description": "A private commerce solution made of a mobile app and a dashboard for running the business.",
+        "hue": 225
+      },
+      {
+        "id": "plug-cars",
+        "indexLabel": "06",
+        "type": "MOBILE",
+        "platform": "Mobile",
+        "where": "Iraq · Al-Qabis",
+        "title": "Plug Cars",
+        "summary": "A car rental and sales app for Al-Qabis in Iraq.",
+        "description": "A mobile app for Al-Qabis in Iraq, supporting car rental and car sales.",
+        "hue": 30,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar"
+      },
+      {
+        "id": "slaughter",
+        "indexLabel": "07",
+        "type": "APP · BOOKING",
+        "platform": "App",
+        "where": "Saudi Arabia",
+        "title": "Animal Slaughtering App",
+        "summary": "An app for booking slaughtering requests in Saudi Arabia.",
+        "description": "An app for booking slaughtering requests in Saudi Arabia.",
+        "hue": 330
+      },
+      {
+        "id": "shahrazad",
+        "indexLabel": "08",
+        "type": "MOBILE",
+        "platform": "Mobile",
+        "title": "Shahrazad App",
+        "summary": "A secondary mobile app project.",
+        "description": "A secondary mobile app project (Shahrazad).",
+        "hue": 55
+      },
+      {
+        "id": "danac",
+        "indexLabel": "09",
+        "type": "WINDOWS",
+        "platform": "Windows",
+        "title": "Danac Warehouse Management System",
+        "summary": "A Windows app for registering staff and customers and managing stock.",
+        "description": "A Windows app for registering staff and customers and managing stock.",
+        "hue": 290
+      },
+      {
+        "id": "fayhaa",
+        "indexLabel": "10",
+        "type": "WINDOWS",
+        "platform": "Windows",
+        "where": "Al-Fayhaa Sports Club",
+        "title": "Al-Fayhaa Sports Club Management System",
+        "summary": "A Windows app for memberships, course registration and staff.",
+        "description": "A Windows app for managing memberships, course registration and staff affairs at Al-Fayhaa Sports Club.",
+        "hue": 130
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "EDUCATION & CONTACT · 06",
+    "titleLead": "Have an idea?",
+    "titleAccent": "Let's start",
+    "summary": "Tell me what you want to build and I'll come back with a clear plan. Send a short message from the form, or write to me directly.",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "messageLabel": "What's your idea?",
+      "messagePlaceholder": "A few lines about the project...",
+      "submit": "Send by email",
+      "hint": "Your mail app opens with the message ready to send.",
+      "errorRequired": "Please fill in both the name and the message.",
+      "copyLabel": "Alshomarysama@gmail.com",
+      "copiedLabel": "Copied ✓"
+    },
+    "channels": {
+      "email": "Copy email",
+      "linkedin": "LinkedIn",
+      "cv": "CV · PDF"
+    },
+    "education": [
+      {
+        "id": "it-degree",
+        "degree": "Information Technology Engineering (Software Engineering)",
+        "institution": "University of Latakia, Latakia",
+        "period": "2021 – 2025"
+      },
+      {
+        "id": "high-school",
+        "degree": "General Secondary Certificate (Scientific)",
+        "institution": "Latakia",
+        "period": "2019 – 2020"
+      }
+    ],
+    "backToTop": "Back to top"
+  },
+  "modal": {
+    "close": "Close",
+    "platform": "Platform",
+    "where": "Client",
+    "openStore": "Open in Google Play",
+    "startProject": "Start your project",
+    "serviceTag": "SERVICE",
+    "examples": "Examples from my work:",
+    "defaultArt": "Default artwork"
+  },
+  "cvHref": "/team/sama/Sama_Alshoumary_CV.pdf",
+  "email": "Alshomarysama@gmail.com"
+}

@@ -1013,7 +1013,11 @@
               "دمج قدرات الذكاء الاصطناعي (OpenAI / Gemini / ML Kit) داخل التطبيق"
             ],
             "leadLabel": "Mobile App Developer",
-            "coreTag": "SAMA_CORE // 02"
+            "coreTag": "SAMA_CORE // 02",
+            "portfolioHref": "/sama",
+            "portfolioLabel": "عرض البورتفوليو",
+            "cvHref": "/team/sama/Sama_Alshoumary_CV.pdf",
+            "cvLabel": "تحميل السيرة"
           },
           {
             "memberId": "haidar",

@@ -1,0 +1,297 @@
+/* مؤشر القطة وبصمات النقر. يبقى عنصر المؤشر داخل نطاق ساما فيرث توكناتها. */
+
+html.sc-on,
+html.sc-on * {
+  cursor: none !important;
+}
+
+html.sc-on.sc-native,
+html.sc-on.sc-native * {
+  cursor: text !important;
+}
+
+.sama-scope .sc {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 40px;
+  height: 40px;
+  z-index: 9999;
+  pointer-events: none;
+  will-change: transform;
+  opacity: 0;
+  transition: opacity 0.25s;
+  --c-line: var(--accent);
+  --c-pink: var(--accent-2);
+  --c-face: var(--ink-2);
+  --c-pupil: var(--ink);
+  --rest: 1;
+  --u: 1px;
+}
+
+.sama-scope .sc.is-on {
+  opacity: 1;
+}
+
+.sama-scope .sc.is-hidden {
+  opacity: 0 !important;
+}
+
+.sama-scope .sc-body,
+.sama-scope .sc-pose {
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 62%;
+}
+
+.sama-scope .sc-pose {
+  transition: transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.sama-scope .sc svg {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.sama-scope .sc .sc-ear,
+.sama-scope .sc .sc-eye,
+.sama-scope .sc .sc-pupil,
+.sama-scope .sc .sc-blush {
+  transition: transform 0.15s ease-out, opacity 0.25s;
+}
+
+.sama-scope .sc .sc-head,
+.sama-scope .sc .sc-ear > polygon:first-child {
+  fill: var(--c-face);
+  stroke: var(--c-line);
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+}
+
+.sama-scope .sc .sc-inner {
+  fill: var(--c-pink);
+  opacity: 0.8;
+}
+
+.sama-scope .sc .sc-iris {
+  fill: var(--c-line);
+}
+
+.sama-scope .sc .sc-pupil {
+  fill: var(--c-pupil);
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: translate(calc(var(--lx, 0) * 1.6px), calc(var(--ly, 0) * 1.2px));
+}
+
+.sama-scope .sc .sc-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.sama-scope .sc .sc-nose {
+  fill: var(--c-pink);
+}
+
+.sama-scope .sc .sc-mouth,
+.sama-scope .sc .sc-wh {
+  fill: none;
+  stroke: var(--c-line);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sama-scope .sc .sc-mouth {
+  stroke-width: 1.4;
+}
+
+.sama-scope .sc .sc-wh {
+  stroke-width: 1.2;
+  opacity: 0.75;
+}
+
+.sama-scope .sc .sc-blush {
+  fill: var(--c-pink);
+  opacity: 0;
+}
+
+.sama-scope .sc .sc-ear-l {
+  transform-origin: 14px 16px;
+}
+
+.sama-scope .sc .sc-ear-r {
+  transform-origin: 34px 16px;
+}
+
+.sama-scope .sc.is-hover {
+  --rest: 1.2;
+}
+
+.sama-scope .sc.is-hover .sc-pose {
+  transform: scale(1.2);
+}
+
+.sama-scope .sc.is-hover .sc-blush {
+  opacity: 0.55;
+}
+
+.sama-scope .sc.is-hover .sc-pupil {
+  transform: translate(calc(var(--lx, 0) * 1.6px), calc(var(--ly, 0) * 1.2px)) scale(1.3);
+}
+
+.sama-scope .sc.is-hover .sc-ear-l {
+  transform: translateY(-1.5px) rotate(-5deg);
+}
+
+.sama-scope .sc.is-hover .sc-ear-r {
+  transform: translateY(-1.5px) rotate(5deg);
+}
+
+.sama-scope .sc.is-down .sc-pose {
+  transform: scale(0.78);
+}
+
+.sama-scope .sc.is-blink .sc-eye,
+.sama-scope .sc.is-sleep .sc-eye,
+.sama-scope .sc.is-down .sc-eye {
+  transform: scaleY(0.08);
+}
+
+.sama-scope .sc.is-sleep .sc-pose {
+  transform: scale(0.94) rotate(6deg);
+}
+
+.sama-scope .sc.is-pop .sc-pose {
+  animation: sc-pop 0.95s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.sama-scope .sc.is-wake .sc-pose {
+  animation: sc-wake 0.65s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.sama-scope .sc.is-bounce .sc-pose {
+  animation: sc-bounce 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.sama-scope .sc.is-twitch .sc-ear-l {
+  animation: sc-ear 0.32s ease-in-out;
+}
+
+.sama-scope .sc .sc-z {
+  position: absolute;
+  right: calc(var(--u) * -4);
+  top: calc(var(--u) * -8);
+  font: 700 calc(var(--u) * 11)/1 var(--mono);
+  font-style: normal;
+  color: var(--c-line);
+  opacity: 0;
+}
+
+.sama-scope .sc.is-sleep .sc-z {
+  animation: sc-z 2.6s ease-out infinite;
+}
+
+.sama-scope .sc.is-sleep .sc-z2 {
+  animation-delay: 1.3s;
+}
+
+.sama-scope .sc-fx {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9998;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.sama-scope .sc-ring {
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+}
+
+.sama-scope .sc-paw svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@keyframes sc-pop {
+  0% {
+    transform: scale(0.1) rotate(-70deg);
+    opacity: 0;
+  }
+  55% {
+    transform: scale(1.25) rotate(10deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.94) rotate(6deg);
+    opacity: 1;
+  }
+}
+
+@keyframes sc-wake {
+  0% {
+    transform: translateY(0) scale(0.94);
+  }
+  30% {
+    transform: translateY(calc(var(--u) * -12)) scale(1.08, 1.18);
+  }
+  62% {
+    transform: translateY(0) scale(1.2, 0.82);
+  }
+  100% {
+    transform: scale(var(--rest));
+  }
+}
+
+@keyframes sc-bounce {
+  0% {
+    transform: scale(0.78);
+  }
+  40% {
+    transform: scale(1.32, 0.84);
+  }
+  68% {
+    transform: scale(0.92, 1.14);
+  }
+  100% {
+    transform: scale(var(--rest));
+  }
+}
+
+@keyframes sc-ear {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  35% {
+    transform: rotate(-16deg) translateY(-1px);
+  }
+  65% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes sc-z {
+  0% {
+    opacity: 0;
+    transform: translate(0, calc(var(--u) * 6)) scale(0.6);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(var(--u) * 9), calc(var(--u) * -14)) scale(1.15);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sama-scope .sc,
+  .sama-scope .sc * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

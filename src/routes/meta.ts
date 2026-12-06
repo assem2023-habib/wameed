@@ -1,3 +1,4 @@
+import { loadSamaContent } from "../content/sama/loadSamaContent";
 import { resolveService } from "../content/resolveService";
 import type { Locale, SiteContent } from "../content/types";
 import { localizeUrl } from "./locale";
@@ -99,6 +100,11 @@ export function resolveMeta(content: SiteContent, path: string): ResolvedMeta {
   if (path === "/states") {
     const copy = content.pages.states;
     return result(copy.title, copy.summary);
+  }
+
+  if (path === "/sama") {
+    const sama = loadSamaContent(content.locale);
+    return result(sama.meta.title, sama.meta.description);
   }
 
   return result(notFound.title, notFound.body, 404);

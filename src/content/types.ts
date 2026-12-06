@@ -371,6 +371,12 @@ export interface TeamProfile {
   responsibilities: string[];
   leadLabel: string;
   coreTag: string;
+  /** مسار بورتفوليو العضو إن وُجد، بلا بادئة لغة. */
+  portfolioHref?: string;
+  portfolioLabel?: string;
+  /** ملف السيرة القابل للتحميل إن وُجد. */
+  cvHref?: string;
+  cvLabel?: string;
 }
 
 export interface ProcessStageCard {

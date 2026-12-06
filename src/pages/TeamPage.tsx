@@ -148,12 +148,26 @@ export function TeamPage({ content }: { content: SiteContent }) {
         >
           {copy.members.profiles.map((profile) => {
             const member = content.team.find((item) => item.id === profile.memberId);
+            // بطاقة ساما وحدها تحمل رابط بورتفوليوها وسيرتها؛ بقية البطاقات تبقى كما هي.
+            const links = profile.portfolioHref
+              ? {
+                  portfolio: {
+                    href: localizeUrl(profile.portfolioHref, content.locale),
+                    label: profile.portfolioLabel ?? "",
+                  },
+                  cv: profile.cvHref
+                    ? { href: profile.cvHref, label: profile.cvLabel ?? "" }
+                    : undefined,
+                }
+              : undefined;
+
             return (
               <MemberCard
                 key={profile.memberId}
                 profile={profile}
                 name={member?.name ?? profile.handle}
                 photo={member?.photo}
+                links={links}
               />
             );
           })}
