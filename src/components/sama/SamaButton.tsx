@@ -87,7 +87,7 @@ export function SamaButton({
         {label}
         {icon}
       </span>
-      <span className="s-btn-fill" aria-hidden="true">
+      <span className="s-btn-fill" aria-hidden="true" ref={fill}>
         <span className="s-btn-label">
           {label}
           {icon}
