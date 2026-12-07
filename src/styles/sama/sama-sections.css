@@ -547,7 +547,8 @@
 /* ===== المشاريع ===== */
 .sama-scope #p5 .s-inner {
   grid-template-columns: 1fr;
-  align-content: center;
+  align-content: start;
+  align-content: safe center;
   gap: clamp(14px, 3vh, 30px);
 }
 
@@ -1219,7 +1220,8 @@
 
   .sama-scope #p4 .s-inner {
     gap: 14px;
-    align-content: center;
+    align-content: start;
+    align-content: safe center;
   }
 
   .sama-scope .s-contact {

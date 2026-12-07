@@ -397,8 +397,14 @@
 @media (max-width: 900px) {
   .sama-scope .s-inner {
     grid-template-columns: 1fr;
-    align-content: center;
+    /* التوسيط آمن: إذا طال المحتوى يبدأ تحت الشريط ويُمرَّر للأسفل بدل أن يُدفن أعلاه. */
+    align-content: start;
+    align-content: safe center;
     gap: 24px;
+    /* منطقة التمرير تبدأ من حد الشريط، فلا يمر المحتوى من خلفه. */
+    height: calc(100% - var(--nav-h));
+    margin-block-start: var(--nav-h);
+    padding-block-start: clamp(8px, 2.5vh, 28px);
     overflow-x: hidden;
     overflow-y: auto;
     overscroll-behavior: contain;
