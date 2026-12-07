@@ -12,6 +12,11 @@
           if (stored === "light" || stored === "dark") {
             document.documentElement.dataset.theme = stored;
           }
+          // مظهر ساما له سمته الخاصة حتى لا يتصادم مع ثيم الموقع.
+          var sama = localStorage.getItem("sama-theme");
+          if (["neon", "light", "sunset", "forest", "royal", "gold", "rose", "mint"].indexOf(sama) > -1) {
+            document.documentElement.dataset.sTheme = sama;
+          }
         } catch (error) {}
       })();
     </script>

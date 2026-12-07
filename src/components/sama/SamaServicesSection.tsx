@@ -2,6 +2,8 @@ import type { CSSProperties, ReactNode } from "react";
 
 import type { SamaContent } from "../../content/sama/sama.types";
 import { ProjectArt } from "./ProjectArt";
+import { SamaSliderNav } from "./SamaSliderNav";
+import { useSamaCarousel } from "./useSamaCarousel";
 
 const HUES = [190, 265, 155, 215, 20, 320];
 
@@ -50,6 +52,8 @@ export function SamaServicesSection({
   onOpen: (id: string) => void;
 }) {
   const { services } = content;
+  // على الهاتف: صفّان من البطاقات، 4 ظاهرة ثم 6 على الشاشات الأوسع.
+  const slider = useSamaCarousel({ count: services.items.length, perPage: 4, perPageWide: 6, delay: 5000 });
 
   return (
     <section className="s-page" id="p4">
@@ -77,7 +81,7 @@ export function SamaServicesSection({
         </div>
 
         <div className="s-visual">
-          <div className="s-svs">
+          <div className="s-svs" ref={slider.trackRef}>
             {services.items.map((item, i) => (
               <button
                 className="s-sv"
@@ -107,6 +111,12 @@ export function SamaServicesSection({
           </div>
         </div>
       </div>
+      <SamaSliderNav
+        labels={content.nav.slider}
+        page={slider.page}
+        pages={slider.pages}
+        onGo={slider.goTo}
+      />
       <div className="s-scrollhint">
         <i />
         {content.hero.scrollHint}

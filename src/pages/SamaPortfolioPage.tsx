@@ -7,6 +7,7 @@ import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
 import "../styles/sama/sama-tokens.css";
 import "../styles/sama/sama-stack.css";
 import "../styles/sama/sama-sections.css";
+import "../styles/sama/sama-slider.css";
 import "../styles/sama/sama-motion.css";
 import "../styles/sama/sama-cursor.css";
 

@@ -1,0 +1,170 @@
+/* شاشات الهاتف: من أنا بلا بطاقة تعريف، والخدمات والمشاريع صفّان من البطاقات. */
+
+.sama-scope .s-slider {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  /* ===== من أنا: النبذة والخط الزمني وحدهما ===== */
+  .sama-scope #p2 .s-visual {
+    display: none;
+  }
+
+  /* ===== الخدمات والمشاريع: صفّان، 4 بطاقات ثم 6 على الأوسع ===== */
+  .sama-scope .s-svs,
+  .sama-scope .s-pjs {
+    grid-template-columns: none;
+    grid-template-rows: repeat(2, auto);
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 12px) / 2);
+    gap: 10px 12px;
+    padding-block-end: 4px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  .sama-scope .s-svs::-webkit-scrollbar,
+  .sama-scope .s-pjs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .sama-scope .s-svs > *,
+  .sama-scope .s-pjs > * {
+    scroll-snap-align: start;
+  }
+
+  /* اسم الخدمة ظاهرًا كاملًا: أيقونة صغيرة ثم سطران للاسم. */
+  .sama-scope .s-sv-art {
+    flex: none;
+    height: 64px;
+  }
+
+  .sama-scope .s-sv-body {
+    padding: 9px 11px 11px;
+  }
+
+  .sama-scope .s-sv h3 {
+    display: grid;
+    grid-template-columns: 15px minmax(0, 1fr);
+    align-items: start;
+    gap: 3px 7px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .sama-scope .s-sv h3 svg {
+    width: 15px;
+    height: 15px;
+    margin-top: 3px;
+  }
+
+  /* صورة المشروع أكبر من نصّه، لا العكس. */
+  .sama-scope .s-pj-art {
+    flex: none;
+    height: 88px;
+  }
+
+  .sama-scope .s-pj-body {
+    padding: 9px 11px 11px;
+  }
+
+  .sama-scope .s-pj-body strong {
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+
+  /* مساحة أسفل الأقسام حتى لا يغطي شريط التنقل آخر البطاقات. */
+  .sama-scope #p4 .s-inner,
+  .sama-scope #p5 .s-inner {
+    padding-block-end: 82px;
+  }
+
+  /* ===== شريط التنقل ===== */
+  .sama-scope .s-slider {
+    position: absolute;
+    z-index: 3;
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+    left: 50%;
+    translate: -50% 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 6px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--ink) 82%, transparent);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+
+  .sama-scope .s-slider-arrow {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+    transition: background-color 0.25s, color 0.25s;
+  }
+
+  .sama-scope .s-slider-arrow:hover {
+    background: color-mix(in srgb, var(--accent) 16%, transparent);
+    color: var(--accent);
+  }
+
+  .sama-scope .s-slider-arrow svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  :root[dir="rtl"] .sama-scope .s-slider-arrow svg {
+    transform: scaleX(-1);
+  }
+
+  .sama-scope .s-slider-dots {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+
+  .sama-scope .s-slider-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1.5px solid color-mix(in srgb, var(--accent) 45%, transparent);
+    background: transparent;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+  }
+
+  .sama-scope .s-slider-dot:hover {
+    transform: scale(1.3);
+  }
+
+  .sama-scope .s-slider-dot[aria-current="true"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    box-shadow: 0 0 8px var(--accent);
+  }
+}
+
+/* الأجهزة العريضة داخل نطاق الهاتف: ثلاثة أعمدة، أي 6 بطاقات ظاهرة. */
+@media (min-width: 640px) and (max-width: 900px) {
+  .sama-scope .s-svs,
+  .sama-scope .s-pjs {
+    grid-auto-columns: calc((100% - 24px) / 3);
+  }
+}

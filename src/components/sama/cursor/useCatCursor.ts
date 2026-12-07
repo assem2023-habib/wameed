@@ -2,7 +2,7 @@ import { useEffect, type RefObject } from "react";
 
 /** العناصر التي تفرح القطة فوقها. */
 const CLICKABLE =
-  ".s-sv, .s-pj, .s-dot, .s-theme, .s-lang, .s-btn, .s-chipbtn, .s-top, .s-m-close, a, button, [role='button'], summary, label, select, input[type='checkbox'], input[type='radio']";
+  ".s-sv, .s-pj, .s-dot, .s-theme, .s-theme-opt, .s-lang, .s-btn, .s-chipbtn, .s-top, .s-m-close, a, button, [role='button'], summary, label, select, input[type='checkbox'], input[type='radio']";
 /** حقول الكتابة: تختفي القطة ويظهر مؤشر النص. */
 const TEXTUAL =
   "input:not([type='checkbox']):not([type='radio']):not([type='button']):not([type='submit']), textarea, [contenteditable='true']";

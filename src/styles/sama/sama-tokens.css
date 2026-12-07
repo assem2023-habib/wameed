@@ -37,6 +37,113 @@
   color-scheme: light;
 }
 
+/* ===== مظاهر ساما الثمانية =====
+   تُطبَّق بسمة data-s-theme على <html>، منفصلة عن data-theme الخاص بالموقع.
+   كل كتلة تعرّف المتغيّرات التسعة مع color-scheme، فإضافة مظهر لا تلمس غيرها. */
+:root[data-s-theme="neon"] .sama-scope {
+  --ink: #0a1128;
+  --ink-2: #101a3a;
+  --text: #eaf0ff;
+  --muted: #9aa8cc;
+  --line: rgba(160, 185, 255, 0.16);
+  --accent: #22e4ff;
+  --accent-ink: #04121f;
+  --accent-2: #8b7bff;
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
+}
+
+:root[data-s-theme="light"] .sama-scope {
+  --ink: #f4f7ff;
+  --ink-2: #ffffff;
+  --text: #0a1128;
+  --muted: #4b5878;
+  --line: rgba(10, 17, 40, 0.14);
+  --accent: #0a84c9;
+  --accent-ink: #ffffff;
+  --accent-2: #6a4dff;
+  --shadow: 0 30px 70px rgba(30, 50, 110, 0.18);
+  color-scheme: light;
+}
+
+:root[data-s-theme="sunset"] .sama-scope {
+  --ink: #1b1020;
+  --ink-2: #27172e;
+  --text: #fff1e8;
+  --muted: #c7a9b8;
+  --line: rgba(255, 200, 170, 0.16);
+  --accent: #ff7a59;
+  --accent-ink: #2a0e08;
+  --accent-2: #ffc857;
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+:root[data-s-theme="forest"] .sama-scope {
+  --ink: #06140e;
+  --ink-2: #0c2118;
+  --text: #e8fff3;
+  --muted: #8fb8a2;
+  --line: rgba(150, 230, 190, 0.16);
+  --accent: #2ee59d;
+  --accent-ink: #03140b;
+  --accent-2: #b6f23b;
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+:root[data-s-theme="royal"] .sama-scope {
+  --ink: #120a2b;
+  --ink-2: #1c1140;
+  --text: #f3ebff;
+  --muted: #b3a3d6;
+  --line: rgba(200, 170, 255, 0.18);
+  --accent: #c084fc;
+  --accent-ink: #1a0833;
+  --accent-2: #f472b6;
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+:root[data-s-theme="gold"] .sama-scope {
+  --ink: #050505;
+  --ink-2: #121212;
+  --text: #f6f1e4;
+  --muted: #a39b86;
+  --line: rgba(255, 220, 140, 0.16);
+  --accent: #ffc53d;
+  --accent-ink: #1a1200;
+  --accent-2: #ff8a3d;
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}
+
+:root[data-s-theme="rose"] .sama-scope {
+  --ink: #fff5f2;
+  --ink-2: #ffffff;
+  --text: #2a1218;
+  --muted: #7a5560;
+  --line: rgba(42, 18, 24, 0.14);
+  --accent: #c2255c;
+  --accent-ink: #ffffff;
+  --accent-2: #f08c00;
+  --shadow: 0 30px 70px rgba(120, 40, 70, 0.18);
+  color-scheme: light;
+}
+
+:root[data-s-theme="mint"] .sama-scope {
+  --ink: #f0fbf6;
+  --ink-2: #ffffff;
+  --text: #0b2a1f;
+  --muted: #456b5c;
+  --line: rgba(11, 42, 31, 0.14);
+  --accent: #0a7f55;
+  --accent-ink: #ffffff;
+  --accent-2: #2563eb;
+  --shadow: 0 30px 70px rgba(20, 90, 60, 0.16);
+  color-scheme: light;
+}
+
 .sama-scope *,
 .sama-scope *::before,
 .sama-scope *::after {
@@ -171,9 +278,10 @@
   border-radius: 50%;
 }
 
-.sama-scope .s-theme:hover {
+.sama-scope .s-theme:hover,
+.sama-scope .s-theme[aria-expanded="true"] {
   border-color: var(--accent);
-  transform: rotate(35deg);
+  color: var(--accent);
 }
 
 .sama-scope .s-theme svg {
@@ -183,18 +291,117 @@
   stroke: currentColor;
   stroke-width: 1.8;
   stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.sama-scope .s-theme .moon {
-  display: none;
+.sama-scope .s-theme svg circle {
+  fill: currentColor;
+  stroke: none;
 }
 
-:root[data-theme="light"] .sama-scope .s-theme .sun {
-  display: none;
+/* ===== قائمة المظاهر ===== */
+.sama-scope .s-theme-wrap {
+  position: relative;
+  display: flex;
 }
 
-:root[data-theme="light"] .sama-scope .s-theme .moon {
-  display: block;
+.sama-scope .s-theme-menu {
+  position: fixed;
+  z-index: 60;
+  top: calc(var(--nav-h) + 8px);
+  inset-inline-end: max(16px, env(safe-area-inset-right, 0px));
+  width: min(330px, calc(100vw - 32px));
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--ink-2);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  visibility: hidden;
+  translate: 0 -6px;
+  /* الظهور فوري كي يقبل المُدخل التركيز، والإخفاء بعد انتهاء التلاشي. */
+  transition: opacity 0.2s ease, translate 0.2s ease, visibility 0s linear 0.2s;
+}
+
+.sama-scope .s-theme-menu.open {
+  opacity: 1;
+  visibility: visible;
+  translate: 0 0;
+  transition: opacity 0.2s ease, translate 0.2s ease, visibility 0s;
+}
+
+.sama-scope .s-theme-menu h4 {
+  margin: 0 0 10px;
+  font: 600 0.9rem var(--body);
+  color: var(--text);
+}
+
+.sama-scope .s-theme-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.sama-scope .s-theme-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--muted);
+  font: 500 0.82rem var(--body);
+  text-align: start;
+  cursor: pointer;
+  transition: border-color 0.25s, color 0.25s, background-color 0.25s;
+}
+
+.sama-scope .s-theme-opt:hover {
+  color: var(--text);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.sama-scope .s-theme-opt[aria-checked="true"] {
+  color: var(--text);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.sama-scope .s-theme-opt i {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--p-a, var(--accent)) 45%, transparent);
+  background: var(--p-ink, var(--ink));
+}
+
+.sama-scope .s-theme-opt i::after {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--p-a, var(--accent)), var(--p-b, var(--accent-2)));
+}
+
+/* تلوين فقط، للحظة التبديل، وبلا أثر مع تقليل الحركة. */
+html.theme-anim .sama-scope,
+html.theme-anim .sama-scope *,
+html.theme-anim .sama-scope *::before,
+html.theme-anim .sama-scope *::after {
+  transition: background-color 0.45s, color 0.45s, border-color 0.45s, fill 0.45s, stroke 0.45s !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.theme-anim .sama-scope,
+  html.theme-anim .sama-scope *,
+  html.theme-anim .sama-scope *::before,
+  html.theme-anim .sama-scope *::after {
+    transition: none !important;
+  }
 }
 
 /* نقاط التنقل بين اللوحات */

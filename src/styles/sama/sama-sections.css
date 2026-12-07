@@ -497,6 +497,7 @@
 }
 
 .sama-scope .s-sv-art {
+  display: block;
   position: relative;
   height: clamp(54px, 10.5vh, 96px);
   overflow: hidden;

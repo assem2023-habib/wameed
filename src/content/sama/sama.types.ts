@@ -2,6 +2,17 @@
 
 export type SamaLocale = "ar" | "en";
 
+/** معرّفات مظاهر ساما الثمانية، مطابقة لكتل `data-s-theme` في sama-tokens.css. */
+export type SamaThemeId =
+  | "neon"
+  | "light"
+  | "sunset"
+  | "forest"
+  | "royal"
+  | "gold"
+  | "rose"
+  | "mint";
+
 export interface SamaMeta {
   title: string;
   description: string;
@@ -18,7 +29,12 @@ export interface SamaNav {
   items: SamaNavItem[];
   cta: string;
   menu: string;
-  theme: { light: string; dark: string; switchLabel: string };
+  themePicker: {
+    label: string;
+    title: string;
+    options: Record<SamaThemeId, string>;
+  };
+  slider: { group: string; prev: string; next: string; page: string; of: string };
   language: { label: string; short: string };
 }
 

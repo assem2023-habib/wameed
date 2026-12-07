@@ -16,7 +16,27 @@
     ],
     "cta": "تواصل معي",
     "menu": "القائمة",
-    "theme": { "light": "الوضع الفاتح", "dark": "الوضع الداكن", "switchLabel": "تبديل المظهر" },
+    "themePicker": {
+      "label": "اختيار المظهر",
+      "title": "اختر المظهر",
+      "options": {
+        "neon": "نيون",
+        "light": "فاتح",
+        "sunset": "غروب",
+        "forest": "غابة",
+        "royal": "ملكي",
+        "gold": "ذهبي",
+        "rose": "وردي",
+        "mint": "نعناع"
+      }
+    },
+    "slider": {
+      "group": "شرائح القسم",
+      "prev": "السابق",
+      "next": "التالي",
+      "page": "الشريحة",
+      "of": "من"
+    },
     "language": { "label": "English", "short": "EN" }
   },
   "hero": {

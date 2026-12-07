@@ -16,7 +16,27 @@
     ],
     "cta": "Get in touch",
     "menu": "Menu",
-    "theme": { "light": "Light mode", "dark": "Dark mode", "switchLabel": "Switch theme" },
+    "themePicker": {
+      "label": "Choose theme",
+      "title": "Pick a theme",
+      "options": {
+        "neon": "Neon",
+        "light": "Light",
+        "sunset": "Sunset",
+        "forest": "Forest",
+        "royal": "Royal",
+        "gold": "Gold",
+        "rose": "Rose",
+        "mint": "Mint"
+      }
+    },
+    "slider": {
+      "group": "Section slides",
+      "prev": "Previous",
+      "next": "Next",
+      "page": "Slide",
+      "of": "of"
+    },
     "language": { "label": "العربية", "short": "AR" }
   },
   "hero": {

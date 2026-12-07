@@ -1,3 +1,4 @@
+import { SAMA_THEME_IDS } from "./samaThemes";
 import type { SamaContent, SamaLocale } from "./sama.types";
 
 /** الأعداد المعتمدة في التصميم؛ تغيّرها يغيّر تتابع الحركة والعدادات. */
@@ -65,6 +66,15 @@ export function validateSamaContent(content: Record<SamaLocale, SamaContent>) {
     services.forEach((service) => {
       if (!service.points.length) {
         throw new Error(`Sama content (${locale}): service ${service.id} has no points`);
+      }
+    });
+  });
+
+  // كل مظهر في القائمة يحتاج تسمية في اللغتين، وإلا ظهر خيار بلا نص.
+  SAMA_THEME_IDS.forEach((id) => {
+    (["ar", "en"] as const).forEach((locale) => {
+      if (!content[locale].nav.themePicker.options[id]?.trim()) {
+        throw new Error(`Sama content (${locale}): missing theme label for ${id}`);
       }
     });
   });

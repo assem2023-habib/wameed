@@ -2,6 +2,8 @@ import type { CSSProperties } from "react";
 
 import type { SamaContent } from "../../content/sama/sama.types";
 import { ProjectArt } from "./ProjectArt";
+import { SamaSliderNav } from "./SamaSliderNav";
+import { useSamaCarousel } from "./useSamaCarousel";
 
 /** p5: عشر بطاقات مشاريع في شبكة 5×2، كل واحدة تفتح نافذة تفاصيلها. */
 export function SamaProjectsSection({
@@ -12,6 +14,8 @@ export function SamaProjectsSection({
   onOpen: (id: string) => void;
 }) {
   const { projects } = content;
+  // على الهاتف: صفّان من البطاقات، 4 ظاهرة ثم 6 على الشاشات الأوسع.
+  const slider = useSamaCarousel({ count: projects.items.length, perPage: 4, perPageWide: 6, delay: 4500 });
 
   return (
     <section className="s-page" id="p5">
@@ -26,7 +30,7 @@ export function SamaProjectsSection({
         </div>
 
         <div className="s-visual">
-          <div className="s-pjs">
+          <div className="s-pjs" ref={slider.trackRef}>
             {projects.items.map((project, i) => (
               <button
                 className="s-pj"
@@ -54,6 +58,12 @@ export function SamaProjectsSection({
           </div>
         </div>
       </div>
+      <SamaSliderNav
+        labels={content.nav.slider}
+        page={slider.page}
+        pages={slider.pages}
+        onGo={slider.goTo}
+      />
       <div className="s-scrollhint">
         <i />
         {content.hero.scrollHint}
