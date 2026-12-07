@@ -1274,6 +1274,171 @@
   }
 }
 
+/*
+ * لابتوب بنافذة قصيرة (أقل من 800px): يُضغط المحتوى قليلًا حتى لا يُقصّ
+ * آخر بطاقة في المهارات أو الخدمات. الصفوف تبدأ من أعلى بدل أن تتمدد
+ * فتقصّ نص البطاقة من الداخل.
+ */
+@media (min-width: 901px) and (max-height: 800px) {
+  .sama-scope #p3 .s-inner,
+  .sama-scope #p4 .s-inner {
+    padding-block-start: calc(var(--nav-h) + 8px);
+    padding-block-end: 14px;
+  }
+
+  .sama-scope #p3 .s-skills,
+  .sama-scope #p4 .s-svs {
+    align-content: start;
+    gap: 10px;
+  }
+
+  .sama-scope #p3 .s-sk {
+    padding: 12px 13px 11px;
+    border-radius: 16px;
+  }
+
+  .sama-scope #p3 .s-sk h3 {
+    margin-bottom: 7px;
+    font-size: 0.92rem;
+  }
+
+  .sama-scope #p3 .s-sk h3 small,
+  .sama-scope #p3 .s-sk.s-ai::after {
+    font-size: 0.7rem;
+  }
+
+  .sama-scope #p3 .s-chips {
+    gap: 5px;
+  }
+
+  .sama-scope #p3 .s-chips i {
+    padding: 2px 8px;
+    font-size: 0.66rem;
+  }
+
+  .sama-scope #p3 .s-sk-stats {
+    margin-top: 16px;
+    padding-top: 12px;
+  }
+
+  .sama-scope #p3 .s-fact strong {
+    font-size: 2rem;
+  }
+
+  .sama-scope #p3 h2,
+  .sama-scope #p4 h2 {
+    font-size: clamp(2rem, 3.2vw, 2.7rem);
+  }
+
+  .sama-scope #p4 .s-sv-art {
+    height: 54px;
+  }
+
+  .sama-scope #p4 .s-sv-body {
+    padding: 9px 11px 10px;
+    gap: 4px;
+  }
+
+  .sama-scope #p4 .s-sv h3 {
+    font-size: 0.9rem;
+  }
+
+  .sama-scope #p4 .s-sv p {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .sama-scope #p4 .s-steps {
+    margin-top: 14px;
+    gap: 9px;
+  }
+
+  .sama-scope #p4 .s-steps p {
+    font-size: 0.8rem;
+  }
+
+  .sama-scope #p5 .s-pj-art {
+    height: clamp(58px, 7.5vh, 82px);
+  }
+
+  .sama-scope #p5 .s-pj-body {
+    padding: 10px 12px 12px;
+    gap: 3px;
+  }
+
+  .sama-scope #p5 .s-pj-d {
+    font-size: 0.76rem;
+    line-height: 1.45;
+  }
+}
+
+/* نوافذ أقصر من 700px: ضغط إضافي للمهارات والخدمات والمشاريع. */
+@media (min-width: 901px) and (max-height: 700px) {
+  .sama-scope #p3 .s-skills {
+    gap: 8px;
+  }
+
+  .sama-scope #p3 .s-sk {
+    padding: 10px 11px 9px;
+  }
+
+  .sama-scope #p3 .s-sk h3 {
+    margin-bottom: 5px;
+    font-size: 0.88rem;
+  }
+
+  .sama-scope #p3 .s-chips i {
+    padding: 1px 7px;
+    font-size: 0.64rem;
+  }
+
+  .sama-scope #p4 .s-svs {
+    gap: 8px;
+  }
+
+  .sama-scope #p4 .s-sv-art {
+    height: 48px;
+  }
+
+  .sama-scope #p4 .s-sv-body {
+    padding: 8px 10px 9px;
+    gap: 3px;
+  }
+
+  .sama-scope #p4 .s-sv h3 {
+    font-size: 0.88rem;
+  }
+
+  .sama-scope #p4 .s-sv p {
+    font-size: 0.74rem;
+    line-height: 1.38;
+  }
+
+  .sama-scope #p4 .s-steps p {
+    font-size: 0.78rem;
+  }
+}
+
+/* شاشات شديدة القِصر (أقل من 640px): النص التوضيحي يُخفى ويبقى الاسم واضحًا. */
+@media (min-width: 901px) and (max-height: 640px) {
+  .sama-scope #p4 .s-sv p,
+  .sama-scope #p5 .s-pj-d {
+    display: none;
+  }
+
+  .sama-scope #p4 .s-sv-art {
+    height: 42px;
+  }
+
+  .sama-scope #p4 .s-steps {
+    gap: 7px;
+  }
+
+  .sama-scope #p5 .s-pj-art {
+    height: 54px;
+  }
+}
+
 /* قفل تمرير الصفحة أثناء فتح النافذة. */
 html.s-lock {
   overflow: hidden;

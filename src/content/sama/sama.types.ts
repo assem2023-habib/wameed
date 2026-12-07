@@ -58,8 +58,8 @@ export interface SamaHero {
   phone: {
     title: string;
     status: string;
-    question: string;
-    answer: string;
+    /** محادثات قصيرة تتبدل داخل الهاتف: تقنية، مشكلة زبون، وسؤال لغير التقنيين. */
+    thread: { id: string; question: string; answer: string }[];
     composer: string;
     chips: string[];
   };

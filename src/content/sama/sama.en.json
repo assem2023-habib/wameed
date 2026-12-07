@@ -59,8 +59,23 @@
     "phone": {
       "title": "Smart Assistant",
       "status": "● online",
-      "question": "Suggest a light meal from the menu",
-      "answer": "Try the grilled chicken salad — light and quick to prepare.",
+      "thread": [
+        {
+          "id": "assistant",
+          "question": "How do I add a smart assistant?",
+          "answer": "Gemini or OpenAI: the user asks, and the app answers right inside the screen."
+        },
+        {
+          "id": "peak",
+          "question": "Orders slow down at peak hours",
+          "answer": "We tighten data loading and state, so it stays fast with thousands of orders."
+        },
+        {
+          "id": "first",
+          "question": "I want an app but I can't code",
+          "answer": "You don't need to: we start from your idea, then design, build and deliver it."
+        }
+      ],
       "composer": "Write your message...",
       "chips": ["Flutter", "Gemini · OpenAI", "Clean Architecture"]
     },

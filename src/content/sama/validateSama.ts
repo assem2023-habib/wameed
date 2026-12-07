@@ -34,6 +34,7 @@ export function validateSamaContent(content: Record<SamaLocale, SamaContent>) {
 
   sameIds("nav", idsOf(ar.nav.items), idsOf(en.nav.items));
   sameIds("hero stats", idsOf(ar.hero.stats), idsOf(en.hero.stats));
+  sameIds("hero thread", idsOf(ar.hero.phone.thread), idsOf(en.hero.phone.thread));
   sameIds("timeline", idsOf(ar.about.timeline), idsOf(en.about.timeline));
   sameIds("skill groups", idsOf(ar.skills.groups), idsOf(en.skills.groups));
   sameIds("skill stats", idsOf(ar.skills.stats), idsOf(en.skills.stats));
@@ -43,6 +44,7 @@ export function validateSamaContent(content: Record<SamaLocale, SamaContent>) {
   sameIds("education", idsOf(ar.contact.education), idsOf(en.contact.education));
 
   checkCount("nav", ar.nav.items.length, 6);
+  checkCount("hero thread", ar.hero.phone.thread.length, 3);
   checkCount("projects", ar.projects.items.length, SAMA_COUNTS.projects);
   checkCount("services", ar.services.items.length, SAMA_COUNTS.services);
   checkCount("service steps", ar.services.steps.length, 4);

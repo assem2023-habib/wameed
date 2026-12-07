@@ -17,7 +17,10 @@ export function SamaHeroSection({
   const typer = useRef<HTMLSpanElement>(null);
   const phone = useRef<HTMLDivElement>(null);
   const wrap = useRef<HTMLDivElement>(null);
-  const [step, setStep] = useState(0);
+  const thread = hero.phone.thread;
+  const [exchange, setExchange] = useState(0);
+  // 0: السؤال وحده، 1: ثلاث نقاط كتابة، 2: الرد كاملًا.
+  const [stage, setStage] = useState<0 | 1 | 2>(2);
 
   useEffect(() => {
     const el = typer.current;
@@ -57,30 +60,26 @@ export function SamaHeroSection({
   }, [hero.typewriterWords]);
 
   useEffect(() => {
+    if (!thread.length) return;
+
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setStep(3);
+      setExchange(0);
+      setStage(2);
       return;
     }
 
-    let timers: number[] = [];
-    let cancelled = false;
-
-    const loop = () => {
-      if (cancelled) return;
-      setStep(0);
-      timers.push(window.setTimeout(() => setStep(1), 1600));
-      timers.push(window.setTimeout(() => setStep(2), 2500));
-      timers.push(window.setTimeout(() => setStep(3), 4700));
-      timers.push(window.setTimeout(loop, 10500));
+    const timers: number[] = [];
+    const run = (index: number) => {
+      setExchange(index);
+      setStage(0);
+      timers.push(window.setTimeout(() => setStage(1), 1500));
+      timers.push(window.setTimeout(() => setStage(2), 2700));
+      timers.push(window.setTimeout(() => run((index + 1) % thread.length), 8400));
     };
 
-    loop();
-    return () => {
-      cancelled = true;
-      timers.forEach(window.clearTimeout);
-      timers = [];
-    };
-  }, []);
+    run(0);
+    return () => timers.forEach(window.clearTimeout);
+  }, [thread]);
 
   useEffect(() => {
     const host = wrap.current;
@@ -186,15 +185,23 @@ export function SamaHeroSection({
                   </div>
                 </div>
                 <div className="s-chat">
-                  <div className={`s-msg me${step >= 1 ? " show" : ""}`}>{hero.phone.question}</div>
-                  <div className={`s-msg ai${step === 2 ? " show" : ""}`}>
-                    <span className="s-dots3">
-                      <i />
-                      <i />
-                      <i />
-                    </span>
+                  <div className="s-msg me show" key={`q-${exchange}`}>
+                    {thread[exchange]?.question}
                   </div>
-                  <div className={`s-msg ai${step >= 3 ? " show" : ""}`}>{hero.phone.answer}</div>
+                  {stage === 1 ? (
+                    <div className="s-msg ai show" key={`t-${exchange}`}>
+                      <span className="s-dots3">
+                        <i />
+                        <i />
+                        <i />
+                      </span>
+                    </div>
+                  ) : null}
+                  {stage === 2 ? (
+                    <div className="s-msg ai show" key={`a-${exchange}`}>
+                      {thread[exchange]?.answer}
+                    </div>
+                  ) : null}
                 </div>
                 <div className="s-composer">{hero.phone.composer}</div>
               </div>
