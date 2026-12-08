@@ -1,0 +1,183 @@
+/* رسوم مراحل العمل ومسار التنفيذ: متطلبات، تصميم، كود، إطلاق، ومسار مفصّل. */
+
+.w-req {
+  display: grid;
+  width: 108px;
+  gap: 7px;
+  margin-top: 8px;
+  border: 1px solid color-mix(in srgb, var(--wameed-snow) 20%, transparent);
+  border-radius: 10px;
+  padding: 9px;
+  background: color-mix(in srgb, var(--wameed-night) 86%, var(--wameed-royal));
+  box-shadow: 0 14px 28px -14px rgb(0 0 0 / 0.65);
+  direction: ltr;
+}
+
+.w-req__row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.w-req__box {
+  position: relative;
+  flex: none;
+  width: 11px;
+  height: 11px;
+  border: 1.5px solid var(--wameed-neon);
+  border-radius: 3px;
+}
+
+.w-req__box::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: -1px;
+  width: 4px;
+  height: 8px;
+  border: solid var(--wameed-neon);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) scale(0);
+  animation: w-tick 4s infinite;
+}
+
+.w-req__row:nth-child(2) .w-req__box::after { animation-delay: 0.6s; }
+.w-req__row:nth-child(3) .w-req__box::after { animation-delay: 1.2s; }
+
+.w-req__line {
+  flex: 1;
+  height: 5px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--wameed-royal) 72%, var(--wameed-night));
+}
+
+.w-req__row:nth-child(2) .w-req__line { flex: none; width: 70%; }
+
+.w-mag {
+  position: absolute;
+  inset-inline-end: 30px;
+  bottom: 24px;
+  width: 32px;
+  height: 32px;
+  animation: w-float 4s ease-in-out infinite;
+}
+
+.w-mag svg {
+  width: 100%;
+  height: 100%;
+  fill: color-mix(in srgb, var(--wameed-neon) 10%, transparent);
+  stroke: var(--wameed-neon);
+  stroke-width: 2;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 8px color-mix(in srgb, var(--wameed-neon) 55%, transparent));
+}
+
+.w-design {
+  position: relative;
+  width: 120px;
+  height: 70px;
+  margin-top: 6px;
+  direction: ltr;
+}
+
+.w-design__sel {
+  position: absolute;
+  inset: 0;
+  border: 1.5px dashed var(--wameed-neon);
+  border-radius: 6px;
+  animation: w-pulse 2.6s ease-in-out infinite;
+}
+
+.w-design__sel i {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid var(--wameed-neon);
+  border-radius: 2px;
+  background: var(--wameed-snow);
+}
+
+.w-design__sel i:nth-child(1) { left: -4px; top: -4px; }
+.w-design__sel i:nth-child(2) { right: -4px; top: -4px; }
+.w-design__sel i:nth-child(3) { left: -4px; bottom: -4px; }
+.w-design__sel i:nth-child(4) { right: -4px; bottom: -4px; }
+
+.w-design__shape {
+  position: absolute;
+  border-radius: 7px;
+}
+
+.w-design__shape--a {
+  left: 12px;
+  top: 12px;
+  width: 42px;
+  height: 28px;
+  background: linear-gradient(135deg, var(--wameed-royal), var(--wameed-neon));
+}
+
+.w-design__shape--b {
+  right: 14px;
+  top: 10px;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--wameed-neon);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--wameed-royal) 72%, var(--wameed-night));
+}
+
+.w-design__sw {
+  position: absolute;
+  left: 12px;
+  bottom: 9px;
+  display: flex;
+  gap: 6px;
+}
+
+.w-design__sw i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--wameed-neon);
+}
+
+.w-design__sw i:nth-child(2) { background: var(--wameed-royal); }
+.w-design__sw i:nth-child(3) { background: color-mix(in srgb, var(--wameed-neon) 40%, #8b5cf6); }
+
+.w-design__cursor {
+  position: absolute;
+  right: 24px;
+  bottom: -2px;
+  z-index: 2;
+  width: 17px;
+  height: 17px;
+  animation: w-cursor 5s ease-in-out infinite;
+}
+
+.w-design__cursor svg {
+  width: 100%;
+  height: 100%;
+  fill: var(--wameed-snow);
+  stroke: var(--wameed-night);
+  stroke-width: 1.2;
+}
+
+
+@keyframes w-tick {
+  8%, 85% { transform: rotate(45deg) scale(1); }
+  100% { transform: rotate(45deg) scale(0); }
+}
+@keyframes w-pulse { 50% { inset: -5px; } }
+@keyframes w-cursor {
+  0%, 100% { transform: translate(0, 0); }
+  35% { transform: translate(-58px, -32px); }
+  70% { transform: translate(-18px, -8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .w-req__box::after,
+  .w-mag,
+  .w-design__sel,
+  .w-design__cursor {
+    animation: none !important;
+  }
+}

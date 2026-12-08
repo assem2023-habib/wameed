@@ -1,0 +1,182 @@
+/* رسوم بطاقات الخدمات: متصفح، هاتف بمدار، سيرفرات، ولوحة بيانات. */
+
+.w-browser {
+  width: 236px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--wameed-snow) 20%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--wameed-night) 84%, var(--wameed-royal));
+  box-shadow: 0 20px 40px -14px rgb(0 0 0 / 0.6);
+  direction: ltr;
+  transform: perspective(700px) rotateX(7deg) rotateY(-9deg);
+}
+
+.w-browser__bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 10px;
+  background: color-mix(in srgb, var(--wameed-royal) 72%, var(--wameed-night));
+}
+
+.w-browser__bar i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--wameed-snow) 25%, transparent);
+}
+
+.w-browser__bar i:first-child { background: #ff6b8a; }
+.w-browser__bar i:nth-child(2) { background: #ffcf5c; }
+.w-browser__bar i:nth-child(3) { background: #4ade80; }
+
+.w-browser__bar b {
+  flex: 1;
+  height: 9px;
+  margin-inline-start: 8px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--wameed-royal) 65%, var(--wameed-night));
+}
+
+.w-browser__page {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+}
+
+.w-browser__hero {
+  position: relative;
+  height: 46px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--wameed-royal), var(--wameed-neon));
+}
+
+.w-browser__hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 0.45), transparent 70%);
+  transform: translateX(-120%);
+  animation: w-shine 3s ease-in-out infinite;
+}
+
+.w-browser__cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.w-browser__cols span {
+  height: 32px;
+  border: 1px solid color-mix(in srgb, var(--wameed-snow) 14%, transparent);
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--wameed-royal) 70%, var(--wameed-night));
+}
+
+.w-browser__line {
+  height: 6px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--wameed-royal) 80%, var(--wameed-neon) 6%);
+}
+
+.w-browser__line--short { width: 60%; }
+
+.w-phone {
+  position: relative;
+  width: 96px;
+  height: 172px;
+  margin-top: 22px;
+  border: 2px solid color-mix(in srgb, var(--wameed-snow) 42%, transparent);
+  border-radius: 20px;
+  padding: 7px;
+  background: color-mix(in srgb, var(--wameed-night) 88%, var(--wameed-royal));
+  box-shadow:
+    0 20px 40px -12px rgb(0 0 0 / 0.7),
+    0 0 40px -10px var(--wameed-neon);
+}
+
+.w-phone::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  z-index: 2;
+  width: 30px;
+  height: 6px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--wameed-night) 80%, black);
+  transform: translateX(-50%);
+}
+
+.w-phone__screen {
+  display: grid;
+  height: 100%;
+  align-content: start;
+  gap: 6px;
+  overflow: hidden;
+  border-radius: 14px;
+  padding: 16px 8px 8px;
+  background: linear-gradient(170deg, var(--wameed-royal), var(--wameed-night));
+}
+
+.w-phone__row {
+  position: relative;
+  height: 20px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--wameed-snow) 12%, transparent);
+}
+
+.w-phone__row--hero {
+  height: 42px;
+  border-radius: 9px;
+  background: linear-gradient(90deg, var(--wameed-royal), var(--wameed-neon));
+}
+
+.w-phone__row:not(.w-phone__row--hero)::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 5px;
+  top: 5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--wameed-snow) 45%, transparent);
+}
+
+.w-phone__nav {
+  display: flex;
+  justify-content: space-around;
+  margin-top: auto;
+}
+
+.w-phone__nav i {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--wameed-snow) 30%, transparent);
+}
+
+.w-phone__nav i:first-child { background: var(--wameed-neon); }
+
+.w-orbit {
+  position: absolute;
+  width: 216px;
+  height: 216px;
+  border: 1px dashed color-mix(in srgb, var(--wameed-neon) 34%, transparent);
+  border-radius: 50%;
+  animation: w-spin 18s linear infinite;
+}
+
+.w-orbit::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--wameed-neon);
+  box-shadow: 0 0 14px var(--wameed-neon);
+}
+

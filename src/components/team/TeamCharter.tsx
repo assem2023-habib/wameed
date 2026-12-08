@@ -1,5 +1,9 @@
+import type { CSSProperties } from "react";
+
 import type { TeamPageCopy } from "../../content/types";
 import { Icon, type IconName } from "../ui/Icon";
+import { ChannelArt } from "../visuals/ChannelArt";
+import { GlowCard, StageFrame } from "../visuals/StageFrame";
 
 const VALUE_ICONS: Record<string, IconName> = {
   diamond: "diamond",
@@ -11,7 +15,11 @@ const VALUE_ICONS: Record<string, IconName> = {
   shield: "shield",
 };
 
-const CHANNEL_ICONS: IconName[] = ["users", "chat", "shield"];
+const CHANNEL_TAGS: Record<string, string> = {
+  direct: "DIRECT",
+  channel: "GROUP",
+  handover: "FULL IP",
+};
 
 export function TeamCharter({ copy }: { copy: TeamPageCopy["charter"] }) {
   return (
@@ -30,39 +38,44 @@ export function TeamCharter({ copy }: { copy: TeamPageCopy["charter"] }) {
           <p className="max-w-md text-sm leading-7 text-muted">{copy.summary}</p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-7">
-          {copy.values.map((value) => (
+        <div className="mt-8 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-7">
+          {copy.values.map((value, index) => (
             <div
               key={value.id}
-              className="flex flex-col items-center gap-2 rounded-xl bg-panel p-3 text-center transition-colors hover:bg-panel-soft"
+              className="w-val"
+              style={{ "--i": index } as CSSProperties}
             >
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-panel-deep text-accent">
-                <Icon
-                  name={VALUE_ICONS[value.icon] ?? "verified"}
-                  className="h-5 w-5"
-                />
-              </span>
-              <span className="text-sm font-bold leading-5 text-ink">
-                {value.label}
-              </span>
-              <p className="text-[11px] leading-5 text-muted">{value.summary}</p>
+              <div className="w-val__inner">
+                <span className="w-val__ring">
+                  <Icon name={VALUE_ICONS[value.icon] ?? "verified"} />
+                </span>
+                <h3 className="text-sm font-bold leading-5 text-ink">
+                  {value.label}
+                </h3>
+                <p className="text-[10.5px] leading-5 text-muted">
+                  {value.summary}
+                </p>
+              </div>
             </div>
           ))}
         </div>
 
-        <div className="mt-6 grid grid-cols-1 gap-6 rounded-xl bg-panel-soft p-5 lg:grid-cols-3">
-          {copy.channels.map((channel, index) => (
-            <div key={channel.id} className="flex items-start gap-3">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-panel text-accent">
-                <Icon name={CHANNEL_ICONS[index] ?? "chat"} className="h-5 w-5" />
-              </span>
-              <div>
-                <h3 className="text-sm font-bold text-ink">{channel.title}</h3>
-                <p className="mt-1 text-xs leading-6 text-muted">
+        <div className="mt-5 grid grid-cols-1 gap-4 lg:grid-cols-3">
+          {copy.channels.map((channel) => (
+            <GlowCard key={channel.id}>
+              <StageFrame
+                tag={CHANNEL_TAGS[channel.id] ?? "CHANNEL"}
+                art={<ChannelArt id={channel.id} />}
+                stageClassName="w-stage--channel"
+              >
+                <h3 className="text-base font-bold leading-7 text-ink">
+                  {channel.title}
+                </h3>
+                <p className="mt-2 text-xs leading-6 text-muted">
                   {channel.summary}
                 </p>
-              </div>
-            </div>
+              </StageFrame>
+            </GlowCard>
           ))}
         </div>
       </div>

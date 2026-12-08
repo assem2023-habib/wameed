@@ -1,8 +1,11 @@
 import type { CSSProperties } from "react";
 
 import type { Service } from "../../content/types";
-import { Icon, type IconName } from "../ui/Icon";
 import { useTilt } from "../motion/useTilt";
+import type { IconName } from "../ui/Icon";
+import { BackendArt, DashboardArt } from "../visuals/OpsArt";
+import { MobileArt, WebArt } from "../visuals/ServiceArt";
+import { StageFrame } from "../visuals/StageFrame";
 
 const SERVICE_ICONS: Record<string, IconName> = {
   mobile: "phone",
@@ -10,6 +13,20 @@ const SERVICE_ICONS: Record<string, IconName> = {
   dashboard: "grid",
   backend: "server",
 };
+
+const SERVICE_TAGS: Record<string, string> = {
+  mobile: "MOBILE",
+  web: "WEB",
+  dashboard: "DASHBOARD",
+  backend: "BACKEND",
+};
+
+function ServiceVisual({ id }: { id: string }) {
+  if (id === "mobile") return <MobileArt />;
+  if (id === "backend") return <BackendArt />;
+  if (id === "dashboard") return <DashboardArt />;
+  return <WebArt />;
+}
 
 export function ServiceCard({
   service,
@@ -35,44 +52,30 @@ export function ServiceCard({
           "--reveal-x": index % 2 ? "min(-55vw, -420px)" : "min(55vw, 420px)",
         } as CSSProperties
       }
-      className="group relative flex flex-col overflow-hidden rounded-2xl bg-panel ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_36px_var(--accent-soft)]"
+      className="w-card group"
     >
-      <div className="flex flex-1 flex-col p-7">
-        <div className="flex items-start justify-between gap-4">
-          <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-panel-deep text-accent ring-1 ring-line/60 transition-transform duration-300 group-hover:scale-105">
-            <Icon
-              name={SERVICE_ICONS[service.id] ?? "globe"}
-              className="h-6 w-6"
-            />
-          </span>
-          <span
-            dir="ltr"
-            className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted"
-          >
-            {service.id}
-          </span>
-        </div>
-
-        <h3 className="mt-5 text-xl font-bold text-ink transition-colors group-hover:text-accent">
+      <StageFrame
+        tag={SERVICE_TAGS[service.id] ?? "SERVICE"}
+        icon={SERVICE_ICONS[service.id] ?? "globe"}
+        art={<ServiceVisual id={service.id} />}
+        stageClassName="w-stage--service"
+      >
+        <h3 className="text-xl font-bold text-ink transition-colors group-hover:text-accent">
           <a href={href}>{service.title}</a>
         </h3>
-        <p className="mb-6 mt-2 text-[15px] leading-7 text-muted">
+        <p className="mb-4 mt-2 text-[15px] leading-7 text-muted">
           {service.summary}
         </p>
 
-        <div className="mt-auto flex flex-wrap items-center gap-1.5 border-t border-line/60 pt-4">
+        <div className="w-chips">
           <span className="me-1 text-xs text-ink/70">{technologiesLabel}</span>
           {service.technologies.map((technology) => (
-            <span
-              key={technology}
-              dir="ltr"
-              className="rounded-brand bg-panel-deep px-2 py-0.5 font-mono text-[11px] leading-5 text-tech ring-1 ring-line/50"
-            >
+            <span key={technology} dir="ltr" className="w-chip">
               {technology}
             </span>
           ))}
         </div>
-      </div>
+      </StageFrame>
     </article>
   );
 }

@@ -1,11 +1,20 @@
 import type { QualityItem, SectionHeader } from "../../content/types";
-import { Icon, type IconName } from "../ui/Icon";
+import { PillarArt } from "../visuals/PillarArt";
+import { GlowCard, StageFrame } from "../visuals/StageFrame";
+import type { IconName } from "../ui/Icon";
 
 const QUALITY_ICONS: Record<string, IconName> = {
   code: "code",
   security: "shield",
   performance: "speed",
   support: "verified",
+};
+
+const QUALITY_TAGS: Record<string, string> = {
+  code: "CLEAN CODE",
+  security: "SECURITY",
+  performance: "PERFORMANCE",
+  support: "SUPPORT",
 };
 
 export function QualitySection({
@@ -29,21 +38,21 @@ export function QualitySection({
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {items.map((item) => (
-            <article
-              key={item.id}
-              className="rounded-xl border border-line bg-panel-deep p-5 transition-colors hover:border-accent/40"
-            >
-              <span className="mb-4 flex h-10 w-10 items-center justify-center rounded border border-line bg-panel text-accent">
-                <Icon
-                  name={QUALITY_ICONS[item.id] ?? "verified"}
-                  className="h-5 w-5"
-                />
-              </span>
-              <h3 className="text-base font-bold leading-7 text-ink">
-                {item.title}
-              </h3>
-              <p className="mt-1 text-xs leading-6 text-muted">{item.summary}</p>
-            </article>
+            <GlowCard key={item.id}>
+              <StageFrame
+                tag={QUALITY_TAGS[item.id] ?? "QUALITY"}
+                icon={QUALITY_ICONS[item.id] ?? "verified"}
+                art={<PillarArt id={item.id} />}
+                stageClassName="w-stage--pillar"
+              >
+                <h3 className="text-base font-bold leading-7 text-ink">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-xs leading-6 text-muted">
+                  {item.summary}
+                </p>
+              </StageFrame>
+            </GlowCard>
           ))}
         </div>
       </div>

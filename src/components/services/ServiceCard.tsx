@@ -1,6 +1,9 @@
 import type { ServicePageCard } from "../../content/types";
-import { Icon, type IconName } from "../ui/Icon";
 import { useTilt } from "../motion/useTilt";
+import { Icon, type IconName } from "../ui/Icon";
+import { BackendArt, DashboardArt } from "../visuals/OpsArt";
+import { MobileArt, WebArt } from "../visuals/ServiceArt";
+import { StageFrame } from "../visuals/StageFrame";
 
 const SERVICE_ICONS: Record<string, IconName> = {
   mobile: "phone",
@@ -8,6 +11,13 @@ const SERVICE_ICONS: Record<string, IconName> = {
   dashboard: "grid",
   backend: "server",
 };
+
+function ServiceVisual({ id }: { id: string }) {
+  if (id === "mobile") return <MobileArt />;
+  if (id === "backend") return <BackendArt />;
+  if (id === "dashboard") return <DashboardArt />;
+  return <WebArt />;
+}
 
 export function ServiceCard({
   card,
@@ -25,42 +35,28 @@ export function ServiceCard({
   const tilt = useTilt<HTMLElement>();
 
   return (
-    <article
-      ref={tilt}
-      data-tilt
-      data-reveal
-      className="group relative flex flex-col justify-between rounded-xl border border-line bg-panel/70 p-6 transition-all duration-300 hover:border-accent/60 hover:shadow-[0_0_24px_var(--accent-soft)]"
-    >
-      <div>
+    <article ref={tilt} data-tilt data-reveal className="w-card group">
+      <StageFrame
+        tag={card.module}
+        icon={SERVICE_ICONS[card.serviceId] ?? "globe"}
+        art={<ServiceVisual id={card.serviceId} />}
+        stageClassName="w-stage--service"
+      >
         <div className="flex items-start justify-between gap-3">
-          <div className="flex items-center gap-3">
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-line bg-panel-deep text-accent">
-              <Icon
-                name={SERVICE_ICONS[card.serviceId] ?? "globe"}
-                className="h-6 w-6"
-              />
-            </span>
-            <div>
-              <span dir="ltr" className="font-mono text-[10px] text-accent">
-                {card.module}
-              </span>
-              <h3 className="mt-1 text-lg font-bold leading-7 text-ink transition-colors group-hover:text-accent">
-                <a href={href}>{card.title}</a>
-              </h3>
-            </div>
-          </div>
-
+          <h3 className="text-lg font-bold leading-7 text-ink transition-colors group-hover:text-accent">
+            <a href={href}>{card.title}</a>
+          </h3>
           <span
             dir="ltr"
-            className="shrink-0 rounded bg-panel-deep px-2.5 py-1 font-mono text-[10px] text-muted ring-1 ring-line/60"
+            className="shrink-0 rounded bg-panel-deep px-2 py-1 font-mono text-[9.5px] text-muted ring-1 ring-line/60"
           >
             {card.tag}
           </span>
         </div>
 
-        <p className="mt-4 text-sm leading-7 text-muted">{card.summary}</p>
+        <p className="mt-3 text-sm leading-7 text-muted">{card.summary}</p>
 
-        <div className="mt-5 border-t border-line/60 pt-4">
+        <div className="mt-4 border-t border-line/60 pt-4">
           <h4 className="flex items-center gap-1.5 font-mono text-[11px] tracking-wide text-ink">
             <Icon name="terminal" className="h-3.5 w-3.5 text-accent" />
             {deliverablesLabel}
@@ -80,32 +76,26 @@ export function ServiceCard({
             ))}
           </ul>
         </div>
-      </div>
 
-      <div>
         <a
           href={href}
-          className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-accent transition-colors hover:text-ink"
+          className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-accent transition-colors hover:text-ink"
         >
           {detailsLabel}
           <Icon name="arrow" className="h-4 w-4 rtl:rotate-180" />
         </a>
 
-        <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-line pt-4">
+        <div className="w-chips">
           <span className="font-mono text-[11px] text-muted">
             {technologiesLabel}
           </span>
           {card.technologies.map((technology) => (
-            <span
-              key={technology}
-              dir="ltr"
-              className="rounded-full border border-line bg-panel-deep px-2.5 py-0.5 font-mono text-[11px] leading-5 text-ink"
-            >
+            <span key={technology} dir="ltr" className="w-chip">
               {technology}
             </span>
           ))}
         </div>
-      </div>
+      </StageFrame>
     </article>
   );
 }

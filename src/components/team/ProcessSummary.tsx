@@ -1,5 +1,7 @@
 import type { TeamPageCopy } from "../../content/types";
 import { Icon } from "../ui/Icon";
+import { ProcessArt } from "../visuals/ProcessArt";
+import { GlowCard, StageFrame } from "../visuals/StageFrame";
 
 export function ProcessSummary({
   copy,
@@ -28,85 +30,75 @@ export function ProcessSummary({
 
         <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
           {copy.steps.map((step) => (
-            <article
-              key={step.id}
-              className="flex flex-col justify-between rounded-xl bg-panel p-5 shadow-[0_4px_20px_rgba(0,0,0,0.2)] transition-shadow hover:shadow-[0_0_20px_var(--accent-soft)]"
-            >
-              <div className="flex flex-col gap-4">
-                <div className="flex items-center justify-between">
-                  <span
-                    dir="ltr"
-                    className="font-mono text-2xl font-black text-accent/40"
-                  >
-                    {step.number}
-                  </span>
-                  <span className="rounded-full bg-accent/10 px-2 py-0.5 text-[10px] font-bold text-accent">
-                    {step.stage}
-                  </span>
-                </div>
+            <GlowCard key={step.id}>
+              <StageFrame
+                tag={`PHASE ${step.number}`}
+                art={<ProcessArt step={step.id} />}
+                stageClassName="w-stage--compact"
+              >
+                <span className="self-start rounded-full bg-accent/10 px-2 py-0.5 text-[10px] font-bold text-accent">
+                  {step.stage}
+                </span>
+                <h3 className="mt-2 text-base font-bold leading-6 text-ink">
+                  {step.title}
+                </h3>
+                <span dir="ltr" className="mt-0.5 text-[9.5px] text-muted">
+                  {step.latin}
+                </span>
+                <p className="mt-2 text-xs leading-6 text-muted">
+                  {step.summary}
+                </p>
 
-                <div>
-                  <h3 className="text-base font-bold leading-6 text-ink">
-                    {step.title}
-                  </h3>
-                  <span dir="ltr" className="text-[10px] text-muted">
-                    {step.latin}
-                  </span>
-                </div>
-
-                <p className="text-xs leading-6 text-muted">{step.summary}</p>
-
-                <div>
+                <div className="mt-3">
                   <span className="block text-[10px] font-bold text-accent">
                     {step.actionsLabel}
                   </span>
-                  <ul className="mt-1 flex flex-col gap-1">
+                  <ul className="w-check mt-1.5">
                     {step.actions.map((action) => (
-                      <li
-                        key={action}
-                        className="flex items-start gap-1.5 text-[11px] leading-5 text-ink"
-                      >
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                        {action}
-                      </li>
+                      <li key={action}>{action}</li>
                     ))}
                   </ul>
                 </div>
-              </div>
 
-              <div className="mt-4 flex items-center gap-1.5 rounded-full bg-panel-deep px-2.5 py-1">
-                <Icon name="check" className="h-3.5 w-3.5 shrink-0 text-accent" />
-                <span className="text-[10px] leading-4 text-ink">
-                  {step.deliverable}
-                </span>
-              </div>
-            </article>
+                <div className="w-foot mt-4">
+                  <span className="flex items-center gap-1.5 leading-5">
+                    <Icon name="check" className="h-3.5 w-3.5 shrink-0" />
+                    {step.deliverable}
+                  </span>
+                </div>
+              </StageFrame>
+            </GlowCard>
           ))}
         </div>
 
-        <div className="mt-6 flex flex-col items-center justify-between gap-4 rounded-2xl bg-panel-soft px-5 py-4 lg:flex-row">
-          <div className="flex items-center gap-3">
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-panel text-accent">
+        <div className="w-sbar">
+          <div className="w-sbar__text">
+            <span className="w-sbar__icon">
               <Icon name="hub" className="h-6 w-6" />
             </span>
             <div>
-              <div className="text-sm font-bold text-ink">{copy.sprint.title}</div>
+              <div className="text-sm font-bold text-ink">
+                {copy.sprint.title}
+              </div>
               <p className="text-[11px] leading-5 text-muted">
                 {copy.sprint.summary}
               </p>
             </div>
           </div>
-          <div className="flex shrink-0 items-center gap-2 font-mono text-[11px]">
-            {copy.sprint.pills.map((pill, index) => (
-              <span
-                key={pill}
-                className={`rounded-full bg-panel px-3 py-1.5 font-bold ${
-                  index === 0 ? "text-accent" : "text-ink"
-                }`}
-              >
-                {pill}
-              </span>
-            ))}
+
+          <div className="w-kps">
+            {copy.sprint.pills.map((pill, index) => {
+              const [value, ...label] = pill.split(" ");
+              return (
+                <span
+                  key={pill}
+                  className={`w-kp ${index === 0 ? "text-accent" : "text-ink"}`}
+                >
+                  <b>{value}</b>
+                  {label.join(" ")}
+                </span>
+              );
+            })}
           </div>
         </div>
       </div>

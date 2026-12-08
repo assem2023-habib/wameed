@@ -1,0 +1,165 @@
+/* ميثاق العمل */
+.w-val {
+  height: 100%;
+  border-radius: 18px;
+  padding: 1px;
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--accent) 30%, transparent),
+    color-mix(in srgb, var(--accent) 5%, transparent) 50%,
+    color-mix(in srgb, var(--accent) 18%, transparent)
+  );
+}
+
+.w-val__inner {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  border-radius: 17px;
+  padding: 20px 10px 18px;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--surface-panel) 92%, var(--accent) 5%),
+    var(--surface-panel)
+  );
+  text-align: center;
+}
+
+.w-val__ring {
+  position: relative;
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--surface-panel-deep) 85%, transparent);
+  color: var(--accent);
+  transition:
+    transform 350ms,
+    box-shadow 350ms;
+}
+
+.w-val__ring::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  opacity: 0;
+  animation: w-vring 3.2s ease-out infinite;
+  animation-delay: calc(var(--i, 0) * 400ms);
+}
+
+.w-val__ring svg { width: 26px; height: 26px; }
+
+.w-val:hover .w-val__ring {
+  transform: scale(1.08);
+  box-shadow: 0 0 28px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.w-group {
+  width: 176px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--wameed-snow) 20%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--wameed-night) 86%, var(--wameed-royal));
+  box-shadow: 0 14px 28px -14px rgb(0 0 0 / 0.7);
+  direction: ltr;
+}
+
+.w-group__head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: color-mix(in srgb, var(--wameed-royal) 72%, var(--wameed-night));
+  color: color-mix(in srgb, var(--wameed-neon) 60%, var(--wameed-snow));
+  font-family: var(--font-mono);
+  font-size: 9px;
+}
+
+.w-group__avatars {
+  display: flex;
+  margin-inline-start: auto;
+}
+
+.w-group__avatars i {
+  width: 13px;
+  height: 13px;
+  margin-inline-start: -4px;
+  border: 2px solid color-mix(in srgb, var(--wameed-royal) 72%, var(--wameed-night));
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--wameed-royal), var(--wameed-neon));
+}
+
+.w-group__lines {
+  display: grid;
+  gap: 6px;
+  padding: 8px 10px;
+}
+
+.w-group__lines span {
+  height: 7px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--wameed-royal) 74%, var(--wameed-neon) 10%);
+  opacity: 0;
+  animation: w-slide 4.5s infinite;
+}
+
+.w-group__lines span:nth-child(1) { width: 80%; }
+.w-group__lines span:nth-child(2) { width: 55%; background: var(--wameed-royal); animation-delay: 0.7s; }
+.w-group__lines span:nth-child(3) { width: 70%; animation-delay: 1.4s; }
+
+.w-handover {
+  position: relative;
+  width: 84px;
+  height: 84px;
+}
+
+.w-handover svg { width: 100%; height: 100%; }
+.w-handover__track { fill: none; stroke: color-mix(in srgb, var(--wameed-royal) 72%, var(--wameed-night)); stroke-width: 5; }
+.w-handover__ring {
+  fill: none;
+  stroke: var(--wameed-neon);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-dasharray: 189;
+  stroke-dashoffset: 189;
+  transform: rotate(-90deg);
+  transform-origin: center;
+  animation: w-handover 3.5s ease-in-out infinite;
+  filter: drop-shadow(0 0 5px var(--wameed-neon));
+}
+.w-handover__label {
+  fill: var(--wameed-snow);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@keyframes w-msg {
+  0% { opacity: 0; transform: translateY(8px); }
+  10%, 85% { opacity: 1; transform: none; }
+  100% { opacity: 0; }
+}
+@keyframes w-bounce { 50% { transform: translateY(-4px); opacity: 0.5; } }
+@keyframes w-kb {
+  0%, 12% { transform: translate(0, 0); }
+  38%, 55% { transform: translate(64px, 13px); }
+  80%, 100% { transform: translate(128px, 0); }
+}
+@keyframes w-newblock { 50% { background: color-mix(in srgb, var(--wameed-neon) 45%, var(--wameed-royal)); } }
+@keyframes w-vring {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+@keyframes w-slide {
+  0% { opacity: 0; transform: translateX(-8px); }
+  15%, 85% { opacity: 1; transform: none; }
+  100% { opacity: 0; }
+}
+@keyframes w-handover { 55%, 100% { stroke-dashoffset: 0; } }
+

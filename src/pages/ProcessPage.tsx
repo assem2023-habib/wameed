@@ -1,5 +1,6 @@
 import type { SiteContent } from "../content/types";
 import { PageStack } from "../components/motion/PageStack";
+import { ChannelCard } from "../components/process/ChannelCard";
 import { ProcessComparison } from "../components/process/ProcessComparison";
 import { StepTimeline } from "../components/process/StepTimeline";
 import { Icon, type IconName } from "../components/ui/Icon";
@@ -10,12 +11,6 @@ const METRIC_ICONS: Record<string, IconName> = {
   staging: "verified",
   ip: "shield",
   warranty: "headset",
-};
-
-const CHANNEL_ICONS: Record<string, IconName> = {
-  chat: "chat",
-  grid: "grid",
-  terminal: "terminal",
 };
 
 export function ProcessPage({ content }: { content: SiteContent }) {
@@ -121,23 +116,7 @@ export function ProcessPage({ content }: { content: SiteContent }) {
             className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3"
           >
             {copy.channels.items.map((channel) => (
-              <article
-                key={channel.id}
-                data-reveal
-                className="flex flex-col justify-between gap-5 rounded-3xl bg-panel p-6 transition-shadow hover:shadow-[0_0_24px_var(--accent-soft)]"
-              >
-                <div className="flex flex-col gap-4">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-accent/15 text-accent">
-                    <Icon name={CHANNEL_ICONS[channel.icon] ?? "chat"} className="h-6 w-6" />
-                  </span>
-                  <h3 className="text-base font-bold text-ink">{channel.title}</h3>
-                  <p className="text-xs leading-6 text-muted">{channel.summary}</p>
-                </div>
-                <div className="flex items-center justify-between border-t border-line/50 pt-3 text-[10px] text-accent">
-                  <span>{channel.footer}</span>
-                  <Icon name={channel.footerIcon as IconName} className="h-4 w-4" />
-                </div>
-              </article>
+              <ChannelCard key={channel.id} channel={channel} />
             ))}
           </div>
 

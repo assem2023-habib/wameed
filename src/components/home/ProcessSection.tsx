@@ -1,6 +1,8 @@
 import type { CSSProperties } from "react";
 
 import type { ProcessStep, SectionCopy } from "../../content/types";
+import { ProcessArt } from "../visuals/ProcessArt";
+import { GlowCard, StageFrame } from "../visuals/StageFrame";
 
 export function ProcessSection({
   copy,
@@ -33,31 +35,28 @@ export function ProcessSection({
 
         <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {ordered.map((step, index) => (
-            <li
-              key={step.id}
-              data-reveal
-              style={
-                {
-                  "--i": index,
-                  "--reveal-x": index % 2 ? "min(-55vw, -420px)" : "min(55vw, 420px)",
-                } as CSSProperties
-              }
-              className="group relative overflow-hidden rounded-2xl bg-panel p-6 ring-1 ring-line/70 transition-all duration-300 hover:ring-accent/45 hover:shadow-[0_0_28px_var(--accent-soft)]"
-            >
-              <span
-                aria-hidden="true"
-                dir="ltr"
-                className="pointer-events-none absolute right-5 top-2 font-display text-5xl leading-none text-accent/25 transition-colors duration-300 group-hover:text-accent/70"
+            <li key={step.id} className="h-full">
+              <GlowCard
+                data-reveal
+                style={
+                  {
+                    "--i": index,
+                    "--reveal-x":
+                      index % 2 ? "min(-55vw, -420px)" : "min(55vw, 420px)",
+                  } as CSSProperties
+                }
               >
-                {String(step.order).padStart(2, "0")}
-              </span>
-
-              <div className="relative pt-12">
-                <h3 className="text-xl font-bold text-ink">{step.title}</h3>
-                <p className="mt-2 text-sm leading-7 text-muted">
-                  {step.summary}
-                </p>
-              </div>
+                <StageFrame
+                  number={String(step.order).padStart(2, "0")}
+                  art={<ProcessArt step={step.id} />}
+                  stageClassName="w-stage--compact"
+                >
+                  <h3 className="text-xl font-bold text-ink">{step.title}</h3>
+                  <p className="mt-2 text-sm leading-7 text-muted">
+                    {step.summary}
+                  </p>
+                </StageFrame>
+              </GlowCard>
             </li>
           ))}
         </ol>

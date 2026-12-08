@@ -1,5 +1,16 @@
 @import "tailwindcss";
 @import "./styles/tokens.css";
+@import "./styles/wameed/cards.css";
+@import "./styles/wameed/card-parts.css";
+@import "./styles/wameed/compare.css";
+@import "./styles/wameed/art-web.css";
+@import "./styles/wameed/art-ops.css";
+@import "./styles/wameed/art-process.css";
+@import "./styles/wameed/art-code.css";
+@import "./styles/wameed/art-workflow.css";
+@import "./styles/wameed/art-pillars.css";
+@import "./styles/wameed/art-channels.css";
+@import "./styles/wameed/art-charter.css";
 
 @theme inline {
   --color-canvas: var(--surface-canvas);
