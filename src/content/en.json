@@ -1571,6 +1571,7 @@
             "Suppliers, customers, orders and sales linked in one record.",
             "HR management inside the same system, without separate tools."
           ],
+          "video": "/projects/danac/demo.mp4",
           "metrics": [
             {
               "id": "danac-m0",
@@ -2295,6 +2296,9 @@
       "notFoundAction": "Back to the portfolio",
       "overviewTitle": "About the project",
       "benefitsTitle": "Benefits",
+      "videoTitle": "Project video",
+      "videoSummary": "A quick tour inside the system showing its main screens and functions.",
+      "videoFallback": "Your browser does not support video playback.",
       "galleryTitle": "Project gallery",
       "linksTitle": "Project links",
       "appsTitle": "Project apps",

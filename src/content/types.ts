@@ -355,6 +355,8 @@ export interface Project {
   memberIds?: string[];
   links?: ProjectLink[];
   cover?: ProjectImage;
+  /** مسار فيديو عرض المشروع داخل `public` (مثال: `/projects/danac/demo.mp4`). */
+  video?: string;
   gallery?: ProjectImage[];
   apps?: ProjectApp[];
 }
@@ -372,6 +374,9 @@ export interface ProjectDetailCopy {
   notFoundAction: string;
   overviewTitle: string;
   benefitsTitle: string;
+  videoTitle: string;
+  videoSummary: string;
+  videoFallback: string;
   galleryTitle: string;
   linksTitle: string;
   appsTitle: string;

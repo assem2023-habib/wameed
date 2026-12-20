@@ -1,6 +1,7 @@
 import type { Project, SiteContent } from "../content/types";
 import { ProjectHero } from "../components/projects/ProjectHero";
 import { ProjectShowcase } from "../components/projects/ProjectShowcase";
+import { ProjectVideo } from "../components/projects/ProjectVideo";
 import { Icon } from "../components/ui/Icon";
 import { localizeUrl } from "../routes/locale";
 
@@ -109,6 +110,8 @@ export function ProjectDetailPage({
           </div>
         </section>
       ) : null}
+
+      <ProjectVideo project={project} copy={copy} />
 
       <ProjectShowcase project={project} copy={copy} />
 
