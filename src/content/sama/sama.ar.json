@@ -967,7 +967,30 @@
         "title": "AI Smart Assistant App",
         "summary": "تطبيق Flutter بواجهة محادثة ذكية عبر OpenAI وGemini.",
         "description": "تطبيق جوال مبني بـ Flutter يستخدم واجهات REST (OpenAI/Gemini) ليقدّم للمستخدم واجهة محادثة ذكية متجاوبة.",
-        "hue": 200
+        "hue": 200,
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف توضيحي لتطبيق المساعد الذكي",
+          "sources": {
+            "default": "/projects/ai-assistant/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "رسم توضيحي لخطوات استخدام تطبيق المساعد الذكي",
+            "sources": {
+              "default": "/projects/ai-assistant/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "رسم توضيحي لأهم قدرات تطبيق المساعد الذكي",
+            "sources": {
+              "default": "/projects/ai-assistant/features-1440.webp"
+            }
+          }
+        ]
       },
       {
         "id": "private-commerce",
@@ -977,7 +1000,30 @@
         "title": "Private Commerce App & Dashboard",
         "summary": "حل تجاري خاص: تطبيق جوال ولوحة تحكم للإدارة.",
         "description": "حل تجاري خاص يتكوّن من تطبيق جوال ولوحة تحكم لإدارة النشاط.",
-        "hue": 225
+        "hue": 225,
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف توضيحي لتطبيق تجارة خاصة ولوحة التحكم",
+          "sources": {
+            "default": "/projects/private-commerce/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "رسم توضيحي لتسلسل الطلب من التطبيق إلى لوحة التحكم",
+            "sources": {
+              "default": "/projects/private-commerce/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "رسم توضيحي لأهم قدرات الحل التجاري",
+            "sources": {
+              "default": "/projects/private-commerce/features-1440.webp"
+            }
+          }
+        ]
       },
       {
         "id": "plug-cars",
@@ -989,7 +1035,30 @@
         "summary": "تطبيق لتأجير السيارات وبيعها لشركة Al-Qabis في العراق.",
         "description": "تطبيق جوال لشركة Al-Qabis في العراق يدعم عمليات تأجير السيارات وبيعها.",
         "hue": 30,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar"
+        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar",
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف توضيحي لتطبيق Plug Cars",
+          "sources": {
+            "default": "/projects/plug-cars/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "رسم توضيحي لخطوات التأجير أو الشراء في تطبيق Plug Cars",
+            "sources": {
+              "default": "/projects/plug-cars/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "رسم توضيحي لأهم قدرات تطبيق Plug Cars",
+            "sources": {
+              "default": "/projects/plug-cars/features-1440.webp"
+            }
+          }
+        ]
       },
       {
         "id": "slaughter",
@@ -1000,7 +1069,30 @@
         "title": "Animal Slaughtering App",
         "summary": "تطبيق لحجز طلبات الذبح في السعودية.",
         "description": "تطبيق لحجز طلبات الذبح في السعودية.",
-        "hue": 330
+        "hue": 330,
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف توضيحي لتطبيق حجز طلبات الذبح",
+          "sources": {
+            "default": "/projects/slaughter/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "رسم توضيحي لخطوات حجز طلب الذبح",
+            "sources": {
+              "default": "/projects/slaughter/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "رسم توضيحي لأهم قدرات تطبيق حجز طلبات الذبح",
+            "sources": {
+              "default": "/projects/slaughter/features-1440.webp"
+            }
+          }
+        ]
       },
       {
         "id": "fayhaa",
@@ -1011,7 +1103,30 @@
         "title": "Al-Fayhaa Sports Club Management System",
         "summary": "تطبيق ويندوز للعضويات وتسجيل الدورات وإدارة الموظفين.",
         "description": "تطبيق ويندوز لإدارة العضويات وتسجيل الدورات وشؤون العاملين في نادي الفيحاء الرياضي.",
-        "hue": 130
+        "hue": 130,
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف توضيحي لنظام إدارة نادي الفيحاء الرياضي",
+          "sources": {
+            "default": "/projects/fayhaa/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "رسم توضيحي لسير العمل في نظام إدارة نادي الفيحاء",
+            "sources": {
+              "default": "/projects/fayhaa/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "رسم توضيحي لأهم وحدات نظام إدارة نادي الفيحاء",
+            "sources": {
+              "default": "/projects/fayhaa/features-1440.webp"
+            }
+          }
+        ]
       }
     ]
   },

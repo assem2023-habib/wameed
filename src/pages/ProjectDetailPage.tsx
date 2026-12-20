@@ -1,6 +1,6 @@
 import type { Project, SiteContent } from "../content/types";
 import { PageStack } from "../components/motion/PageStack";
-import { ProjectPreview } from "../components/projects/ProjectPreview";
+import { ProjectHero } from "../components/projects/ProjectHero";
 import { ProjectShowcase } from "../components/projects/ProjectShowcase";
 import { Icon } from "../components/ui/Icon";
 import { localizeUrl } from "../routes/locale";
@@ -11,6 +11,9 @@ const TONE: Record<string, string> = {
   primary: "text-tech",
 };
 
+const EYEBROW = "font-mono text-[11px] tracking-[0.3em] text-accent";
+const HEADING = "mt-3 text-2xl font-black tracking-tight text-ink sm:text-3xl";
+
 export function ProjectDetailPage({
   content,
   project,
@@ -19,68 +22,26 @@ export function ProjectDetailPage({
   project: Project;
 }) {
   const copy = content.pages.projectDetail;
+  const overview = project.overview ?? project.summary;
 
   return (
     <PageStack>
-      <section className="mx-auto w-full max-w-7xl px-6 pt-28 lg:pt-36">
-        <a
-          data-reveal
-          href={localizeUrl("/projects/", content.locale)}
-          className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-accent"
-        >
-          <Icon name="arrow" className="h-4 w-4 rtl:rotate-180" />
-          {copy.back}
-        </a>
+      <ProjectHero content={content} project={project} />
 
-        <div className="mt-6 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
-          <div className="flex flex-col gap-4 lg:col-span-7" data-reveal-group>
-            <div data-reveal className="flex flex-wrap items-center justify-between gap-3">
-              <span
-                dir="ltr"
-                className="rounded bg-panel px-2.5 py-1 font-mono text-[10px] tracking-wider text-accent"
-              >
-                {project.badge}
-              </span>
-              <span className="flex items-center gap-1.5">
-                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-accent" />
-                <span dir="ltr" className="font-mono text-[10px] text-muted">
-                  {project.meta}
-                </span>
-              </span>
-            </div>
-
-            <h1
-              data-reveal
-              className="text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl"
-            >
-              {project.title}
-            </h1>
-            <p data-reveal className="text-base leading-8 text-muted">
-              {project.summary}
-            </p>
-
-            <div data-reveal className="flex flex-wrap items-center gap-3 pt-2">
-              <a
-                href={localizeUrl("/#contact", content.locale)}
-                className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-accent-ink shadow-[0_0_16px_var(--accent-glow)] transition-all hover:shadow-[0_0_24px_var(--accent-glow)] hover:brightness-110 active:scale-[0.98]"
-              >
-                {project.cta}
-                <Icon name="arrow" className="h-4 w-4 rtl:rotate-180" />
-              </a>
-              <a
-                href={localizeUrl("/projects/", content.locale)}
-                className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2.5 text-sm text-ink transition-colors hover:border-accent/60 hover:text-accent"
-              >
-                {copy.reviewLink}
-              </a>
-            </div>
+      <section className="border-t border-line/60">
+        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 gap-6 px-6 py-14 lg:grid-cols-12 lg:gap-10 lg:py-16">
+          <div className="lg:col-span-4">
+            <span className={EYEBROW}>01 // OVERVIEW</span>
+            <h2 className={HEADING}>{copy.overviewTitle}</h2>
           </div>
-
-          <div
-            data-reveal
-            className="flex flex-col gap-3 rounded-xl bg-panel-deep p-4 lg:col-span-5"
-          >
-            <ProjectPreview preview={project.preview} cover={project.cover} />
+          <div data-reveal className="flex flex-col gap-4 lg:col-span-8">
+            <p className="text-base leading-9 text-muted sm:text-lg">{overview}</p>
+            {project.aside ? (
+              <p className="inline-flex items-center gap-2 text-xs text-muted">
+                <Icon name="speed" className="h-4 w-4 text-accent" />
+                <bdi>{project.aside}</bdi>
+              </p>
+            ) : null}
           </div>
         </div>
       </section>
@@ -88,9 +49,8 @@ export function ProjectDetailPage({
       {project.features.length > 0 ? (
         <section className="border-t border-line/60">
           <div className="mx-auto w-full max-w-7xl px-6 py-14 lg:py-16">
-            <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-              {copy.featuresTitle}
-            </h2>
+            <span className={EYEBROW}>02 // FEATURES</span>
+            <h2 className={HEADING}>{copy.featuresTitle}</h2>
 
             <div
               data-reveal-group="soft"
@@ -100,20 +60,17 @@ export function ProjectDetailPage({
                 <article
                   key={feature.id}
                   data-reveal
-                  className="rounded-xl border border-line bg-panel/70 p-6 transition-colors hover:border-accent/50"
+                  className="group relative overflow-hidden rounded-2xl border border-line/70 bg-panel/60 p-6 transition-colors hover:border-accent/50"
                 >
-                  <span
-                    dir="ltr"
-                    className="font-mono text-[10px] tracking-widest text-accent"
-                  >
+                  <span className="font-mono text-xs font-bold text-accent">
                     {String(index + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="mt-2 text-base font-bold text-ink">
-                    {feature.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-7 text-muted">
-                    {feature.summary}
-                  </p>
+                  <h3 className="mt-3 text-lg font-bold text-ink">{feature.title}</h3>
+                  <p className="mt-2 text-sm leading-7 text-muted">{feature.summary}</p>
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute -bottom-10 -end-10 h-28 w-28 rounded-full bg-accent/10 opacity-0 blur-2xl transition-opacity group-hover:opacity-100"
+                  />
                 </article>
               ))}
             </div>
@@ -123,27 +80,26 @@ export function ProjectDetailPage({
 
       <ProjectShowcase project={project} copy={copy} />
 
-      <section className="border-t border-line/60 bg-panel-soft/40">
+      <section className="border-t border-line/60 bg-panel-soft/30">
         <div className="mx-auto w-full max-w-7xl px-6 py-14 lg:py-16">
-          <h2
-            data-reveal
-            className="text-2xl font-bold tracking-tight text-ink sm:text-3xl"
-          >
-            {copy.technicalTitle}
-          </h2>
+          <span className={EYEBROW}>03 // TECHNICAL</span>
+          <h2 className={HEADING}>{copy.technicalTitle}</h2>
 
           <div
             data-reveal-group="soft"
-            className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12"
+            className="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-12"
           >
-            <div className="lg:col-span-5">
-              <p className="text-[11px] text-muted">{project.techLabel}</p>
-              <div className="mt-3 flex flex-wrap gap-2">
+            <div
+              data-reveal
+              className="rounded-2xl border border-line/70 bg-panel/60 p-6 lg:col-span-5"
+            >
+              <p className="text-xs text-muted">{project.techLabel}</p>
+              <div className="mt-4 flex flex-wrap gap-2">
                 {project.technologies.map((technology) => (
                   <span
                     key={technology.label}
                     dir="ltr"
-                    className={`rounded bg-panel px-2.5 py-1 font-mono text-[11px] leading-5 ${
+                    className={`rounded-lg border border-line/50 bg-panel-deep/50 px-3 py-1.5 font-mono text-[11px] leading-5 ${
                       technology.accent ? "text-accent" : "text-ink"
                     }`}
                   >
@@ -153,17 +109,21 @@ export function ProjectDetailPage({
               </div>
             </div>
 
-            <div className="lg:col-span-7">
-              <p className="text-[11px] text-muted">{copy.metricsTitle}</p>
-              <dl className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+            <div
+              data-reveal
+              className="rounded-2xl border border-line/70 bg-panel/60 p-6 lg:col-span-7"
+            >
+              <p className="text-xs text-muted">{copy.metricsTitle}</p>
+              <dl className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
                 {project.metrics.map((metric) => (
-                  <div key={metric.id} className="rounded bg-panel p-3">
-                    <dt className="text-[11px] leading-5 text-muted">
-                      {metric.label}
-                    </dt>
+                  <div
+                    key={metric.id}
+                    className="rounded-xl border border-line/60 bg-panel-deep/50 p-4"
+                  >
+                    <dt className="text-[11px] leading-5 text-muted">{metric.label}</dt>
                     <dd
                       dir="ltr"
-                      className={`font-mono text-sm font-bold leading-6 ${TONE[metric.tone]}`}
+                      className={`mt-1 break-words font-mono text-sm font-bold leading-6 ${TONE[metric.tone]}`}
                     >
                       {metric.value}
                     </dd>
@@ -186,12 +146,8 @@ export function ProjectDetailPage({
           />
           <div className="relative z-10 flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
             <div className="max-w-xl">
-              <h2 className="text-xl font-black text-ink sm:text-2xl">
-                {copy.nextTitle}
-              </h2>
-              <p className="mt-2 text-sm leading-7 text-muted">
-                {copy.nextSummary}
-              </p>
+              <h2 className="text-xl font-black text-ink sm:text-2xl">{copy.nextTitle}</h2>
+              <p className="mt-2 text-sm leading-7 text-muted">{copy.nextSummary}</p>
             </div>
             <div className="flex flex-wrap gap-3">
               <a
@@ -223,7 +179,7 @@ export function ProjectNotFound({ content }: { content: SiteContent }) {
       <h1 className="text-3xl font-black text-ink">{copy.notFoundTitle}</h1>
       <p className="text-base leading-8 text-muted">{copy.notFoundSummary}</p>
       <a
-                        href={localizeUrl("/projects/", content.locale)}
+        href={localizeUrl("/projects/", content.locale)}
         className="mt-2 inline-flex items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-bold text-accent-ink"
       >
         {copy.notFoundAction}

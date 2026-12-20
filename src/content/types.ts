@@ -339,6 +339,8 @@ export interface Project {
   meta: string;
   title: string;
   summary: string;
+  /** فقرة تعريفية أطول تظهر في قسم «عن المشروع» بصفحة التفاصيل. */
+  overview?: string;
   metrics: ProjectMetric[];
   techLabel: string;
   technologies: ProjectTech[];
@@ -366,6 +368,7 @@ export interface ProjectDetailCopy {
   notFoundTitle: string;
   notFoundSummary: string;
   notFoundAction: string;
+  overviewTitle: string;
   galleryTitle: string;
   linksTitle: string;
   appsTitle: string;
@@ -392,6 +395,7 @@ export interface ProjectsPageCopy {
   empty: string;
   reset: string;
   resultPrefix: string;
+  detailsLabel: string;
   closing: {
     pill: string;
     eyebrow: string;

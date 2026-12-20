@@ -10,25 +10,32 @@ const KIND_LABEL: Record<ProjectLink["kind"], string> = {
   other: "LINK",
 };
 
-/** روابط المشروع أو التطبيق (متجر، حزمة، موقع) في أزرار واضحة. */
+/** روابط المشروع أو التطبيق (متجر، حزمة، موقع) في بطاقات واضحة. */
 export function ProjectLinks({ links }: { links?: ProjectLink[] }) {
   if (!links?.length) return null;
 
   return (
-    <ul className="flex flex-wrap gap-2.5">
+    <ul className="grid gap-3 sm:grid-cols-2">
       {links.map((link) => (
         <li key={link.id}>
           <a
             href={link.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-accent/40 bg-panel px-4 py-2 text-sm font-bold text-ink transition-colors hover:border-accent hover:bg-accent/10 hover:text-accent"
+            className="group flex items-center justify-between gap-4 rounded-2xl border border-line/70 bg-panel/60 px-5 py-4 transition-colors hover:border-accent/60 hover:bg-accent/5"
           >
-            <span dir="ltr" className="font-mono text-[10px] tracking-wider text-accent">
-              {KIND_LABEL[link.kind]}
+            <span className="flex flex-col gap-1">
+              <span dir="ltr" className="font-mono text-[10px] tracking-wider text-accent">
+                {KIND_LABEL[link.kind]}
+              </span>
+              <span className="text-sm font-bold text-ink transition-colors group-hover:text-accent">
+                {link.label}
+              </span>
             </span>
-            <span>{link.label}</span>
-            <span aria-hidden="true" className="text-accent">
+            <span
+              aria-hidden="true"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line text-accent transition-colors group-hover:border-accent group-hover:bg-accent group-hover:text-accent-ink"
+            >
               ↗
             </span>
           </a>

@@ -89,6 +89,8 @@ export function ProjectsPage({ content }: { content: SiteContent }) {
                   project={project}
                   mediaFirst={index % 2 === 1}
                   locale={content.locale}
+                  index={index + 1}
+                  detailsLabel={copy.detailsLabel}
                 />
               );
             })}

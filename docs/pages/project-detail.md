@@ -19,7 +19,7 @@
 بعد الميزات والتفاصيل الفنية اعرض روابط المشروع ومعرض صوره ثم تطبيقاته، وكذلك أعضاء الفريق المساهمين (`memberIds`) ونطاق المشروع (`scope`: `"team"` أو `"personal"`). لكل تطبيق مجموعته الخاصة من الروابط والصور. يعتمد الغلاف والمعرض [قواعد اختيار الصور حسب الثيم](../project-apps-links-and-images/README.md).
 
 - يستخدم القالب `projects[]` نفسه من مرجع المعرض. يميّز زوج `(project.id, feature.id)` ميزة ضمن مشروعها. لا تُرسل كلتا الترجمتين إلى مكوّن React.
-- `ProjectDetailPage.tsx` يرتّب الأقسام؛ `ProjectFeatures.tsx` يقرأ ميزات السجل؛ `ProjectShowcase.tsx` يعرض الغلاف وروابط المشروع (`ProjectLinks`) ومعرض الصور (`ProjectGallery`) وتطبيقات المشروع (`ProjectApps` مع روابط ومعرض لكل تطبيق)؛ `src/routes/projects.ts` يختار المشروع وينشئ المسارات والبيانات الوصفية. صور المشروع من `public/projects/<dir>/` (تولّدها `npm run media`، وتُشارك مع ساما).
+- `ProjectDetailPage.tsx` يرتّب الأقسام؛ `ProjectHero.tsx` يعرض العنوان والملخص والغلاف وشريط المؤشرات؛ ثم قسم «عن المشروع» (`overview` أو `summary` عند غيابه) والميزات و`ProjectShowcase.tsx` (روابط المشروع `ProjectLinks`، معرض الصور `ProjectGallery`، وتطبيقات المشروع `ProjectApps` بألسنة لكل جمهور مع روابطه وصوره) والتفاصيل الفنية؛ `src/routes/projects.ts` يختار المشروع وينشئ المسارات والبيانات الوصفية. صور المشروع من `public/projects/<dir>/` (تولّدها `npm run media` و`npm run media:art`، وتُشارك مع ساما).
 
 ## تسلسل التنفيذ
 

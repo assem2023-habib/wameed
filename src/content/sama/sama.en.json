@@ -967,7 +967,30 @@
         "title": "AI Smart Assistant App",
         "summary": "A Flutter app with a smart chat interface over OpenAI and Gemini.",
         "description": "A Flutter mobile app that uses REST APIs (OpenAI/Gemini) to give the user a responsive, intelligent chat interface.",
-        "hue": 200
+        "hue": 200,
+        "cover": {
+          "id": "cover",
+          "alt": "Illustrative cover of the AI Smart Assistant app",
+          "sources": {
+            "default": "/projects/ai-assistant/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "Illustration of the AI Smart Assistant user flow",
+            "sources": {
+              "default": "/projects/ai-assistant/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "Illustration of the AI Smart Assistant main capabilities",
+            "sources": {
+              "default": "/projects/ai-assistant/features-1440.webp"
+            }
+          }
+        ]
       },
       {
         "id": "private-commerce",
@@ -977,7 +1000,30 @@
         "title": "Private Commerce App & Dashboard",
         "summary": "A private commerce solution: a mobile app and a management dashboard.",
         "description": "A private commerce solution made of a mobile app and a dashboard for running the business.",
-        "hue": 225
+        "hue": 225,
+        "cover": {
+          "id": "cover",
+          "alt": "Illustrative cover of the private commerce app and dashboard",
+          "sources": {
+            "default": "/projects/private-commerce/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "Illustration of the order flow from app to dashboard",
+            "sources": {
+              "default": "/projects/private-commerce/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "Illustration of the private commerce main capabilities",
+            "sources": {
+              "default": "/projects/private-commerce/features-1440.webp"
+            }
+          }
+        ]
       },
       {
         "id": "plug-cars",
@@ -989,7 +1035,30 @@
         "summary": "A car rental and sales app for Al-Qabis in Iraq.",
         "description": "A mobile app for Al-Qabis in Iraq, supporting car rental and car sales.",
         "hue": 30,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar"
+        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar",
+        "cover": {
+          "id": "cover",
+          "alt": "Illustrative cover of the Plug Cars app",
+          "sources": {
+            "default": "/projects/plug-cars/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "Illustration of the rental or purchase flow in Plug Cars",
+            "sources": {
+              "default": "/projects/plug-cars/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "Illustration of the Plug Cars main capabilities",
+            "sources": {
+              "default": "/projects/plug-cars/features-1440.webp"
+            }
+          }
+        ]
       },
       {
         "id": "slaughter",
@@ -1000,7 +1069,30 @@
         "title": "Animal Slaughtering App",
         "summary": "An app for booking slaughtering requests in Saudi Arabia.",
         "description": "An app for booking slaughtering requests in Saudi Arabia.",
-        "hue": 330
+        "hue": 330,
+        "cover": {
+          "id": "cover",
+          "alt": "Illustrative cover of the slaughtering booking app",
+          "sources": {
+            "default": "/projects/slaughter/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "Illustration of the slaughtering booking flow",
+            "sources": {
+              "default": "/projects/slaughter/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "Illustration of the slaughtering booking app main capabilities",
+            "sources": {
+              "default": "/projects/slaughter/features-1440.webp"
+            }
+          }
+        ]
       },
       {
         "id": "fayhaa",
@@ -1011,7 +1103,30 @@
         "title": "Al-Fayhaa Sports Club Management System",
         "summary": "A Windows app for memberships, course registration and staff.",
         "description": "A Windows app for managing memberships, course registration and staff affairs at Al-Fayhaa Sports Club.",
-        "hue": 130
+        "hue": 130,
+        "cover": {
+          "id": "cover",
+          "alt": "Illustrative cover of the Al-Fayhaa Sports Club management system",
+          "sources": {
+            "default": "/projects/fayhaa/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "Illustration of the workflow in the Al-Fayhaa club system",
+            "sources": {
+              "default": "/projects/fayhaa/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "Illustration of the main modules of the Al-Fayhaa club system",
+            "sources": {
+              "default": "/projects/fayhaa/features-1440.webp"
+            }
+          }
+        ]
       }
     ]
   },

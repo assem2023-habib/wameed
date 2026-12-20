@@ -558,6 +558,11 @@
           "latin": "CLOUD & WEB"
         },
         {
+          "id": "desktop",
+          "label": "تطبيقات سطح المكتب",
+          "latin": "DESKTOP"
+        },
+        {
           "id": "tools",
           "label": "أدوات ومكتبات",
           "latin": "TOOLS & SDKS"
@@ -566,6 +571,7 @@
       "empty": "لا توجد مشاريع في هذا التصنيف.",
       "reset": "عرض كل المشاريع",
       "resultPrefix": "نتائج التصفية:",
+      "detailsLabel": "تفاصيل المشروع",
       "projects": [
         {
           "id": "shahrazed",
@@ -843,76 +849,6 @@
               "id": "encrypted-sync",
               "title": "مزامنة مشفّرة",
               "summary": "تزامن البيانات المشفّرة فور توفر الاتصال مع حل تعارضات CRDT."
-            }
-          ]
-        },
-        {
-          "id": "nexus-cloud-engine",
-          "category": "dashboard",
-          "badge": "CERTIFIED BY WAMEED // CLOUD-04",
-          "meta": "CONTROL PLANE · CLOUD CONSOLE",
-          "title": "بوابة التحكم السحابية (Nexus Cloud Engine)",
-          "summary": "منصة ويب موحدة للمراقبة والإدارة المركزية صممت للفرق التشغيلية الكبرى. تدمج بين التحليلات الحسابية الكثيفة في الوقت الفعلي والتحكم الصارم بصلاحيات الوصول، مع معالجة ما يزيد عن 4 ملايين حدث يومي عبر لوحة واحدة فائقة الاستجابة.",
-          "metrics": [
-            {
-              "id": "memory",
-              "label": "استهلاك الذاكرة",
-              "value": "< 45MB Heap",
-              "tone": "accent"
-            },
-            {
-              "id": "refresh",
-              "label": "معدل التحديث",
-              "value": "60 FPS Render",
-              "tone": "ink"
-            },
-            {
-              "id": "security",
-              "label": "مستوى الأمان",
-              "value": "SOC2 Type II",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "البنية البرمجية:",
-          "technologies": [
-            {
-              "label": "React / Next.js 14 App Router"
-            },
-            {
-              "label": "Tailwind CSS High Velocity"
-            },
-            {
-              "label": "ClickHouse Analytics"
-            },
-            {
-              "label": "Role-Based Granular Access",
-              "accent": true
-            }
-          ],
-          "cta": "اطلب مشروعاً مشابهاً",
-          "aside": "Lighthouse Score: 99/100",
-          "preview": {
-            "kind": "image",
-            "image": "/projects/nexus.jpg",
-            "alt": "لقطة من بوابة التحكم السحابية: لوحة تحليلات داكنة برسوم بيانية ومؤشرات لحظية",
-            "title": "Next.js 14 SSR & WebSocket",
-            "tag": "ZERO-DRIFT METRICS"
-          },
-          "features": [
-            {
-              "id": "monitoring",
-              "title": "مراقبة الأنظمة",
-              "summary": "تجمع اللوحة مؤشرات الأنظمة في مكان واحد بدل تتبّعها من عدة أدوات."
-            },
-            {
-              "id": "realtime-analytics",
-              "title": "تحليلات لحظية",
-              "summary": "معالجة أحداث متتابعة وعرضها على لوحة واحدة فائقة الاستجابة."
-            },
-            {
-              "id": "access-control",
-              "title": "صلاحيات دقيقة",
-              "summary": "تحكم بصلاحيات الوصول لكل دور تشغيلي داخل اللوحة نفسها."
             }
           ]
         },
@@ -1779,6 +1715,483 @@
               "default": "/projects/kbsh/cover-960.webp"
             }
           }
+        },
+        {
+          "id": "ai-assistant",
+          "category": "mobile",
+          "badge": "AI ASSISTANT // MOBILE-12",
+          "meta": "MOBILE · AI CHAT",
+          "title": "تطبيق المساعد الذكي (AI Assistant)",
+          "summary": "تطبيق جوال مبني بـ Flutter يقدّم واجهة محادثة ذكية متجاوبة تعتمد على OpenAI وGemini عبر واجهات REST.",
+          "overview": "تطبيق جوال يضع مساعدًا ذكيًا في واجهة محادثة بسيطة. يتصل التطبيق بمزوّدي الذكاء الاصطناعي OpenAI وGemini عبر واجهات REST، ويعرض الردود داخل جلسة محادثة مرتّبة تعمل على مختلف أحجام الشاشات.",
+          "metrics": [
+            {
+              "id": "ai-assistant-m0",
+              "label": "المنصة",
+              "value": "Mobile · Flutter",
+              "tone": "accent"
+            },
+            {
+              "id": "ai-assistant-m1",
+              "label": "المزوّدون",
+              "value": "OpenAI + Gemini",
+              "tone": "ink"
+            },
+            {
+              "id": "ai-assistant-m2",
+              "label": "النوع",
+              "value": "AI Chat",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "OpenAI API"
+            },
+            {
+              "label": "Gemini API"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/ai-assistant/cover-960.webp",
+            "alt": "غلاف توضيحي لتطبيق المساعد الذكي",
+            "title": "AI Assistant · Flutter UI",
+            "tag": "MOBILE · AI"
+          },
+          "features": [
+            {
+              "id": "chat",
+              "title": "محادثة ذكية",
+              "summary": "واجهة محادثة متجاوبة تعرض الأسئلة والأجوبة بشكل منسّق وسهل القراءة."
+            },
+            {
+              "id": "providers",
+              "title": "تكامل مع OpenAI وGemini",
+              "summary": "طبقة REST موحّدة تتعامل مع المزوّدين وتعيد الرد داخل التطبيق."
+            },
+            {
+              "id": "responsive",
+              "title": "تصميم متجاوب",
+              "summary": "تجربة متسقة على الهواتف بمختلف أحجام الشاشات."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف توضيحي لتطبيق المساعد الذكي",
+            "sources": {
+              "default": "/projects/ai-assistant/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "رسم توضيحي لخطوات استخدام تطبيق المساعد الذكي",
+              "caption": "رسم توضيحي لمسار الاستخدام: فتح التطبيق، طرح السؤال، ثم قراءة الإجابة.",
+              "sources": {
+                "default": "/projects/ai-assistant/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "رسم توضيحي لأهم قدرات تطبيق المساعد الذكي",
+              "caption": "رسم توضيحي لأهم القدرات: المحادثة الذكية، تكامل المزوّدين، والتصميم المتجاوب.",
+              "sources": {
+                "default": "/projects/ai-assistant/features-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "private-commerce",
+          "category": "mobile",
+          "badge": "PRIVATE COMMERCE // WEB-13",
+          "meta": "MOBILE + WEB · PRIVATE COMMERCE",
+          "title": "تطبيق تجارة خاصة ولوحة تحكم",
+          "summary": "حل تجاري خاص يتكوّن من تطبيق جوال للعملاء ولوحة تحكم لإدارة المنتجات والطلبات.",
+          "overview": "حل تجاري خاص يجمع تطبيق الجوال للعملاء مع لوحة تحكم ويب للإدارة. يتصفح العميل المنتجات ويُرسل طلبه من التطبيق، بينما يتابع فريق العمل المنتجات والطلبات من اللوحة.",
+          "metrics": [
+            {
+              "id": "private-commerce-m0",
+              "label": "المنصة",
+              "value": "Mobile + Web",
+              "tone": "accent"
+            },
+            {
+              "id": "private-commerce-m1",
+              "label": "الواجهة",
+              "value": "App + Dashboard",
+              "tone": "ink"
+            },
+            {
+              "id": "private-commerce-m2",
+              "label": "النوع",
+              "value": "Private Commerce",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Admin Dashboard"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/private-commerce/cover-960.webp",
+            "alt": "غلاف توضيحي لتطبيق تجارة خاصة ولوحة التحكم",
+            "title": "Commerce App + Dashboard",
+            "tag": "MOBILE · WEB"
+          },
+          "features": [
+            {
+              "id": "customer-app",
+              "title": "تطبيق للعملاء",
+              "summary": "تطبيق جوال لتصفح المنتجات وإرسال الطلبات بواجهة بسيطة."
+            },
+            {
+              "id": "dashboard",
+              "title": "لوحة تحكم للإدارة",
+              "summary": "لوحة ويب لمتابعة المنتجات والطلبات وتحديثها."
+            },
+            {
+              "id": "private-solution",
+              "title": "حل تجاري خاص",
+              "summary": "إعداد مخصّص يناسب طريقة عمل النشاط التجاري."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف توضيحي لتطبيق تجارة خاصة ولوحة التحكم",
+            "sources": {
+              "default": "/projects/private-commerce/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "رسم توضيحي لتسلسل الطلب من التطبيق إلى لوحة التحكم",
+              "caption": "رسم توضيحي لمسار الاستخدام: تصفح المنتجات، إرسال الطلب، ثم المتابعة من لوحة التحكم.",
+              "sources": {
+                "default": "/projects/private-commerce/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "رسم توضيحي لأهم قدرات الحل التجاري",
+              "caption": "رسم توضيحي لأهم القدرات: تطبيق العملاء، لوحة التحكم، وإدارة المنتجات والطلبات.",
+              "sources": {
+                "default": "/projects/private-commerce/features-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "plug-cars",
+          "category": "mobile",
+          "badge": "PLUG CARS // MOBILE-14",
+          "meta": "AUTOMOTIVE · RENTAL & SALES",
+          "title": "تطبيق Plug Cars لتأجير وبيع السيارات",
+          "summary": "تطبيق جوال لشركة Al-Qabis في العراق يدعم تأجير السيارات وبيعها، ومتاح على Google Play.",
+          "overview": "تطبيق جوال لشركة Al-Qabis في العراق يجمع تأجير السيارات وبيعها في مكان واحد. يتصفح المستخدم السيارات المتاحة، ويختار بين التأجير أو الشراء، ثم يرسل طلبه مباشرة من التطبيق.",
+          "metrics": [
+            {
+              "id": "plug-cars-m0",
+              "label": "المنصة",
+              "value": "Android",
+              "tone": "accent"
+            },
+            {
+              "id": "plug-cars-m1",
+              "label": "التوزيع",
+              "value": "Google Play",
+              "tone": "ink"
+            },
+            {
+              "id": "plug-cars-m2",
+              "label": "المجال",
+              "value": "Rental & Sales",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "Google Play"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/plug-cars/cover-960.webp",
+            "alt": "غلاف توضيحي لتطبيق Plug Cars",
+            "title": "Plug Cars · Rentals & Sales",
+            "tag": "AUTOMOTIVE · ANDROID"
+          },
+          "features": [
+            {
+              "id": "rentals",
+              "title": "تأجير السيارات",
+              "summary": "استعراض السيارات المتاحة للتأجير واختيار المناسب منها."
+            },
+            {
+              "id": "sales",
+              "title": "بيع السيارات",
+              "summary": "عرض السيارات المعروضة للبيع وإرسال طلب الشراء من التطبيق."
+            },
+            {
+              "id": "store",
+              "title": "متاح على Google Play",
+              "summary": "يمكن تنزيل التطبيق مباشرة من متجر Google Play."
+            }
+          ],
+          "links": [
+            {
+              "id": "play",
+              "kind": "google-play",
+              "label": "Plug Cars على Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف توضيحي لتطبيق Plug Cars",
+            "sources": {
+              "default": "/projects/plug-cars/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "رسم توضيحي لخطوات التأجير أو الشراء في تطبيق Plug Cars",
+              "caption": "رسم توضيحي لمسار الاستخدام: تصفح السيارات، اختيار التأجير أو الشراء، ثم إرسال الطلب.",
+              "sources": {
+                "default": "/projects/plug-cars/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "رسم توضيحي لأهم قدرات تطبيق Plug Cars",
+              "caption": "رسم توضيحي لأهم القدرات: التأجير، البيع، والتوزيع عبر Google Play.",
+              "sources": {
+                "default": "/projects/plug-cars/features-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "slaughter",
+          "category": "mobile",
+          "badge": "SLAUGHTER BOOKING // MOBILE-15",
+          "meta": "BOOKING · SACRIFICE ORDERS",
+          "title": "تطبيق حجز طلبات الذبح",
+          "summary": "تطبيق لحجز طلبات الذبح في المملكة العربية السعودية بخطوات قصيرة وواضحة.",
+          "overview": "تطبيق لحجز طلبات الذبح في المملكة العربية السعودية. يختار المستخدم الخدمة والموعد المناسب، ثم يؤكّد الحجز عبر خطوات قصيرة وواضحة، مع متابعة حالة الطلب.",
+          "metrics": [
+            {
+              "id": "slaughter-m0",
+              "label": "المنصة",
+              "value": "Mobile",
+              "tone": "accent"
+            },
+            {
+              "id": "slaughter-m1",
+              "label": "المنطقة",
+              "value": "Saudi Arabia",
+              "tone": "ink"
+            },
+            {
+              "id": "slaughter-m2",
+              "label": "النوع",
+              "value": "Booking",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/slaughter/cover-960.webp",
+            "alt": "غلاف توضيحي لتطبيق حجز طلبات الذبح",
+            "title": "Slaughter Booking · Mobile",
+            "tag": "BOOKING · MOBILE"
+          },
+          "features": [
+            {
+              "id": "booking",
+              "title": "حجز طلب الذبح",
+              "summary": "اختيار الخدمة المطلوبة وحجز طلب الذبح من التطبيق."
+            },
+            {
+              "id": "schedule",
+              "title": "اختيار الموعد",
+              "summary": "تحديد التاريخ والوقت المناسبين لإتمام الطلب."
+            },
+            {
+              "id": "tracking",
+              "title": "متابعة الطلب",
+              "summary": "الاطلاع على حالة الحجز بعد التأكيد."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف توضيحي لتطبيق حجز طلبات الذبح",
+            "sources": {
+              "default": "/projects/slaughter/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "رسم توضيحي لخطوات حجز طلب الذبح",
+              "caption": "رسم توضيحي لمسار الاستخدام: اختيار الخدمة، تحديد الموعد، ثم تأكيد الحجز.",
+              "sources": {
+                "default": "/projects/slaughter/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "رسم توضيحي لأهم قدرات تطبيق حجز طلبات الذبح",
+              "caption": "رسم توضيحي لأهم القدرات: الحجز، المواعيد، ومتابعة الطلب.",
+              "sources": {
+                "default": "/projects/slaughter/features-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fayhaa",
+          "category": "desktop",
+          "badge": "AL-FAYHAA // DESKTOP-16",
+          "meta": "WINDOWS · CLUB MANAGEMENT",
+          "title": "نظام إدارة نادي الفيحاء الرياضي",
+          "summary": "تطبيق سطح مكتب لنظام ويندوز لإدارة العضويات وتسجيل الدورات وشؤون الموظفين في نادي الفيحاء الرياضي.",
+          "overview": "تطبيق سطح مكتب لنظام ويندوز يدير أعمال نادي الفيحاء الرياضي من واجهة واحدة. يشمل إدارة العضويات وتسجيل الدورات وشؤون الموظفين، بما يناسب العمل اليومي في النادي.",
+          "metrics": [
+            {
+              "id": "fayhaa-m0",
+              "label": "المنصة",
+              "value": "Windows",
+              "tone": "accent"
+            },
+            {
+              "id": "fayhaa-m1",
+              "label": "المجال",
+              "value": "Sports Club",
+              "tone": "ink"
+            },
+            {
+              "id": "fayhaa-m2",
+              "label": "النوع",
+              "value": "Management",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Windows"
+            },
+            {
+              "label": "Desktop App"
+            },
+            {
+              "label": "Data Management",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/fayhaa/cover-960.webp",
+            "alt": "غلاف توضيحي لنظام إدارة نادي الفيحاء الرياضي",
+            "title": "Al-Fayhaa · Club System",
+            "tag": "WINDOWS · DESKTOP"
+          },
+          "features": [
+            {
+              "id": "memberships",
+              "title": "إدارة العضويات",
+              "summary": "تسجيل الأعضاء ومتابعة عضوياتهم وبياناتهم."
+            },
+            {
+              "id": "courses",
+              "title": "تسجيل الدورات",
+              "summary": "تسجيل الأعضاء في الدورات الرياضية ومتابعة أعداد المشاركين."
+            },
+            {
+              "id": "staff",
+              "title": "شؤون الموظفين",
+              "summary": "إدارة بيانات العاملين في النادي وشؤونهم اليومية."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف توضيحي لنظام إدارة نادي الفيحاء الرياضي",
+            "sources": {
+              "default": "/projects/fayhaa/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "رسم توضيحي لسير العمل في نظام إدارة نادي الفيحاء",
+              "caption": "رسم توضيحي لسير العمل: تسجيل العضو، تسجيله في الدورات، ثم متابعة الموظفين.",
+              "sources": {
+                "default": "/projects/fayhaa/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "رسم توضيحي لأهم وحدات نظام إدارة نادي الفيحاء",
+              "caption": "رسم توضيحي لأهم الوحدات: العضويات، الدورات، وشؤون الموظفين.",
+              "sources": {
+                "default": "/projects/fayhaa/features-1440.webp"
+              }
+            }
+          ]
         }
       ],
       "closing": {
@@ -1801,6 +2214,7 @@
       "notFoundTitle": "هذا المشروع غير موجود",
       "notFoundSummary": "قد يكون الرابط قديمًا أو المعرّف غير صحيح. يمكنك تصفح بقية الأعمال من المعرض.",
       "notFoundAction": "العودة إلى المعرض",
+      "overviewTitle": "عن المشروع",
       "galleryTitle": "صور المشروع",
       "linksTitle": "روابط المشروع",
       "appsTitle": "تطبيقات المشروع",

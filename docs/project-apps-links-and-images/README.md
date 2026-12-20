@@ -51,4 +51,4 @@
 ## حالة التنفيذ
 
 - طُبّقت الحقول الاختيارية (`cover`, `gallery`, `links`, `apps`, `scope`, `memberIds`) في `src/content/types.ts`، وعُرضت في وميض (`ProjectShowcase`) وساما (`SamaProjectMedia`).
-- تُخزَّن صور المشاريع في `public/projects/<dir>/` بمقاسات WebP: `480`/`960`/`1440`. الغلاف `-960`، والبطاقات المصغّرة `-480`، ومعرض الصور `-1440` مع `srcset`. يولّدها `npm run media` (`scripts/prepare-project-media.mjs`) من مجلد المصدر `C:/Users/RYZEN/Desktop/P` (أو `PROJECT_MEDIA_SRC`)، ويطبّق تمويه بيانات العملاء بأطلس إحداثيات مُرمَّز قبل التصغير.
+- تُخزَّن صور المشاريع في `public/projects/<dir>/` بمقاسات WebP: `480`/`960`/`1440`. الغلاف `-960`، والبطاقات المصغّرة `-480`، ومعرض الصور `-1440` مع `srcset`. يولّدها `npm run media` (`scripts/prepare-project-media.mjs`) من مجلد المصدر `C:/Users/RYZEN/Desktop/P` (أو `PROJECT_MEDIA_SRC`)، ويطبّق تمويه بيانات العملاء بأطلس إحداثيات مُرمَّز قبل التصغير. للمشاريع التي لا تتوفر لها لقطات (المساعد الذكي، التجارة الخاصة، Plug Cars، حجز الذبح، نادي الفيحاء) يولّد `npm run media:art` (`scripts/prepare-project-art.mjs`) أغلفة ولوحتي معرض توضيحيتين بنفس المقاسات.

@@ -1,5 +1,5 @@
 import type { ProjectImage, ProjectPreview as Preview } from "../../content/types";
-import { pickImageSource, useSiteTheme } from "./projectImage";
+import { pickImageSource, projectImageSrcSet, useSiteTheme } from "./projectImage";
 
 export function ProjectPreview({
   preview,
@@ -9,19 +9,36 @@ export function ProjectPreview({
   cover?: ProjectImage;
 }) {
   const theme = useSiteTheme();
+
   if (preview.kind === "image") {
     const coverSrc = cover ? pickImageSource(cover.sources, theme) : null;
+    const src = coverSrc ?? preview.image;
+    const large = coverSrc?.replace(/-960\.webp$/, "-1440.webp");
     return (
-      <div className="relative h-full min-h-[340px] w-full overflow-hidden rounded-lg bg-canvas">
-        <img
-          src={coverSrc ?? preview.image}
-          alt={cover?.alt ?? preview.alt ?? ""}
-          loading="lazy"
-          className="h-full w-full object-cover opacity-90 transition-transform duration-500 hover:scale-105"
+      <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-line/70 bg-canvas">
+        {src ? (
+          <img
+            src={src}
+            srcSet={large ? projectImageSrcSet(large) : undefined}
+            sizes="(min-width: 1024px) 560px, 92vw"
+            alt={cover?.alt ?? preview.alt ?? ""}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+          />
+        ) : null}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-canvas/90 via-canvas/10 to-transparent"
         />
-        <div className="absolute inset-x-3 bottom-3 flex flex-wrap items-center justify-between gap-2 rounded bg-panel/90 px-3 py-2 backdrop-blur">
-          <span className="text-[11px] text-ink">{preview.title}</span>
-          <span dir="ltr" className="font-mono text-[11px] text-accent">
+        <div className="absolute inset-x-4 bottom-4 flex flex-wrap items-center justify-between gap-2">
+          <span className="rounded-full border border-line/60 bg-panel/85 px-3 py-1 text-[11px] font-bold text-ink backdrop-blur">
+            {preview.title}
+          </span>
+          <span
+            dir="ltr"
+            className="rounded-full bg-accent/15 px-3 py-1 font-mono text-[10px] tracking-wider text-accent backdrop-blur"
+          >
             {preview.tag}
           </span>
         </div>
@@ -31,18 +48,19 @@ export function ProjectPreview({
 
   if (preview.kind === "radar") {
     return (
-      <div className="flex h-full min-h-[340px] w-full flex-col justify-between rounded-lg bg-canvas p-4">
+      <div className="flex aspect-video w-full flex-col justify-between overflow-hidden rounded-xl border border-line/70 bg-canvas p-4">
         <div className="flex items-center justify-between">
           <span dir="ltr" className="font-mono text-[11px] text-accent">
             {preview.title}
           </span>
-          <span className="h-2 w-2 animate-pulse rounded-full bg-accent" />
+          <span className="h-2 w-2 rounded-full bg-accent" />
         </div>
 
-        <div className="relative my-4 h-44 w-full overflow-hidden rounded-lg bg-panel-soft">
+        <div className="relative my-3 min-h-0 flex-1 overflow-hidden rounded-lg bg-panel-soft">
           <svg
             viewBox="0 0 300 150"
             fill="none"
+            preserveAspectRatio="none"
             aria-hidden="true"
             className="h-full w-full opacity-80"
           >
@@ -79,7 +97,7 @@ export function ProjectPreview({
             <span
               key={chip}
               dir="ltr"
-              className={`rounded bg-panel-soft px-2 py-1 text-center font-mono text-[10px] ${
+              className={`truncate rounded bg-panel-soft px-2 py-1 text-center font-mono text-[10px] ${
                 index === 1 ? "text-tech" : "text-ink"
               }`}
             >
@@ -92,7 +110,7 @@ export function ProjectPreview({
   }
 
   return (
-    <div className="flex h-full min-h-[340px] w-full flex-col justify-between rounded-lg bg-canvas p-4">
+    <div className="flex aspect-video w-full flex-col justify-between overflow-hidden rounded-xl border border-line/70 bg-canvas p-4">
       <div className="flex items-center justify-between border-b border-line pb-2">
         <span dir="ltr" className="font-mono text-[11px] text-muted">
           {preview.title}
@@ -102,11 +120,11 @@ export function ProjectPreview({
         </span>
       </div>
 
-      <div className="my-3 flex flex-col gap-2 rounded bg-panel-soft p-3 font-mono text-[11px]">
+      <div className="my-2 flex flex-col gap-1.5 rounded bg-panel-soft p-3 font-mono text-[11px]">
         {preview.rows?.map((row) => (
           <div key={row.label} className="flex items-center justify-between gap-2">
-            <span className="text-ink">{row.label}</span>
-            <span className={row.accent ? "text-accent" : "text-muted"}>
+            <span className="truncate text-ink">{row.label}</span>
+            <span className={`shrink-0 ${row.accent ? "text-accent" : "text-muted"}`}>
               {row.value}
             </span>
           </div>
@@ -120,10 +138,10 @@ export function ProjectPreview({
       </div>
 
       {preview.code ? (
-        <div className="rounded bg-panel-soft p-3">
+        <div className="rounded bg-panel-soft px-3 py-2">
           <code
             dir="ltr"
-            className="block break-words font-mono text-[10px] leading-5 text-muted"
+            className="line-clamp-2 block break-words font-mono text-[10px] leading-5 text-muted"
           >
             {preview.code}
           </code>

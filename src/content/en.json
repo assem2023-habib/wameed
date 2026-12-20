@@ -558,6 +558,11 @@
           "latin": "CLOUD & WEB"
         },
         {
+          "id": "desktop",
+          "label": "Desktop apps",
+          "latin": "DESKTOP"
+        },
+        {
           "id": "tools",
           "label": "Tools & SDKs",
           "latin": "PACKAGES"
@@ -566,6 +571,7 @@
       "empty": "No projects in this category.",
       "reset": "Show all projects",
       "resultPrefix": "Filtered results:",
+      "detailsLabel": "View project",
       "projects": [
         {
           "id": "shahrazed",
@@ -843,76 +849,6 @@
               "id": "encrypted-sync",
               "title": "Encrypted sync",
               "summary": "Encrypted data syncs as soon as a connection returns, with CRDT conflict resolution."
-            }
-          ]
-        },
-        {
-          "id": "nexus-cloud-engine",
-          "category": "dashboard",
-          "badge": "CERTIFIED BY WAMEED // CLOUD-04",
-          "meta": "CONTROL PLANE · CLOUD CONSOLE",
-          "title": "Nexus Cloud Engine",
-          "summary": "A unified web platform for central monitoring and administration, built for large operations teams. It combines dense real-time analytics with strict access control, processing over 4 million daily events through one highly responsive console.",
-          "metrics": [
-            {
-              "id": "memory",
-              "label": "Memory footprint",
-              "value": "< 45MB Heap",
-              "tone": "accent"
-            },
-            {
-              "id": "refresh",
-              "label": "Render rate",
-              "value": "60 FPS Render",
-              "tone": "ink"
-            },
-            {
-              "id": "security",
-              "label": "Security level",
-              "value": "SOC2 Type II",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "Software architecture:",
-          "technologies": [
-            {
-              "label": "React / Next.js 14 App Router"
-            },
-            {
-              "label": "Tailwind CSS High Velocity"
-            },
-            {
-              "label": "ClickHouse Analytics"
-            },
-            {
-              "label": "Role-Based Granular Access",
-              "accent": true
-            }
-          ],
-          "cta": "Request a similar project",
-          "aside": "Lighthouse Score: 99/100",
-          "preview": {
-            "kind": "image",
-            "image": "/projects/nexus.jpg",
-            "alt": "Nexus Cloud Engine dashboard: a dark analytics console with charts and live metrics",
-            "title": "Next.js 14 SSR & WebSocket",
-            "tag": "ZERO-DRIFT METRICS"
-          },
-          "features": [
-            {
-              "id": "monitoring",
-              "title": "System monitoring",
-              "summary": "The console brings system indicators together instead of tracking several tools."
-            },
-            {
-              "id": "realtime-analytics",
-              "title": "Real-time analytics",
-              "summary": "Streaming events are processed and shown in one highly responsive console."
-            },
-            {
-              "id": "access-control",
-              "title": "Granular permissions",
-              "summary": "Access control for every operational role inside the same console."
             }
           ]
         },
@@ -1779,6 +1715,483 @@
               "default": "/projects/kbsh/cover-960.webp"
             }
           }
+        },
+        {
+          "id": "ai-assistant",
+          "category": "mobile",
+          "badge": "AI ASSISTANT // MOBILE-12",
+          "meta": "MOBILE · AI CHAT",
+          "title": "AI Smart Assistant App",
+          "summary": "A Flutter mobile app with a responsive smart chat interface powered by OpenAI and Gemini over REST APIs.",
+          "overview": "A mobile app that puts a smart assistant inside a simple chat interface. It connects to OpenAI and Gemini through REST APIs and shows the replies in a clean conversation that works across phone screen sizes.",
+          "metrics": [
+            {
+              "id": "ai-assistant-m0",
+              "label": "Platform",
+              "value": "Mobile · Flutter",
+              "tone": "accent"
+            },
+            {
+              "id": "ai-assistant-m1",
+              "label": "Providers",
+              "value": "OpenAI + Gemini",
+              "tone": "ink"
+            },
+            {
+              "id": "ai-assistant-m2",
+              "label": "Type",
+              "value": "AI Chat",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical stack:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "OpenAI API"
+            },
+            {
+              "label": "Gemini API"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/ai-assistant/cover-960.webp",
+            "alt": "Illustrative cover of the AI Smart Assistant app",
+            "title": "AI Assistant · Flutter UI",
+            "tag": "MOBILE · AI"
+          },
+          "features": [
+            {
+              "id": "chat",
+              "title": "Smart chat",
+              "summary": "A responsive chat interface that shows questions and answers in a clear, readable layout."
+            },
+            {
+              "id": "providers",
+              "title": "OpenAI and Gemini integration",
+              "summary": "A unified REST layer talks to both providers and brings the reply back into the app."
+            },
+            {
+              "id": "responsive",
+              "title": "Responsive design",
+              "summary": "A consistent experience on phones of different screen sizes."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "Illustrative cover of the AI Smart Assistant app",
+            "sources": {
+              "default": "/projects/ai-assistant/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "Illustration of the AI Smart Assistant user flow",
+              "caption": "Illustrative flow: open the app, ask a question, then read the answer.",
+              "sources": {
+                "default": "/projects/ai-assistant/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "Illustration of the AI Smart Assistant main capabilities",
+              "caption": "Illustrative capabilities: smart chat, provider integration, and responsive design.",
+              "sources": {
+                "default": "/projects/ai-assistant/features-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "private-commerce",
+          "category": "mobile",
+          "badge": "PRIVATE COMMERCE // WEB-13",
+          "meta": "MOBILE + WEB · PRIVATE COMMERCE",
+          "title": "Private Commerce App & Dashboard",
+          "summary": "A private commerce solution made of a customer mobile app and a dashboard for managing products and orders.",
+          "overview": "A private commerce solution that pairs a customer mobile app with a web dashboard for the team. Customers browse products and send orders from the app, while the team manages products and orders from the dashboard.",
+          "metrics": [
+            {
+              "id": "private-commerce-m0",
+              "label": "Platform",
+              "value": "Mobile + Web",
+              "tone": "accent"
+            },
+            {
+              "id": "private-commerce-m1",
+              "label": "Interface",
+              "value": "App + Dashboard",
+              "tone": "ink"
+            },
+            {
+              "id": "private-commerce-m2",
+              "label": "Type",
+              "value": "Private Commerce",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical stack:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Admin Dashboard"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/private-commerce/cover-960.webp",
+            "alt": "Illustrative cover of the private commerce app and dashboard",
+            "title": "Commerce App + Dashboard",
+            "tag": "MOBILE · WEB"
+          },
+          "features": [
+            {
+              "id": "customer-app",
+              "title": "Customer app",
+              "summary": "A mobile app for browsing products and sending orders through a simple interface."
+            },
+            {
+              "id": "dashboard",
+              "title": "Management dashboard",
+              "summary": "A web dashboard for following up and updating products and orders."
+            },
+            {
+              "id": "private-solution",
+              "title": "Private commerce solution",
+              "summary": "A custom setup that fits how the business actually works."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "Illustrative cover of the private commerce app and dashboard",
+            "sources": {
+              "default": "/projects/private-commerce/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "Illustration of the order flow from app to dashboard",
+              "caption": "Illustrative flow: browse products, send the order, then manage it from the dashboard.",
+              "sources": {
+                "default": "/projects/private-commerce/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "Illustration of the private commerce main capabilities",
+              "caption": "Illustrative capabilities: customer app, management dashboard, and products and orders.",
+              "sources": {
+                "default": "/projects/private-commerce/features-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "plug-cars",
+          "category": "mobile",
+          "badge": "PLUG CARS // MOBILE-14",
+          "meta": "AUTOMOTIVE · RENTAL & SALES",
+          "title": "Plug Cars – Car Rental & Sales",
+          "summary": "A mobile app for Al-Qabis in Iraq that supports car rental and car sales, available on Google Play.",
+          "overview": "A mobile app for Al-Qabis in Iraq that brings car rental and car sales together in one place. Users browse available cars, pick rental or purchase, then send the request directly from the app.",
+          "metrics": [
+            {
+              "id": "plug-cars-m0",
+              "label": "Platform",
+              "value": "Android",
+              "tone": "accent"
+            },
+            {
+              "id": "plug-cars-m1",
+              "label": "Distribution",
+              "value": "Google Play",
+              "tone": "ink"
+            },
+            {
+              "id": "plug-cars-m2",
+              "label": "Field",
+              "value": "Rental & Sales",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical stack:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "Google Play"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/plug-cars/cover-960.webp",
+            "alt": "Illustrative cover of the Plug Cars app",
+            "title": "Plug Cars · Rentals & Sales",
+            "tag": "AUTOMOTIVE · ANDROID"
+          },
+          "features": [
+            {
+              "id": "rentals",
+              "title": "Car rental",
+              "summary": "Browse cars available for rent and pick the right one."
+            },
+            {
+              "id": "sales",
+              "title": "Car sales",
+              "summary": "View cars listed for sale and send a purchase request from the app."
+            },
+            {
+              "id": "store",
+              "title": "Available on Google Play",
+              "summary": "The app can be downloaded directly from Google Play."
+            }
+          ],
+          "links": [
+            {
+              "id": "play",
+              "kind": "google-play",
+              "label": "Plug Cars on Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "Illustrative cover of the Plug Cars app",
+            "sources": {
+              "default": "/projects/plug-cars/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "Illustration of the rental or purchase flow in Plug Cars",
+              "caption": "Illustrative flow: browse cars, choose rental or purchase, then send the request.",
+              "sources": {
+                "default": "/projects/plug-cars/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "Illustration of the Plug Cars main capabilities",
+              "caption": "Illustrative capabilities: rentals, car sales, and Google Play distribution.",
+              "sources": {
+                "default": "/projects/plug-cars/features-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "slaughter",
+          "category": "mobile",
+          "badge": "SLAUGHTER BOOKING // MOBILE-15",
+          "meta": "BOOKING · SACRIFICE ORDERS",
+          "title": "Animal Slaughtering Booking App",
+          "summary": "An app for booking slaughtering requests in Saudi Arabia through short, clear steps.",
+          "overview": "An app for booking slaughtering requests in Saudi Arabia. Users choose the service and a suitable time, confirm the booking in a few short steps, and follow the request status.",
+          "metrics": [
+            {
+              "id": "slaughter-m0",
+              "label": "Platform",
+              "value": "Mobile",
+              "tone": "accent"
+            },
+            {
+              "id": "slaughter-m1",
+              "label": "Region",
+              "value": "Saudi Arabia",
+              "tone": "ink"
+            },
+            {
+              "id": "slaughter-m2",
+              "label": "Type",
+              "value": "Booking",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical stack:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/slaughter/cover-960.webp",
+            "alt": "Illustrative cover of the slaughtering booking app",
+            "title": "Slaughter Booking · Mobile",
+            "tag": "BOOKING · MOBILE"
+          },
+          "features": [
+            {
+              "id": "booking",
+              "title": "Slaughter request booking",
+              "summary": "Choose the needed service and book the slaughtering request from the app."
+            },
+            {
+              "id": "schedule",
+              "title": "Pick a time",
+              "summary": "Select the suitable date and time to complete the request."
+            },
+            {
+              "id": "tracking",
+              "title": "Follow the request",
+              "summary": "Check the booking status after confirmation."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "Illustrative cover of the slaughtering booking app",
+            "sources": {
+              "default": "/projects/slaughter/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "Illustration of the slaughtering booking flow",
+              "caption": "Illustrative flow: choose a service, pick a time, then confirm the booking.",
+              "sources": {
+                "default": "/projects/slaughter/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "Illustration of the slaughtering booking app main capabilities",
+              "caption": "Illustrative capabilities: booking, time selection, and request tracking.",
+              "sources": {
+                "default": "/projects/slaughter/features-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fayhaa",
+          "category": "desktop",
+          "badge": "AL-FAYHAA // DESKTOP-16",
+          "meta": "WINDOWS · CLUB MANAGEMENT",
+          "title": "Al-Fayhaa Sports Club Management System",
+          "summary": "A Windows desktop app for managing memberships, course registration and staff affairs at Al-Fayhaa Sports Club.",
+          "overview": "A Windows desktop app that runs Al-Fayhaa Sports Club operations from one interface. It covers membership management, course registration and staff affairs for the club's daily work.",
+          "metrics": [
+            {
+              "id": "fayhaa-m0",
+              "label": "Platform",
+              "value": "Windows",
+              "tone": "accent"
+            },
+            {
+              "id": "fayhaa-m1",
+              "label": "Field",
+              "value": "Sports Club",
+              "tone": "ink"
+            },
+            {
+              "id": "fayhaa-m2",
+              "label": "Type",
+              "value": "Management",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical stack:",
+          "technologies": [
+            {
+              "label": "Windows"
+            },
+            {
+              "label": "Desktop App"
+            },
+            {
+              "label": "Data Management",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/fayhaa/cover-960.webp",
+            "alt": "Illustrative cover of the Al-Fayhaa Sports Club management system",
+            "title": "Al-Fayhaa · Club System",
+            "tag": "WINDOWS · DESKTOP"
+          },
+          "features": [
+            {
+              "id": "memberships",
+              "title": "Membership management",
+              "summary": "Register members and keep their memberships and details in order."
+            },
+            {
+              "id": "courses",
+              "title": "Course registration",
+              "summary": "Register members in sports courses and follow participant counts."
+            },
+            {
+              "id": "staff",
+              "title": "Staff affairs",
+              "summary": "Manage club staff records and their daily affairs."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "Illustrative cover of the Al-Fayhaa Sports Club management system",
+            "sources": {
+              "default": "/projects/fayhaa/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "Illustration of the workflow in the Al-Fayhaa club system",
+              "caption": "Illustrative flow: register a member, enroll them in courses, then follow up with staff.",
+              "sources": {
+                "default": "/projects/fayhaa/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "Illustration of the main modules of the Al-Fayhaa club system",
+              "caption": "Illustrative modules: memberships, courses, and staff affairs.",
+              "sources": {
+                "default": "/projects/fayhaa/features-1440.webp"
+              }
+            }
+          ]
         }
       ],
       "closing": {
@@ -1801,6 +2214,7 @@
       "notFoundTitle": "This project does not exist",
       "notFoundSummary": "The link may be old or the identifier incorrect. You can browse the rest of the work from the portfolio.",
       "notFoundAction": "Back to the portfolio",
+      "overviewTitle": "About the project",
       "galleryTitle": "Project gallery",
       "linksTitle": "Project links",
       "appsTitle": "Project apps",
