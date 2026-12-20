@@ -35,7 +35,8 @@ export function useSamaStack() {
     const viewport = () => window.innerHeight;
     const clampIndex = (value: number) => Math.min(pages.length - 1, Math.max(0, value));
     const currentIndex = () => clampIndex(Math.round(window.scrollY / viewport()));
-    const modalOpen = () => Boolean(root.querySelector(".s-modal"));
+    // النافذة تُرسم خارج جذر التكدّس، فنتحقّق منها في الصفحة كلها.
+    const modalOpen = () => Boolean(document.querySelector(".s-modal"));
 
     const clearDepth = (inner: HTMLElement) => {
       if (!inner.style.transform) return;

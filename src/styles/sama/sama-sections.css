@@ -932,6 +932,7 @@
   width: min(520px, 100%);
   max-height: 90vh;
   overflow: auto;
+  overscroll-behavior: contain;
   padding: 0 0 26px;
   border-radius: 26px;
   background: var(--ink-2);
