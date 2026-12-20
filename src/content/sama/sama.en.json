@@ -409,8 +409,190 @@
     "titleAccent": "actually shipped",
     "items": [
       {
-        "id": "zawada",
+        "id": "fatoorah-app",
         "indexLabel": "01",
+        "type": "MOBILE · INVOICING",
+        "platform": "Mobile + tablet",
+        "where": "Saudi Arabia · Fatoorah",
+        "title": "Fatoorah App",
+        "summary": "A smart system for managing sales and purchase invoices and financial transactions on phone and tablet.",
+        "description": "Fatoorah App is a smart system for managing sales and purchase invoices and financial transactions through an easy interface that records transactions quickly and accurately. It supports multiple invoice types, stock tracking, customizable invoice templates and advanced reports for sales, purchases and financial performance.",
+        "hue": 175,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.app",
+        "cover": {
+          "id": "cover",
+          "alt": "Fatoorah App cover: invoicing system on phone and tablet",
+          "sources": {
+            "default": "/projects/fatoorah-app/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "clients",
+            "alt": "Clients screen in Fatoorah App with the client list",
+            "sources": {
+              "default": "/projects/fatoorah-app/clients-1440.webp"
+            }
+          },
+          {
+            "id": "invoices",
+            "alt": "Sales invoices screen in Fatoorah App",
+            "sources": {
+              "default": "/projects/fatoorah-app/invoices-1440.webp"
+            }
+          },
+          {
+            "id": "dashboard",
+            "alt": "Sales dashboard in Fatoorah App",
+            "sources": {
+              "default": "/projects/fatoorah-app/dashboard-1440.webp"
+            }
+          },
+          {
+            "id": "reports",
+            "alt": "Smart sales report in Fatoorah App",
+            "sources": {
+              "default": "/projects/fatoorah-app/reports-1440.webp"
+            }
+          },
+          {
+            "id": "all-in-one",
+            "alt": "All-in-one business dashboard in Fatoorah App",
+            "sources": {
+              "default": "/projects/fatoorah-app/all-in-one-1440.webp"
+            }
+          },
+          {
+            "id": "invoice-tablet",
+            "alt": "Sales invoice on tablet",
+            "sources": {
+              "default": "/projects/fatoorah-app/invoice-tablet-1440.webp"
+            }
+          },
+          {
+            "id": "quotes",
+            "alt": "Quotes list on tablet",
+            "sources": {
+              "default": "/projects/fatoorah-app/quotes-1440.webp"
+            }
+          },
+          {
+            "id": "purchases",
+            "alt": "Purchases dashboard on tablet",
+            "sources": {
+              "default": "/projects/fatoorah-app/purchases-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-pos",
+        "indexLabel": "02",
+        "type": "MOBILE · POS",
+        "platform": "Mobile + tablet",
+        "where": "Saudi Arabia · Fatoorah",
+        "title": "Fatoorah POS",
+        "summary": "A smart point-of-sale system for sales, stock and financial transactions in stores and restaurants.",
+        "description": "Fatoorah POS is a complete point-of-sale app for stores and restaurants: an easy interface for sales and accurate transaction records, stock tracking with low-quantity alerts, detailed sales, stock and financial reports, and flexible integration with payment systems. Built during Sama's work at Fatoorah in Saudi Arabia.",
+        "hue": 160,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app",
+        "cover": {
+          "id": "cover",
+          "alt": "Fatoorah POS cover",
+          "sources": {
+            "default": "/projects/fatoorah-pos/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "shift-report",
+            "alt": "Shift report in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/shift-report-1440.webp"
+            }
+          },
+          {
+            "id": "welcome",
+            "alt": "Welcome screen in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/welcome-1440.webp"
+            }
+          },
+          {
+            "id": "products",
+            "alt": "Products screen in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/products-1440.webp"
+            }
+          },
+          {
+            "id": "barcode",
+            "alt": "Barcode scanning in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/barcode-1440.webp"
+            }
+          },
+          {
+            "id": "account",
+            "alt": "Account and shift screen in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/account-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-pay",
+        "indexLabel": "03",
+        "type": "PACKAGE · PAYMENTS",
+        "platform": "Flutter · Dart",
+        "where": "Saudi Arabia · Fatoorah",
+        "title": "Fatoorah Pay SDK",
+        "summary": "An open-source Flutter package for the Fatoorah Pay gateway: payment links, payment intents and transactions.",
+        "description": "A Dart and Flutter package published on pub.dev (version 1.0.0, MIT license) that connects Flutter apps to the Fatoorah Pay gateway. It creates payment links and payment intents, lists, refunds and voids transactions, receives webhooks, and provides type-safe models and ApiResult error handling.",
+        "hue": 285,
+        "cover": {
+          "id": "cover",
+          "alt": "fatoorah_pay payment gateway package cover",
+          "sources": {
+            "default": "/projects/fatoorah-pay/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "Payment flow diagram in fatoorah_pay",
+            "sources": {
+              "default": "/projects/fatoorah-pay/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "fatoorah_pay features",
+            "sources": {
+              "default": "/projects/fatoorah-pay/features-1440.webp"
+            }
+          },
+          {
+            "id": "code",
+            "alt": "Dart and Flutter usage example for fatoorah_pay",
+            "sources": {
+              "default": "/projects/fatoorah-pay/code-1440.webp"
+            }
+          }
+        ],
+        "links": [
+          {
+            "id": "pub",
+            "kind": "website",
+            "label": "Package on pub.dev",
+            "href": "https://pub.dev/packages/fatoorah_pay"
+          }
+        ]
+      },
+      {
+        "id": "zawada",
+        "indexLabel": "04",
         "type": "MOBILE · DELIVERY",
         "platform": "Mobile · Android",
         "title": "Zawada App",
@@ -517,141 +699,159 @@
         ]
       },
       {
-        "id": "fatoorah-app",
-        "indexLabel": "02",
-        "type": "MOBILE · INVOICING",
-        "platform": "Mobile + tablet",
-        "where": "Saudi Arabia · Fatoorah",
-        "title": "Fatoorah App",
-        "summary": "A smart system for managing sales and purchase invoices and financial transactions on phone and tablet.",
-        "description": "Fatoorah App is a smart system for managing sales and purchase invoices and financial transactions through an easy interface that records transactions quickly and accurately. It supports multiple invoice types, stock tracking, customizable invoice templates and advanced reports for sales, purchases and financial performance.",
-        "hue": 175,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.app",
+        "id": "danac",
+        "indexLabel": "05",
+        "type": "WINDOWS",
+        "platform": "Windows",
+        "title": "Danac Warehouse Management System",
+        "summary": "A full Windows system for stock, suppliers, customers, orders, sales and staff.",
+        "description": "A Windows warehouse management system: register staff, customers and suppliers; track stock, orders and damaged items; and manage delegates, sales and human resources from one interface.",
+        "hue": 290,
         "cover": {
           "id": "cover",
-          "alt": "Fatoorah App cover: invoicing system on phone and tablet",
+          "alt": "Danac warehouse management home screen",
           "sources": {
-            "default": "/projects/fatoorah-app/cover-960.webp"
+            "default": "/projects/danac/cover-960.webp"
           }
         },
         "gallery": [
           {
-            "id": "clients",
-            "alt": "Clients screen in Fatoorah App with the client list",
+            "id": "inventory",
+            "alt": "Inventory screen in Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/clients-1440.webp"
+              "default": "/projects/danac/inventory-1440.webp"
             }
           },
           {
-            "id": "invoices",
-            "alt": "Sales invoices screen in Fatoorah App",
+            "id": "suppliers",
+            "alt": "Suppliers screen in Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/invoices-1440.webp"
+              "default": "/projects/danac/suppliers-1440.webp"
             }
           },
           {
-            "id": "dashboard",
-            "alt": "Sales dashboard in Fatoorah App",
+            "id": "damaged",
+            "alt": "Damaged items screen in Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/dashboard-1440.webp"
+              "default": "/projects/danac/damaged-1440.webp"
             }
           },
           {
-            "id": "reports",
-            "alt": "Smart sales report in Fatoorah App",
+            "id": "orders",
+            "alt": "Orders screen in Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/reports-1440.webp"
+              "default": "/projects/danac/orders-1440.webp"
             }
           },
           {
-            "id": "all-in-one",
-            "alt": "All-in-one business dashboard in Fatoorah App",
+            "id": "delegates",
+            "alt": "Delegates screen in Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/all-in-one-1440.webp"
+              "default": "/projects/danac/delegates-1440.webp"
             }
           },
           {
-            "id": "invoice-tablet",
-            "alt": "Sales invoice on tablet",
+            "id": "sales",
+            "alt": "Sales screen in Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/invoice-tablet-1440.webp"
+              "default": "/projects/danac/sales-1440.webp"
             }
           },
           {
-            "id": "quotes",
-            "alt": "Quotes list on tablet",
+            "id": "hr",
+            "alt": "Human resources screen in Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/quotes-1440.webp"
-            }
-          },
-          {
-            "id": "purchases",
-            "alt": "Purchases dashboard on tablet",
-            "sources": {
-              "default": "/projects/fatoorah-app/purchases-1440.webp"
+              "default": "/projects/danac/hr-1440.webp"
             }
           }
         ]
       },
       {
-        "id": "fatoorah-pos",
-        "indexLabel": "03",
-        "type": "MOBILE · POS",
-        "platform": "Mobile + tablet",
-        "where": "Saudi Arabia · Fatoorah",
-        "title": "Fatoorah POS",
-        "summary": "A smart point-of-sale system for sales, stock and financial transactions in stores and restaurants.",
-        "description": "Fatoorah POS is a complete point-of-sale app for stores and restaurants: an easy interface for sales and accurate transaction records, stock tracking with low-quantity alerts, detailed sales, stock and financial reports, and flexible integration with payment systems. Built during Sama's work at Fatoorah in Saudi Arabia.",
-        "hue": 160,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app",
+        "id": "plug-cars",
+        "indexLabel": "06",
+        "type": "MOBILE",
+        "platform": "Mobile",
+        "where": "Iraq · Al-Qabis",
+        "title": "Plug Cars",
+        "summary": "A car rental and sales app for Al-Qabis in Iraq.",
+        "description": "A mobile app for Al-Qabis in Iraq, supporting car rental and car sales.",
+        "hue": 30,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar",
         "cover": {
           "id": "cover",
-          "alt": "Fatoorah POS cover",
+          "alt": "Illustrative cover of the Plug Cars app",
           "sources": {
-            "default": "/projects/fatoorah-pos/cover-960.webp"
+            "default": "/projects/plug-cars/cover-960.webp"
           }
         },
         "gallery": [
           {
-            "id": "shift-report",
-            "alt": "Shift report in Fatoorah POS",
+            "id": "flow",
+            "alt": "Illustration of the rental or purchase flow in Plug Cars",
             "sources": {
-              "default": "/projects/fatoorah-pos/shift-report-1440.webp"
+              "default": "/projects/plug-cars/flow-1440.webp"
             }
           },
+          {
+            "id": "features",
+            "alt": "Illustration of the Plug Cars main capabilities",
+            "sources": {
+              "default": "/projects/plug-cars/features-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "soluche",
+        "indexLabel": "07",
+        "type": "MOBILE · EDUCATION",
+        "platform": "Mobile + tablet",
+        "title": "Soluche Online",
+        "summary": "An education platform for courses, live sessions, quizzes and certificates.",
+        "description": "An education app on Google Play with courses across science, technology, languages and personal development, live sessions with teachers, regular quizzes, certificates of achievement and recommendations that match each learner's interests.",
+        "hue": 205,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.dcs.soluche",
+        "cover": {
+          "id": "cover",
+          "alt": "Soluche education app cover",
+          "sources": {
+            "default": "/projects/soluche/cover-960.webp"
+          }
+        },
+        "gallery": [
           {
             "id": "welcome",
-            "alt": "Welcome screen in Fatoorah POS",
+            "alt": "Welcome and login screen in Soluche",
             "sources": {
-              "default": "/projects/fatoorah-pos/welcome-1440.webp"
+              "default": "/projects/soluche/welcome-1440.webp"
             }
           },
           {
-            "id": "products",
-            "alt": "Products screen in Fatoorah POS",
+            "id": "offers",
+            "alt": "Free offers screen in Soluche",
             "sources": {
-              "default": "/projects/fatoorah-pos/products-1440.webp"
+              "default": "/projects/soluche/offers-1440.webp"
             }
           },
           {
-            "id": "barcode",
-            "alt": "Barcode scanning in Fatoorah POS",
+            "id": "lessons",
+            "alt": "Teacher content and lessons in Soluche",
             "sources": {
-              "default": "/projects/fatoorah-pos/barcode-1440.webp"
+              "default": "/projects/soluche/lessons-1440.webp"
             }
           },
           {
-            "id": "account",
-            "alt": "Account and shift screen in Fatoorah POS",
+            "id": "quiz",
+            "alt": "Quiz screen in Soluche",
             "sources": {
-              "default": "/projects/fatoorah-pos/account-1440.webp"
+              "default": "/projects/soluche/quiz-1440.webp"
             }
           }
         ]
       },
       {
         "id": "shahrazad",
-        "indexLabel": "04",
+        "indexLabel": "08",
         "type": "MOBILE · E-COMMERCE",
         "platform": "Mobile + admin dashboard",
         "title": "Shahrazad App",
@@ -776,173 +976,8 @@
         ]
       },
       {
-        "id": "danac",
-        "indexLabel": "05",
-        "type": "WINDOWS",
-        "platform": "Windows",
-        "title": "Danac Warehouse Management System",
-        "summary": "A full Windows system for stock, suppliers, customers, orders, sales and staff.",
-        "description": "A Windows warehouse management system: register staff, customers and suppliers; track stock, orders and damaged items; and manage delegates, sales and human resources from one interface.",
-        "hue": 290,
-        "cover": {
-          "id": "cover",
-          "alt": "Danac warehouse management home screen",
-          "sources": {
-            "default": "/projects/danac/cover-960.webp"
-          }
-        },
-        "gallery": [
-          {
-            "id": "inventory",
-            "alt": "Inventory screen in Danac",
-            "sources": {
-              "default": "/projects/danac/inventory-1440.webp"
-            }
-          },
-          {
-            "id": "suppliers",
-            "alt": "Suppliers screen in Danac",
-            "sources": {
-              "default": "/projects/danac/suppliers-1440.webp"
-            }
-          },
-          {
-            "id": "damaged",
-            "alt": "Damaged items screen in Danac",
-            "sources": {
-              "default": "/projects/danac/damaged-1440.webp"
-            }
-          },
-          {
-            "id": "orders",
-            "alt": "Orders screen in Danac",
-            "sources": {
-              "default": "/projects/danac/orders-1440.webp"
-            }
-          },
-          {
-            "id": "delegates",
-            "alt": "Delegates screen in Danac",
-            "sources": {
-              "default": "/projects/danac/delegates-1440.webp"
-            }
-          },
-          {
-            "id": "sales",
-            "alt": "Sales screen in Danac",
-            "sources": {
-              "default": "/projects/danac/sales-1440.webp"
-            }
-          },
-          {
-            "id": "hr",
-            "alt": "Human resources screen in Danac",
-            "sources": {
-              "default": "/projects/danac/hr-1440.webp"
-            }
-          }
-        ]
-      },
-      {
-        "id": "soluche",
-        "indexLabel": "06",
-        "type": "MOBILE · EDUCATION",
-        "platform": "Mobile + tablet",
-        "title": "Soluche Online",
-        "summary": "An education platform for courses, live sessions, quizzes and certificates.",
-        "description": "An education app on Google Play with courses across science, technology, languages and personal development, live sessions with teachers, regular quizzes, certificates of achievement and recommendations that match each learner's interests.",
-        "hue": 205,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.dcs.soluche",
-        "cover": {
-          "id": "cover",
-          "alt": "Soluche education app cover",
-          "sources": {
-            "default": "/projects/soluche/cover-960.webp"
-          }
-        },
-        "gallery": [
-          {
-            "id": "welcome",
-            "alt": "Welcome and login screen in Soluche",
-            "sources": {
-              "default": "/projects/soluche/welcome-1440.webp"
-            }
-          },
-          {
-            "id": "offers",
-            "alt": "Free offers screen in Soluche",
-            "sources": {
-              "default": "/projects/soluche/offers-1440.webp"
-            }
-          },
-          {
-            "id": "lessons",
-            "alt": "Teacher content and lessons in Soluche",
-            "sources": {
-              "default": "/projects/soluche/lessons-1440.webp"
-            }
-          },
-          {
-            "id": "quiz",
-            "alt": "Quiz screen in Soluche",
-            "sources": {
-              "default": "/projects/soluche/quiz-1440.webp"
-            }
-          }
-        ]
-      },
-      {
-        "id": "fatoorah-pay",
-        "indexLabel": "07",
-        "type": "PACKAGE · PAYMENTS",
-        "platform": "Flutter · Dart",
-        "where": "Saudi Arabia · Fatoorah",
-        "title": "Fatoorah Pay SDK",
-        "summary": "An open-source Flutter package for the Fatoorah Pay gateway: payment links, payment intents and transactions.",
-        "description": "A Dart and Flutter package published on pub.dev (version 1.0.0, MIT license) that connects Flutter apps to the Fatoorah Pay gateway. It creates payment links and payment intents, lists, refunds and voids transactions, receives webhooks, and provides type-safe models and ApiResult error handling.",
-        "hue": 285,
-        "cover": {
-          "id": "cover",
-          "alt": "fatoorah_pay payment gateway package cover",
-          "sources": {
-            "default": "/projects/fatoorah-pay/cover-960.webp"
-          }
-        },
-        "gallery": [
-          {
-            "id": "flow",
-            "alt": "Payment flow diagram in fatoorah_pay",
-            "sources": {
-              "default": "/projects/fatoorah-pay/flow-1440.webp"
-            }
-          },
-          {
-            "id": "features",
-            "alt": "fatoorah_pay features",
-            "sources": {
-              "default": "/projects/fatoorah-pay/features-1440.webp"
-            }
-          },
-          {
-            "id": "code",
-            "alt": "Dart and Flutter usage example for fatoorah_pay",
-            "sources": {
-              "default": "/projects/fatoorah-pay/code-1440.webp"
-            }
-          }
-        ],
-        "links": [
-          {
-            "id": "pub",
-            "kind": "website",
-            "label": "Package on pub.dev",
-            "href": "https://pub.dev/packages/fatoorah_pay"
-          }
-        ]
-      },
-      {
         "id": "kbsh",
-        "indexLabel": "08",
+        "indexLabel": "09",
         "type": "MOBILE · ORDERS",
         "platform": "Mobile",
         "where": "Saudi Arabia",
@@ -961,7 +996,7 @@
       },
       {
         "id": "ai-assistant",
-        "indexLabel": "09",
+        "indexLabel": "10",
         "type": "MOBILE · AI",
         "platform": "Mobile",
         "title": "AI Smart Assistant App",
@@ -994,7 +1029,7 @@
       },
       {
         "id": "private-commerce",
-        "indexLabel": "10",
+        "indexLabel": "11",
         "type": "MOBILE · DASHBOARD",
         "platform": "Mobile + dashboard",
         "title": "Private Commerce App & Dashboard",
@@ -1021,41 +1056,6 @@
             "alt": "Illustration of the private commerce main capabilities",
             "sources": {
               "default": "/projects/private-commerce/features-1440.webp"
-            }
-          }
-        ]
-      },
-      {
-        "id": "plug-cars",
-        "indexLabel": "11",
-        "type": "MOBILE",
-        "platform": "Mobile",
-        "where": "Iraq · Al-Qabis",
-        "title": "Plug Cars",
-        "summary": "A car rental and sales app for Al-Qabis in Iraq.",
-        "description": "A mobile app for Al-Qabis in Iraq, supporting car rental and car sales.",
-        "hue": 30,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar",
-        "cover": {
-          "id": "cover",
-          "alt": "Illustrative cover of the Plug Cars app",
-          "sources": {
-            "default": "/projects/plug-cars/cover-960.webp"
-          }
-        },
-        "gallery": [
-          {
-            "id": "flow",
-            "alt": "Illustration of the rental or purchase flow in Plug Cars",
-            "sources": {
-              "default": "/projects/plug-cars/flow-1440.webp"
-            }
-          },
-          {
-            "id": "features",
-            "alt": "Illustration of the Plug Cars main capabilities",
-            "sources": {
-              "default": "/projects/plug-cars/features-1440.webp"
             }
           }
         ]

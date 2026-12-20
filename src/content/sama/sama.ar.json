@@ -409,8 +409,190 @@
     "titleAccent": "نُفّذت فعليًا",
     "items": [
       {
-        "id": "zawada",
+        "id": "fatoorah-app",
         "indexLabel": "01",
+        "type": "MOBILE · INVOICING",
+        "platform": "جوال + جهاز لوحي",
+        "where": "السعودية · شركة Fatoorah",
+        "title": "Fatoorah App",
+        "summary": "نظام ذكي لإدارة فواتير المبيعات والمشتريات والمعاملات المالية على الهاتف والجهاز اللوحي.",
+        "description": "تطبيق فاتورة نظام ذكي لإدارة الفواتير والمشتريات والمعاملات المالية، بواجهة سهلة الاستخدام لتسجيل المعاملات بدقة وسرعة. يدعم إنشاء أنواع متعددة من الفواتير، وتتبّع المخزون، وقوالب الفواتير القابلة للتخصيص، والتقارير المتقدمة لتحليل المبيعات والمشتريات والأداء المالي.",
+        "hue": 175,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.app",
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف تطبيق فاتورة: نظام إدارة الفواتير على الهاتف والجهاز اللوحي",
+          "sources": {
+            "default": "/projects/fatoorah-app/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "clients",
+            "alt": "شاشة العملاء في تطبيق فاتورة مع قائمة العملاء",
+            "sources": {
+              "default": "/projects/fatoorah-app/clients-1440.webp"
+            }
+          },
+          {
+            "id": "invoices",
+            "alt": "شاشة فواتير المبيعات في تطبيق فاتورة",
+            "sources": {
+              "default": "/projects/fatoorah-app/invoices-1440.webp"
+            }
+          },
+          {
+            "id": "dashboard",
+            "alt": "لوحة مؤشرات المبيعات في تطبيق فاتورة",
+            "sources": {
+              "default": "/projects/fatoorah-app/dashboard-1440.webp"
+            }
+          },
+          {
+            "id": "reports",
+            "alt": "التقرير الذكي للمبيعات في تطبيق فاتورة",
+            "sources": {
+              "default": "/projects/fatoorah-app/reports-1440.webp"
+            }
+          },
+          {
+            "id": "all-in-one",
+            "alt": "الشاشة الشاملة لمؤشرات النشاط في تطبيق فاتورة",
+            "sources": {
+              "default": "/projects/fatoorah-app/all-in-one-1440.webp"
+            }
+          },
+          {
+            "id": "invoice-tablet",
+            "alt": "فاتورة مبيعات على الجهاز اللوحي",
+            "sources": {
+              "default": "/projects/fatoorah-app/invoice-tablet-1440.webp"
+            }
+          },
+          {
+            "id": "quotes",
+            "alt": "قائمة عروض الأسعار على الجهاز اللوحي",
+            "sources": {
+              "default": "/projects/fatoorah-app/quotes-1440.webp"
+            }
+          },
+          {
+            "id": "purchases",
+            "alt": "مؤشرات المشتريات على الجهاز اللوحي",
+            "sources": {
+              "default": "/projects/fatoorah-app/purchases-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-pos",
+        "indexLabel": "02",
+        "type": "MOBILE · POS",
+        "platform": "جوال + جهاز لوحي",
+        "where": "السعودية · شركة Fatoorah",
+        "title": "Fatoorah POS",
+        "summary": "نظام نقاط بيع ذكي لإدارة المبيعات والمخزون والمعاملات المالية في المتاجر والمطاعم.",
+        "description": "نظام فاتورة POS تطبيق متكامل لإدارة نقاط البيع في المتاجر والمطاعم: واجهة سهلة لإدارة عمليات البيع وتسجيل المعاملات بدقة، وتتبّع المخزون مع التنبيه عند انخفاض الكميات، وتقارير مفصلة للمبيعات والمخزون والأداء المالي، وتكامل مرن مع أنظمة الدفع. من أعمال ساما خلال عملها في شركة Fatoorah في السعودية.",
+        "hue": 160,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app",
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف نظام فاتورة POS",
+          "sources": {
+            "default": "/projects/fatoorah-pos/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "shift-report",
+            "alt": "تقرير الوردية في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/shift-report-1440.webp"
+            }
+          },
+          {
+            "id": "welcome",
+            "alt": "شاشة الترحيب في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/welcome-1440.webp"
+            }
+          },
+          {
+            "id": "products",
+            "alt": "شاشة المنتجات في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/products-1440.webp"
+            }
+          },
+          {
+            "id": "barcode",
+            "alt": "مسح الباركود في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/barcode-1440.webp"
+            }
+          },
+          {
+            "id": "account",
+            "alt": "شاشة الحساب والوردية في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/account-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-pay",
+        "indexLabel": "03",
+        "type": "PACKAGE · PAYMENTS",
+        "platform": "Flutter · Dart",
+        "where": "السعودية · Fatoorah",
+        "title": "Fatoorah Pay SDK",
+        "summary": "حزمة Flutter مفتوحة المصدر لبوابة الدفع Fatoorah Pay: روابط الدفع، ونوايا الدفع، وإدارة المعاملات.",
+        "description": "حزمة Dart وFlutter منشورة على pub.dev (الإصدار 1.0.0، رخصة MIT) لربط تطبيقات Flutter ببوابة Fatoorah Pay. تتيح إنشاء روابط الدفع ونوايا الدفع، ومتابعة المعاملات واسترجاعها وإلغائها، واستقبال إشعارات Webhooks، مع نماذج آمنة الأنواع ومعالجة أخطاء بنمط ApiResult.",
+        "hue": 285,
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف حزمة fatoorah_pay لبوابة الدفع",
+          "sources": {
+            "default": "/projects/fatoorah-pay/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "مخطط تدفق الدفع في fatoorah_pay",
+            "sources": {
+              "default": "/projects/fatoorah-pay/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "ميزات حزمة fatoorah_pay",
+            "sources": {
+              "default": "/projects/fatoorah-pay/features-1440.webp"
+            }
+          },
+          {
+            "id": "code",
+            "alt": "مثال على استخدام fatoorah_pay في Dart وFlutter",
+            "sources": {
+              "default": "/projects/fatoorah-pay/code-1440.webp"
+            }
+          }
+        ],
+        "links": [
+          {
+            "id": "pub",
+            "kind": "website",
+            "label": "الحزمة على pub.dev",
+            "href": "https://pub.dev/packages/fatoorah_pay"
+          }
+        ]
+      },
+      {
+        "id": "zawada",
+        "indexLabel": "04",
         "type": "MOBILE · DELIVERY",
         "platform": "جوال · Android",
         "title": "Zawada App",
@@ -517,141 +699,159 @@
         ]
       },
       {
-        "id": "fatoorah-app",
-        "indexLabel": "02",
-        "type": "MOBILE · INVOICING",
-        "platform": "جوال + جهاز لوحي",
-        "where": "السعودية · شركة Fatoorah",
-        "title": "Fatoorah App",
-        "summary": "نظام ذكي لإدارة فواتير المبيعات والمشتريات والمعاملات المالية على الهاتف والجهاز اللوحي.",
-        "description": "تطبيق فاتورة نظام ذكي لإدارة الفواتير والمشتريات والمعاملات المالية، بواجهة سهلة الاستخدام لتسجيل المعاملات بدقة وسرعة. يدعم إنشاء أنواع متعددة من الفواتير، وتتبّع المخزون، وقوالب الفواتير القابلة للتخصيص، والتقارير المتقدمة لتحليل المبيعات والمشتريات والأداء المالي.",
-        "hue": 175,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.app",
+        "id": "danac",
+        "indexLabel": "05",
+        "type": "WINDOWS",
+        "platform": "ويندوز",
+        "title": "Danac Warehouse Management System",
+        "summary": "نظام ويندوز متكامل لإدارة المخزون والموردين والعملاء والطلبات والمبيعات والموظفين.",
+        "description": "نظام ويندوز لإدارة المستودعات: تسجيل الموظفين والعملاء والموردين، ومتابعة المخزون والطلبات والتالف، وإدارة المناديب والمبيعات وشؤون الموارد البشرية من واجهة واحدة.",
+        "hue": 290,
         "cover": {
           "id": "cover",
-          "alt": "غلاف تطبيق فاتورة: نظام إدارة الفواتير على الهاتف والجهاز اللوحي",
+          "alt": "الشاشة الرئيسية لنظام Danac لإدارة المخازن",
           "sources": {
-            "default": "/projects/fatoorah-app/cover-960.webp"
+            "default": "/projects/danac/cover-960.webp"
           }
         },
         "gallery": [
           {
-            "id": "clients",
-            "alt": "شاشة العملاء في تطبيق فاتورة مع قائمة العملاء",
+            "id": "inventory",
+            "alt": "شاشة المخزون في نظام Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/clients-1440.webp"
+              "default": "/projects/danac/inventory-1440.webp"
             }
           },
           {
-            "id": "invoices",
-            "alt": "شاشة فواتير المبيعات في تطبيق فاتورة",
+            "id": "suppliers",
+            "alt": "شاشة الموردين في نظام Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/invoices-1440.webp"
+              "default": "/projects/danac/suppliers-1440.webp"
             }
           },
           {
-            "id": "dashboard",
-            "alt": "لوحة مؤشرات المبيعات في تطبيق فاتورة",
+            "id": "damaged",
+            "alt": "شاشة التالف في نظام Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/dashboard-1440.webp"
+              "default": "/projects/danac/damaged-1440.webp"
             }
           },
           {
-            "id": "reports",
-            "alt": "التقرير الذكي للمبيعات في تطبيق فاتورة",
+            "id": "orders",
+            "alt": "شاشة الطلبات في نظام Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/reports-1440.webp"
+              "default": "/projects/danac/orders-1440.webp"
             }
           },
           {
-            "id": "all-in-one",
-            "alt": "الشاشة الشاملة لمؤشرات النشاط في تطبيق فاتورة",
+            "id": "delegates",
+            "alt": "شاشة المناديب في نظام Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/all-in-one-1440.webp"
+              "default": "/projects/danac/delegates-1440.webp"
             }
           },
           {
-            "id": "invoice-tablet",
-            "alt": "فاتورة مبيعات على الجهاز اللوحي",
+            "id": "sales",
+            "alt": "شاشة المبيعات في نظام Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/invoice-tablet-1440.webp"
+              "default": "/projects/danac/sales-1440.webp"
             }
           },
           {
-            "id": "quotes",
-            "alt": "قائمة عروض الأسعار على الجهاز اللوحي",
+            "id": "hr",
+            "alt": "شاشة الموارد البشرية في نظام Danac",
             "sources": {
-              "default": "/projects/fatoorah-app/quotes-1440.webp"
-            }
-          },
-          {
-            "id": "purchases",
-            "alt": "مؤشرات المشتريات على الجهاز اللوحي",
-            "sources": {
-              "default": "/projects/fatoorah-app/purchases-1440.webp"
+              "default": "/projects/danac/hr-1440.webp"
             }
           }
         ]
       },
       {
-        "id": "fatoorah-pos",
-        "indexLabel": "03",
-        "type": "MOBILE · POS",
-        "platform": "جوال + جهاز لوحي",
-        "where": "السعودية · شركة Fatoorah",
-        "title": "Fatoorah POS",
-        "summary": "نظام نقاط بيع ذكي لإدارة المبيعات والمخزون والمعاملات المالية في المتاجر والمطاعم.",
-        "description": "نظام فاتورة POS تطبيق متكامل لإدارة نقاط البيع في المتاجر والمطاعم: واجهة سهلة لإدارة عمليات البيع وتسجيل المعاملات بدقة، وتتبّع المخزون مع التنبيه عند انخفاض الكميات، وتقارير مفصلة للمبيعات والمخزون والأداء المالي، وتكامل مرن مع أنظمة الدفع. من أعمال ساما خلال عملها في شركة Fatoorah في السعودية.",
-        "hue": 160,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app",
+        "id": "plug-cars",
+        "indexLabel": "06",
+        "type": "MOBILE",
+        "platform": "جوال",
+        "where": "العراق · شركة Al-Qabis",
+        "title": "Plug Cars",
+        "summary": "تطبيق لتأجير السيارات وبيعها لشركة Al-Qabis في العراق.",
+        "description": "تطبيق جوال لشركة Al-Qabis في العراق يدعم عمليات تأجير السيارات وبيعها.",
+        "hue": 30,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar",
         "cover": {
           "id": "cover",
-          "alt": "غلاف نظام فاتورة POS",
+          "alt": "غلاف توضيحي لتطبيق Plug Cars",
           "sources": {
-            "default": "/projects/fatoorah-pos/cover-960.webp"
+            "default": "/projects/plug-cars/cover-960.webp"
           }
         },
         "gallery": [
           {
-            "id": "shift-report",
-            "alt": "تقرير الوردية في نظام فاتورة POS",
+            "id": "flow",
+            "alt": "رسم توضيحي لخطوات التأجير أو الشراء في تطبيق Plug Cars",
             "sources": {
-              "default": "/projects/fatoorah-pos/shift-report-1440.webp"
+              "default": "/projects/plug-cars/flow-1440.webp"
             }
           },
+          {
+            "id": "features",
+            "alt": "رسم توضيحي لأهم قدرات تطبيق Plug Cars",
+            "sources": {
+              "default": "/projects/plug-cars/features-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "soluche",
+        "indexLabel": "07",
+        "type": "MOBILE · EDUCATION",
+        "platform": "جوال + جهاز لوحي",
+        "title": "Soluche Online",
+        "summary": "منصة تعليمية للدورات والجلسات المباشرة والاختبارات والشهادات.",
+        "description": "تطبيق تعليمي على Google Play يقدّم دورات في مجالات متنوعة مثل العلوم والتقنية واللغات والتطوير الذاتي، مع جلسات مباشرة مع المعلمين، واختبارات دورية، وشهادات إنجاز، وتوصيات تناسب اهتمامات المتعلم.",
+        "hue": 205,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.dcs.soluche",
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف تطبيق Soluche التعليمي",
+          "sources": {
+            "default": "/projects/soluche/cover-960.webp"
+          }
+        },
+        "gallery": [
           {
             "id": "welcome",
-            "alt": "شاشة الترحيب في نظام فاتورة POS",
+            "alt": "شاشة الترحيب وتسجيل الدخول في Soluche",
             "sources": {
-              "default": "/projects/fatoorah-pos/welcome-1440.webp"
+              "default": "/projects/soluche/welcome-1440.webp"
             }
           },
           {
-            "id": "products",
-            "alt": "شاشة المنتجات في نظام فاتورة POS",
+            "id": "offers",
+            "alt": "شاشة العروض المجانية في Soluche",
             "sources": {
-              "default": "/projects/fatoorah-pos/products-1440.webp"
+              "default": "/projects/soluche/offers-1440.webp"
             }
           },
           {
-            "id": "barcode",
-            "alt": "مسح الباركود في نظام فاتورة POS",
+            "id": "lessons",
+            "alt": "محتوى المعلم والدروس في Soluche",
             "sources": {
-              "default": "/projects/fatoorah-pos/barcode-1440.webp"
+              "default": "/projects/soluche/lessons-1440.webp"
             }
           },
           {
-            "id": "account",
-            "alt": "شاشة الحساب والوردية في نظام فاتورة POS",
+            "id": "quiz",
+            "alt": "شاشة الاختبار في Soluche",
             "sources": {
-              "default": "/projects/fatoorah-pos/account-1440.webp"
+              "default": "/projects/soluche/quiz-1440.webp"
             }
           }
         ]
       },
       {
         "id": "shahrazad",
-        "indexLabel": "04",
+        "indexLabel": "08",
         "type": "MOBILE · E-COMMERCE",
         "platform": "جوال + لوحة إدارة",
         "title": "Shahrazad App",
@@ -776,173 +976,8 @@
         ]
       },
       {
-        "id": "danac",
-        "indexLabel": "05",
-        "type": "WINDOWS",
-        "platform": "ويندوز",
-        "title": "Danac Warehouse Management System",
-        "summary": "نظام ويندوز متكامل لإدارة المخزون والموردين والعملاء والطلبات والمبيعات والموظفين.",
-        "description": "نظام ويندوز لإدارة المستودعات: تسجيل الموظفين والعملاء والموردين، ومتابعة المخزون والطلبات والتالف، وإدارة المناديب والمبيعات وشؤون الموارد البشرية من واجهة واحدة.",
-        "hue": 290,
-        "cover": {
-          "id": "cover",
-          "alt": "الشاشة الرئيسية لنظام Danac لإدارة المخازن",
-          "sources": {
-            "default": "/projects/danac/cover-960.webp"
-          }
-        },
-        "gallery": [
-          {
-            "id": "inventory",
-            "alt": "شاشة المخزون في نظام Danac",
-            "sources": {
-              "default": "/projects/danac/inventory-1440.webp"
-            }
-          },
-          {
-            "id": "suppliers",
-            "alt": "شاشة الموردين في نظام Danac",
-            "sources": {
-              "default": "/projects/danac/suppliers-1440.webp"
-            }
-          },
-          {
-            "id": "damaged",
-            "alt": "شاشة التالف في نظام Danac",
-            "sources": {
-              "default": "/projects/danac/damaged-1440.webp"
-            }
-          },
-          {
-            "id": "orders",
-            "alt": "شاشة الطلبات في نظام Danac",
-            "sources": {
-              "default": "/projects/danac/orders-1440.webp"
-            }
-          },
-          {
-            "id": "delegates",
-            "alt": "شاشة المناديب في نظام Danac",
-            "sources": {
-              "default": "/projects/danac/delegates-1440.webp"
-            }
-          },
-          {
-            "id": "sales",
-            "alt": "شاشة المبيعات في نظام Danac",
-            "sources": {
-              "default": "/projects/danac/sales-1440.webp"
-            }
-          },
-          {
-            "id": "hr",
-            "alt": "شاشة الموارد البشرية في نظام Danac",
-            "sources": {
-              "default": "/projects/danac/hr-1440.webp"
-            }
-          }
-        ]
-      },
-      {
-        "id": "soluche",
-        "indexLabel": "06",
-        "type": "MOBILE · EDUCATION",
-        "platform": "جوال + جهاز لوحي",
-        "title": "Soluche Online",
-        "summary": "منصة تعليمية للدورات والجلسات المباشرة والاختبارات والشهادات.",
-        "description": "تطبيق تعليمي على Google Play يقدّم دورات في مجالات متنوعة مثل العلوم والتقنية واللغات والتطوير الذاتي، مع جلسات مباشرة مع المعلمين، واختبارات دورية، وشهادات إنجاز، وتوصيات تناسب اهتمامات المتعلم.",
-        "hue": 205,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.dcs.soluche",
-        "cover": {
-          "id": "cover",
-          "alt": "غلاف تطبيق Soluche التعليمي",
-          "sources": {
-            "default": "/projects/soluche/cover-960.webp"
-          }
-        },
-        "gallery": [
-          {
-            "id": "welcome",
-            "alt": "شاشة الترحيب وتسجيل الدخول في Soluche",
-            "sources": {
-              "default": "/projects/soluche/welcome-1440.webp"
-            }
-          },
-          {
-            "id": "offers",
-            "alt": "شاشة العروض المجانية في Soluche",
-            "sources": {
-              "default": "/projects/soluche/offers-1440.webp"
-            }
-          },
-          {
-            "id": "lessons",
-            "alt": "محتوى المعلم والدروس في Soluche",
-            "sources": {
-              "default": "/projects/soluche/lessons-1440.webp"
-            }
-          },
-          {
-            "id": "quiz",
-            "alt": "شاشة الاختبار في Soluche",
-            "sources": {
-              "default": "/projects/soluche/quiz-1440.webp"
-            }
-          }
-        ]
-      },
-      {
-        "id": "fatoorah-pay",
-        "indexLabel": "07",
-        "type": "PACKAGE · PAYMENTS",
-        "platform": "Flutter · Dart",
-        "where": "السعودية · Fatoorah",
-        "title": "Fatoorah Pay SDK",
-        "summary": "حزمة Flutter مفتوحة المصدر لبوابة الدفع Fatoorah Pay: روابط الدفع، ونوايا الدفع، وإدارة المعاملات.",
-        "description": "حزمة Dart وFlutter منشورة على pub.dev (الإصدار 1.0.0، رخصة MIT) لربط تطبيقات Flutter ببوابة Fatoorah Pay. تتيح إنشاء روابط الدفع ونوايا الدفع، ومتابعة المعاملات واسترجاعها وإلغائها، واستقبال إشعارات Webhooks، مع نماذج آمنة الأنواع ومعالجة أخطاء بنمط ApiResult.",
-        "hue": 285,
-        "cover": {
-          "id": "cover",
-          "alt": "غلاف حزمة fatoorah_pay لبوابة الدفع",
-          "sources": {
-            "default": "/projects/fatoorah-pay/cover-960.webp"
-          }
-        },
-        "gallery": [
-          {
-            "id": "flow",
-            "alt": "مخطط تدفق الدفع في fatoorah_pay",
-            "sources": {
-              "default": "/projects/fatoorah-pay/flow-1440.webp"
-            }
-          },
-          {
-            "id": "features",
-            "alt": "ميزات حزمة fatoorah_pay",
-            "sources": {
-              "default": "/projects/fatoorah-pay/features-1440.webp"
-            }
-          },
-          {
-            "id": "code",
-            "alt": "مثال على استخدام fatoorah_pay في Dart وFlutter",
-            "sources": {
-              "default": "/projects/fatoorah-pay/code-1440.webp"
-            }
-          }
-        ],
-        "links": [
-          {
-            "id": "pub",
-            "kind": "website",
-            "label": "الحزمة على pub.dev",
-            "href": "https://pub.dev/packages/fatoorah_pay"
-          }
-        ]
-      },
-      {
         "id": "kbsh",
-        "indexLabel": "08",
+        "indexLabel": "09",
         "type": "MOBILE · ORDERS",
         "platform": "جوال",
         "where": "السعودية",
@@ -961,7 +996,7 @@
       },
       {
         "id": "ai-assistant",
-        "indexLabel": "09",
+        "indexLabel": "10",
         "type": "MOBILE · AI",
         "platform": "جوال",
         "title": "AI Smart Assistant App",
@@ -994,7 +1029,7 @@
       },
       {
         "id": "private-commerce",
-        "indexLabel": "10",
+        "indexLabel": "11",
         "type": "MOBILE · DASHBOARD",
         "platform": "جوال + لوحة تحكم",
         "title": "Private Commerce App & Dashboard",
@@ -1021,41 +1056,6 @@
             "alt": "رسم توضيحي لأهم قدرات الحل التجاري",
             "sources": {
               "default": "/projects/private-commerce/features-1440.webp"
-            }
-          }
-        ]
-      },
-      {
-        "id": "plug-cars",
-        "indexLabel": "11",
-        "type": "MOBILE",
-        "platform": "جوال",
-        "where": "العراق · شركة Al-Qabis",
-        "title": "Plug Cars",
-        "summary": "تطبيق لتأجير السيارات وبيعها لشركة Al-Qabis في العراق.",
-        "description": "تطبيق جوال لشركة Al-Qabis في العراق يدعم عمليات تأجير السيارات وبيعها.",
-        "hue": 30,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar",
-        "cover": {
-          "id": "cover",
-          "alt": "غلاف توضيحي لتطبيق Plug Cars",
-          "sources": {
-            "default": "/projects/plug-cars/cover-960.webp"
-          }
-        },
-        "gallery": [
-          {
-            "id": "flow",
-            "alt": "رسم توضيحي لخطوات التأجير أو الشراء في تطبيق Plug Cars",
-            "sources": {
-              "default": "/projects/plug-cars/flow-1440.webp"
-            }
-          },
-          {
-            "id": "features",
-            "alt": "رسم توضيحي لأهم قدرات تطبيق Plug Cars",
-            "sources": {
-              "default": "/projects/plug-cars/features-1440.webp"
             }
           }
         ]

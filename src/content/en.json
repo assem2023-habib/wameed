@@ -574,234 +574,6 @@
       "detailsLabel": "View project",
       "projects": [
         {
-          "id": "shahrazed",
-          "category": "mobile",
-          "badge": "ENGINEERED BY WAMEED // PROD-01",
-          "meta": "E-COMMERCE · MOBILE ENGINE",
-          "title": "Shahrazed project",
-          "summary": "A complete clothing store system: a Flutter customer app and an admin dashboard app, powered by a Node.js, MySQL and Redis backend that handles colour- and size-level stock, timed cart reservations, multi-currency debts and invoices.",
-          "overview": "Shahrazad is a complete clothing store system made of a Flutter customer app, a Flutter admin dashboard and a Node.js/Express backend running on MySQL and Redis. Customers, and guests before sign-in, browse categories and products in colours and sizes; adding an item to the cart reserves the quantity for a limited time to prevent overselling and releases it automatically if the order is not completed. Checkout requires an Idempotency-Key so retries never create duplicate orders, and exchange rates are fixed at order time across USD, TRY and SYP. The dashboard manages products, orders, customers, debts and payments, coupons, tiered invoice discounts, statistics, staff permissions and audit logs, while a separate worker process generates PDF invoices and sends notifications through Firebase.",
-          "benefits": [
-            "No overselling: stock is reserved temporarily at colour and size level, and unfinished quantities are released automatically.",
-            "Accurate accounting in USD, TRY and SYP: exchange rates are fixed at order time, with customer debts, payments and credit balance.",
-            "One dashboard for the whole team with instant notifications, reports and PDF invoices, which cuts manual follow-up and calculation errors."
-          ],
-          "metrics": [
-            {
-              "id": "latency",
-              "label": "Currencies",
-              "value": "3 Currencies",
-              "tone": "accent"
-            },
-            {
-              "id": "payment",
-              "label": "Inventory",
-              "value": "Color · Size",
-              "tone": "ink"
-            },
-            {
-              "id": "data",
-              "label": "Order confirmation",
-              "value": "Idempotent",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "Technical architecture pillars:",
-          "technologies": [
-            {
-              "label": "Flutter"
-            },
-            {
-              "label": "Node.js · Express"
-            },
-            {
-              "label": "MySQL"
-            },
-            {
-              "label": "Redis · BullMQ",
-              "accent": true
-            },
-            {
-              "label": "Firebase (FCM)"
-            }
-          ],
-          "cta": "Request a similar project",
-          "preview": {
-            "kind": "image",
-            "image": "/projects/shahrazad/cover-960.webp",
-            "alt": "Shahrazad cover: admin dashboard and customer app",
-            "title": "Screen Flow: Guest to Checkout",
-            "tag": "FLUTTER UI"
-          },
-          "telemetry": {
-            "label": "View telemetry",
-            "title": "LOG // API_PIPELINE: ACTIVE",
-            "tag": "SSL/TLS 1.3",
-            "lines": [
-              "GUEST_ENDPOINT: /api/v2/catalog [CACHE HIT: 94%]",
-              "CUSTOMER_ENDPOINT: /api/v2/user/session [TOKEN ROTATION: OK]"
-            ]
-          },
-          "features": [
-            {
-              "id": "variants",
-              "title": "Products in colours and sizes",
-              "summary": "Each product has colours with their own images and sizes, with separate stock for each colour and size, and automatic image optimisation."
-            },
-            {
-              "id": "cart",
-              "title": "Cart with a timed hold",
-              "summary": "Adding an item to the cart reserves the quantity right away with a timer; if the order is not completed, the system returns the quantities to stock automatically."
-            },
-            {
-              "id": "orders",
-              "title": "Reliable, duplicate-free orders",
-              "summary": "Order confirmation with an Idempotency-Key creates exactly one order even when the request is retried, with clear states from pending to delivered."
-            },
-            {
-              "id": "debts",
-              "title": "Multi-currency debts and payments",
-              "summary": "A debt ledger for every customer, with payments applied to the oldest debt first, a credit balance for extra payments, and the exchange rate fixed at order time."
-            },
-            {
-              "id": "discounts",
-              "title": "Coupons and tiered invoice discounts",
-              "summary": "Percentage or fixed-amount coupons with usage limits, plus discount tiers calculated on the total of eligible items in the cart and saved on the order."
-            },
-            {
-              "id": "dashboard",
-              "title": "Dashboard and staff permissions",
-              "summary": "Manage products, orders, carts, customers, debts, coupons, statistics, staff permissions and audit logs, with employee, accountant and super-admin roles."
-            },
-            {
-              "id": "invoices",
-              "title": "PDF invoices and notifications",
-              "summary": "A separate worker process generates PDF invoices and sends Firebase notifications when an order changes or a debt or payment is recorded."
-            },
-            {
-              "id": "catalog",
-              "title": "Fast catalogue and caching",
-              "summary": "Fast browsing for guests and the catalogue through Redis caching for categories and banners, with a lighter mobile experience."
-            }
-          ],
-          "cover": {
-            "id": "cover",
-            "alt": "Shahrazad cover: admin dashboard and customer app",
-            "sources": {
-              "default": "/projects/shahrazad/cover-960.webp"
-            }
-          },
-          "apps": [
-            {
-              "id": "admin",
-              "audience": "admin",
-              "name": "Admin dashboard",
-              "summary": "Manage products, orders, customers, debts, coupons, tiered invoice discounts, statistics, staff and audit logs.",
-              "gallery": [
-                {
-                  "id": "admin-dashboard",
-                  "alt": "Shahrazad store dashboard",
-                  "sources": {
-                    "default": "/projects/shahrazad/admin-dashboard-1440.webp"
-                  }
-                },
-                {
-                  "id": "admin-statistics",
-                  "alt": "Best-selling products statistics in the admin dashboard",
-                  "sources": {
-                    "default": "/projects/shahrazad/admin-statistics-1440.webp"
-                  }
-                },
-                {
-                  "id": "admin-products",
-                  "alt": "Product management in the admin dashboard",
-                  "sources": {
-                    "default": "/projects/shahrazad/admin-products-1440.webp"
-                  }
-                },
-                {
-                  "id": "admin-orders",
-                  "alt": "Order management in the admin dashboard",
-                  "sources": {
-                    "default": "/projects/shahrazad/admin-orders-1440.webp"
-                  }
-                },
-                {
-                  "id": "admin-address",
-                  "alt": "Address change requests in the admin dashboard",
-                  "sources": {
-                    "default": "/projects/shahrazad/admin-address-1440.webp"
-                  }
-                },
-                {
-                  "id": "admin-carts",
-                  "alt": "Customer carts in the admin dashboard",
-                  "sources": {
-                    "default": "/projects/shahrazad/admin-carts-1440.webp"
-                  }
-                },
-                {
-                  "id": "admin-cart",
-                  "alt": "Customer cart details in the admin dashboard",
-                  "sources": {
-                    "default": "/projects/shahrazad/admin-cart-1440.webp"
-                  }
-                }
-              ]
-            },
-            {
-              "id": "customer",
-              "audience": "customer",
-              "name": "Customer app",
-              "summary": "Browse products in colours and sizes, manage the basket, orders, debts and addresses, and follow the order status.",
-              "gallery": [
-                {
-                  "id": "customer-home",
-                  "alt": "Home screen in the customer app",
-                  "sources": {
-                    "default": "/projects/shahrazad/customer-home-1440.webp"
-                  }
-                },
-                {
-                  "id": "customer-cart",
-                  "alt": "Shopping cart in the customer app",
-                  "sources": {
-                    "default": "/projects/shahrazad/customer-cart-1440.webp"
-                  }
-                },
-                {
-                  "id": "customer-orders",
-                  "alt": "Orders list in the customer app",
-                  "sources": {
-                    "default": "/projects/shahrazad/customer-orders-1440.webp"
-                  }
-                },
-                {
-                  "id": "customer-order-loading",
-                  "alt": "Order details loading screen in the customer app",
-                  "sources": {
-                    "default": "/projects/shahrazad/customer-order-loading-1440.webp"
-                  }
-                },
-                {
-                  "id": "customer-order",
-                  "alt": "Order details in the customer app",
-                  "sources": {
-                    "default": "/projects/shahrazad/customer-order-1440.webp"
-                  }
-                },
-                {
-                  "id": "customer-debts",
-                  "alt": "Customer debts screen in the customer app",
-                  "sources": {
-                    "default": "/projects/shahrazad/customer-debts-1440.webp"
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "fatoorah-app",
           "category": "mobile",
           "badge": "FATOORAH APP // INVOICING-05",
@@ -1077,6 +849,119 @@
           ]
         },
         {
+          "id": "fatoorah-pay",
+          "category": "tools",
+          "badge": "FATOORAH PAY // SDK-09",
+          "meta": "PACKAGE · PAYMENTS SDK",
+          "title": "Fatoorah Pay Flutter SDK",
+          "summary": "An open-source Flutter package for the Fatoorah Pay gateway: payment links, payment intents, transactions and webhooks.",
+          "overview": "An open-source Flutter package for the Fatoorah Pay gateway on pub.dev. It creates shareable payment links and custom payment intents inside the app, follows, refunds and cancels transactions, and receives real-time Webhook notifications. It is built to drop into Flutter apps with minimal code.",
+          "benefits": [
+            "Add online payment to a Flutter app quickly.",
+            "Flexible payment links and intents for different use cases.",
+            "Transaction tracking and live notifications without building a custom gateway."
+          ],
+          "metrics": [
+            {
+              "id": "fatoorah-pay-m0",
+              "label": "Version",
+              "value": "1.0.0",
+              "tone": "accent"
+            },
+            {
+              "id": "fatoorah-pay-m1",
+              "label": "License",
+              "value": "MIT",
+              "tone": "ink"
+            },
+            {
+              "id": "fatoorah-pay-m2",
+              "label": "Platform",
+              "value": "Flutter SDK",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical stack:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "Dio"
+            },
+            {
+              "label": "Webhooks & Refunds",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/fatoorah-pay/cover-960.webp",
+            "alt": "fatoorah_pay payment gateway package cover",
+            "title": "fatoorah_pay · Flutter SDK",
+            "tag": "PUB.DEV · MIT"
+          },
+          "features": [
+            {
+              "id": "links",
+              "title": "Payment links",
+              "summary": "Create shareable payment links for messaging, email or QR codes with no extra code."
+            },
+            {
+              "id": "intents",
+              "title": "Payment intents",
+              "summary": "Custom in-app checkout with line items and full control of the payment lifecycle."
+            },
+            {
+              "id": "transactions",
+              "title": "Transactions and webhooks",
+              "summary": "List, refund and void transactions, and receive webhook notifications in real time."
+            }
+          ],
+          "links": [
+            {
+              "id": "pub",
+              "kind": "website",
+              "label": "Package on pub.dev",
+              "href": "https://pub.dev/packages/fatoorah_pay"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "fatoorah_pay payment gateway package cover",
+            "sources": {
+              "default": "/projects/fatoorah-pay/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "Payment flow diagram in fatoorah_pay",
+              "sources": {
+                "default": "/projects/fatoorah-pay/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "fatoorah_pay features",
+              "sources": {
+                "default": "/projects/fatoorah-pay/features-1440.webp"
+              }
+            },
+            {
+              "id": "code",
+              "alt": "Dart and Flutter usage example for fatoorah_pay",
+              "sources": {
+                "default": "/projects/fatoorah-pay/code-1440.webp"
+              }
+            }
+          ]
+        },
+        {
           "id": "zawada",
           "category": "mobile",
           "badge": "ZAWADA // DELIVERY-07",
@@ -1294,239 +1179,6 @@
           ]
         },
         {
-          "id": "soluche",
-          "category": "mobile",
-          "badge": "SOLUCHE // EDUCATION-08",
-          "meta": "EDUCATION · COURSES & QUIZZES",
-          "title": "Soluche Online",
-          "summary": "An education platform for courses, live sessions, quizzes and certificates on phone and tablet.",
-          "overview": "An educational platform for courses, live sessions, exams and certificates on phone and tablet. It includes courses in science, technology, languages and self-development by experts, live sessions with qualified teachers and on-demand content, plus regular exams that measure progress.",
-          "benefits": [
-            "Flexible learning from phone or tablet.",
-            "Live sessions and recorded content in one place.",
-            "Track progress with exams and earn a certificate."
-          ],
-          "metrics": [
-            {
-              "id": "soluche-m0",
-              "label": "Field",
-              "value": "Education",
-              "tone": "accent"
-            },
-            {
-              "id": "soluche-m1",
-              "label": "Distribution",
-              "value": "Google Play",
-              "tone": "ink"
-            },
-            {
-              "id": "soluche-m2",
-              "label": "Content",
-              "value": "Courses + Quizzes",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "Technical stack:",
-          "technologies": [
-            {
-              "label": "Flutter"
-            },
-            {
-              "label": "REST API"
-            },
-            {
-              "label": "Video Sessions",
-              "accent": true
-            },
-            {
-              "label": "Android"
-            }
-          ],
-          "cta": "Request a similar project",
-          "preview": {
-            "kind": "image",
-            "image": "/projects/soluche/cover-960.webp",
-            "alt": "Soluche education app cover",
-            "title": "Soluche Online · Learning",
-            "tag": "EDUCATION · MOBILE"
-          },
-          "features": [
-            {
-              "id": "courses",
-              "title": "Courses and content",
-              "summary": "Courses in science, technology, languages and personal development, created by experts."
-            },
-            {
-              "id": "live",
-              "title": "Live sessions",
-              "summary": "Live sessions with qualified teachers and content available on demand."
-            },
-            {
-              "id": "quizzes",
-              "title": "Quizzes and certificates",
-              "summary": "Regular quizzes to measure progress and certificates on course completion."
-            }
-          ],
-          "links": [
-            {
-              "id": "play",
-              "kind": "google-play",
-              "label": "Soluche Online on Google Play",
-              "href": "https://play.google.com/store/apps/details?id=com.dcs.soluche"
-            }
-          ],
-          "cover": {
-            "id": "cover",
-            "alt": "Soluche education app cover",
-            "sources": {
-              "default": "/projects/soluche/cover-960.webp"
-            }
-          },
-          "gallery": [
-            {
-              "id": "welcome",
-              "alt": "Welcome and login screen in Soluche",
-              "sources": {
-                "default": "/projects/soluche/welcome-1440.webp"
-              }
-            },
-            {
-              "id": "offers",
-              "alt": "Free offers screen in Soluche",
-              "sources": {
-                "default": "/projects/soluche/offers-1440.webp"
-              }
-            },
-            {
-              "id": "lessons",
-              "alt": "Teacher content and lessons in Soluche",
-              "sources": {
-                "default": "/projects/soluche/lessons-1440.webp"
-              }
-            },
-            {
-              "id": "quiz",
-              "alt": "Quiz screen in Soluche",
-              "sources": {
-                "default": "/projects/soluche/quiz-1440.webp"
-              }
-            }
-          ]
-        },
-        {
-          "id": "fatoorah-pay",
-          "category": "tools",
-          "badge": "FATOORAH PAY // SDK-09",
-          "meta": "PACKAGE · PAYMENTS SDK",
-          "title": "Fatoorah Pay Flutter SDK",
-          "summary": "An open-source Flutter package for the Fatoorah Pay gateway: payment links, payment intents, transactions and webhooks.",
-          "overview": "An open-source Flutter package for the Fatoorah Pay gateway on pub.dev. It creates shareable payment links and custom payment intents inside the app, follows, refunds and cancels transactions, and receives real-time Webhook notifications. It is built to drop into Flutter apps with minimal code.",
-          "benefits": [
-            "Add online payment to a Flutter app quickly.",
-            "Flexible payment links and intents for different use cases.",
-            "Transaction tracking and live notifications without building a custom gateway."
-          ],
-          "metrics": [
-            {
-              "id": "fatoorah-pay-m0",
-              "label": "Version",
-              "value": "1.0.0",
-              "tone": "accent"
-            },
-            {
-              "id": "fatoorah-pay-m1",
-              "label": "License",
-              "value": "MIT",
-              "tone": "ink"
-            },
-            {
-              "id": "fatoorah-pay-m2",
-              "label": "Platform",
-              "value": "Flutter SDK",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "Technical stack:",
-          "technologies": [
-            {
-              "label": "Flutter"
-            },
-            {
-              "label": "Dart"
-            },
-            {
-              "label": "Dio"
-            },
-            {
-              "label": "Webhooks & Refunds",
-              "accent": true
-            }
-          ],
-          "cta": "Request a similar project",
-          "preview": {
-            "kind": "image",
-            "image": "/projects/fatoorah-pay/cover-960.webp",
-            "alt": "fatoorah_pay payment gateway package cover",
-            "title": "fatoorah_pay · Flutter SDK",
-            "tag": "PUB.DEV · MIT"
-          },
-          "features": [
-            {
-              "id": "links",
-              "title": "Payment links",
-              "summary": "Create shareable payment links for messaging, email or QR codes with no extra code."
-            },
-            {
-              "id": "intents",
-              "title": "Payment intents",
-              "summary": "Custom in-app checkout with line items and full control of the payment lifecycle."
-            },
-            {
-              "id": "transactions",
-              "title": "Transactions and webhooks",
-              "summary": "List, refund and void transactions, and receive webhook notifications in real time."
-            }
-          ],
-          "links": [
-            {
-              "id": "pub",
-              "kind": "website",
-              "label": "Package on pub.dev",
-              "href": "https://pub.dev/packages/fatoorah_pay"
-            }
-          ],
-          "cover": {
-            "id": "cover",
-            "alt": "fatoorah_pay payment gateway package cover",
-            "sources": {
-              "default": "/projects/fatoorah-pay/cover-960.webp"
-            }
-          },
-          "gallery": [
-            {
-              "id": "flow",
-              "alt": "Payment flow diagram in fatoorah_pay",
-              "sources": {
-                "default": "/projects/fatoorah-pay/flow-1440.webp"
-              }
-            },
-            {
-              "id": "features",
-              "alt": "fatoorah_pay features",
-              "sources": {
-                "default": "/projects/fatoorah-pay/features-1440.webp"
-              }
-            },
-            {
-              "id": "code",
-              "alt": "Dart and Flutter usage example for fatoorah_pay",
-              "sources": {
-                "default": "/projects/fatoorah-pay/code-1440.webp"
-              }
-            }
-          ]
-        },
-        {
           "id": "danac",
           "category": "dashboard",
           "badge": "DANAC // WAREHOUSE-10",
@@ -1654,6 +1306,462 @@
               "sources": {
                 "default": "/projects/danac/hr-1440.webp"
               }
+            }
+          ]
+        },
+        {
+          "id": "plug-cars",
+          "category": "mobile",
+          "badge": "PLUG CARS // MOBILE-14",
+          "meta": "AUTOMOTIVE · RENTAL & SALES",
+          "title": "Plug Cars – Car Rental & Sales",
+          "summary": "A mobile app for Al-Qabis in Iraq that supports car rental and car sales, available on Google Play.",
+          "overview": "A mobile app for Al-Qabis in Iraq that brings car rental and car sales together in one place. Users browse available cars, pick rental or purchase, then send the request directly from the app. It is available to download on Google Play.",
+          "benefits": [
+            "Access rental and sale cars in one place.",
+            "Send a rental or purchase request in simple steps.",
+            "Download the app directly from Google Play."
+          ],
+          "metrics": [
+            {
+              "id": "plug-cars-m0",
+              "label": "Platform",
+              "value": "Android",
+              "tone": "accent"
+            },
+            {
+              "id": "plug-cars-m1",
+              "label": "Distribution",
+              "value": "Google Play",
+              "tone": "ink"
+            },
+            {
+              "id": "plug-cars-m2",
+              "label": "Field",
+              "value": "Rental & Sales",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical stack:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "Google Play"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/plug-cars/cover-960.webp",
+            "alt": "Illustrative cover of the Plug Cars app",
+            "title": "Plug Cars · Rentals & Sales",
+            "tag": "AUTOMOTIVE · ANDROID"
+          },
+          "features": [
+            {
+              "id": "rentals",
+              "title": "Car rental",
+              "summary": "Browse cars available for rent and pick the right one."
+            },
+            {
+              "id": "sales",
+              "title": "Car sales",
+              "summary": "View cars listed for sale and send a purchase request from the app."
+            },
+            {
+              "id": "store",
+              "title": "Available on Google Play",
+              "summary": "The app can be downloaded directly from Google Play."
+            }
+          ],
+          "links": [
+            {
+              "id": "play",
+              "kind": "google-play",
+              "label": "Plug Cars on Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "Illustrative cover of the Plug Cars app",
+            "sources": {
+              "default": "/projects/plug-cars/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "Illustration of the rental or purchase flow in Plug Cars",
+              "caption": "Illustrative flow: browse cars, choose rental or purchase, then send the request.",
+              "sources": {
+                "default": "/projects/plug-cars/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "Illustration of the Plug Cars main capabilities",
+              "caption": "Illustrative capabilities: rentals, car sales, and Google Play distribution.",
+              "sources": {
+                "default": "/projects/plug-cars/features-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "soluche",
+          "category": "mobile",
+          "badge": "SOLUCHE // EDUCATION-08",
+          "meta": "EDUCATION · COURSES & QUIZZES",
+          "title": "Soluche Online",
+          "summary": "An education platform for courses, live sessions, quizzes and certificates on phone and tablet.",
+          "overview": "An educational platform for courses, live sessions, exams and certificates on phone and tablet. It includes courses in science, technology, languages and self-development by experts, live sessions with qualified teachers and on-demand content, plus regular exams that measure progress.",
+          "benefits": [
+            "Flexible learning from phone or tablet.",
+            "Live sessions and recorded content in one place.",
+            "Track progress with exams and earn a certificate."
+          ],
+          "metrics": [
+            {
+              "id": "soluche-m0",
+              "label": "Field",
+              "value": "Education",
+              "tone": "accent"
+            },
+            {
+              "id": "soluche-m1",
+              "label": "Distribution",
+              "value": "Google Play",
+              "tone": "ink"
+            },
+            {
+              "id": "soluche-m2",
+              "label": "Content",
+              "value": "Courses + Quizzes",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical stack:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "REST API"
+            },
+            {
+              "label": "Video Sessions",
+              "accent": true
+            },
+            {
+              "label": "Android"
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/soluche/cover-960.webp",
+            "alt": "Soluche education app cover",
+            "title": "Soluche Online · Learning",
+            "tag": "EDUCATION · MOBILE"
+          },
+          "features": [
+            {
+              "id": "courses",
+              "title": "Courses and content",
+              "summary": "Courses in science, technology, languages and personal development, created by experts."
+            },
+            {
+              "id": "live",
+              "title": "Live sessions",
+              "summary": "Live sessions with qualified teachers and content available on demand."
+            },
+            {
+              "id": "quizzes",
+              "title": "Quizzes and certificates",
+              "summary": "Regular quizzes to measure progress and certificates on course completion."
+            }
+          ],
+          "links": [
+            {
+              "id": "play",
+              "kind": "google-play",
+              "label": "Soluche Online on Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.dcs.soluche"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "Soluche education app cover",
+            "sources": {
+              "default": "/projects/soluche/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "welcome",
+              "alt": "Welcome and login screen in Soluche",
+              "sources": {
+                "default": "/projects/soluche/welcome-1440.webp"
+              }
+            },
+            {
+              "id": "offers",
+              "alt": "Free offers screen in Soluche",
+              "sources": {
+                "default": "/projects/soluche/offers-1440.webp"
+              }
+            },
+            {
+              "id": "lessons",
+              "alt": "Teacher content and lessons in Soluche",
+              "sources": {
+                "default": "/projects/soluche/lessons-1440.webp"
+              }
+            },
+            {
+              "id": "quiz",
+              "alt": "Quiz screen in Soluche",
+              "sources": {
+                "default": "/projects/soluche/quiz-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shahrazed",
+          "category": "mobile",
+          "badge": "ENGINEERED BY WAMEED // PROD-01",
+          "meta": "E-COMMERCE · MOBILE ENGINE",
+          "title": "Shahrazed project",
+          "summary": "A complete clothing store system: a Flutter customer app and an admin dashboard app, powered by a Node.js, MySQL and Redis backend that handles colour- and size-level stock, timed cart reservations, multi-currency debts and invoices.",
+          "overview": "Shahrazad is a complete clothing store system made of a Flutter customer app, a Flutter admin dashboard and a Node.js/Express backend running on MySQL and Redis. Customers, and guests before sign-in, browse categories and products in colours and sizes; adding an item to the cart reserves the quantity for a limited time to prevent overselling and releases it automatically if the order is not completed. Checkout requires an Idempotency-Key so retries never create duplicate orders, and exchange rates are fixed at order time across USD, TRY and SYP. The dashboard manages products, orders, customers, debts and payments, coupons, tiered invoice discounts, statistics, staff permissions and audit logs, while a separate worker process generates PDF invoices and sends notifications through Firebase.",
+          "benefits": [
+            "No overselling: stock is reserved temporarily at colour and size level, and unfinished quantities are released automatically.",
+            "Accurate accounting in USD, TRY and SYP: exchange rates are fixed at order time, with customer debts, payments and credit balance.",
+            "One dashboard for the whole team with instant notifications, reports and PDF invoices, which cuts manual follow-up and calculation errors."
+          ],
+          "metrics": [
+            {
+              "id": "latency",
+              "label": "Currencies",
+              "value": "3 Currencies",
+              "tone": "accent"
+            },
+            {
+              "id": "payment",
+              "label": "Inventory",
+              "value": "Color · Size",
+              "tone": "ink"
+            },
+            {
+              "id": "data",
+              "label": "Order confirmation",
+              "value": "Idempotent",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "Technical architecture pillars:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Node.js · Express"
+            },
+            {
+              "label": "MySQL"
+            },
+            {
+              "label": "Redis · BullMQ",
+              "accent": true
+            },
+            {
+              "label": "Firebase (FCM)"
+            }
+          ],
+          "cta": "Request a similar project",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/shahrazad/cover-960.webp",
+            "alt": "Shahrazad cover: admin dashboard and customer app",
+            "title": "Screen Flow: Guest to Checkout",
+            "tag": "FLUTTER UI"
+          },
+          "telemetry": {
+            "label": "View telemetry",
+            "title": "LOG // API_PIPELINE: ACTIVE",
+            "tag": "SSL/TLS 1.3",
+            "lines": [
+              "GUEST_ENDPOINT: /api/v2/catalog [CACHE HIT: 94%]",
+              "CUSTOMER_ENDPOINT: /api/v2/user/session [TOKEN ROTATION: OK]"
+            ]
+          },
+          "features": [
+            {
+              "id": "variants",
+              "title": "Products in colours and sizes",
+              "summary": "Each product has colours with their own images and sizes, with separate stock for each colour and size, and automatic image optimisation."
+            },
+            {
+              "id": "cart",
+              "title": "Cart with a timed hold",
+              "summary": "Adding an item to the cart reserves the quantity right away with a timer; if the order is not completed, the system returns the quantities to stock automatically."
+            },
+            {
+              "id": "orders",
+              "title": "Reliable, duplicate-free orders",
+              "summary": "Order confirmation with an Idempotency-Key creates exactly one order even when the request is retried, with clear states from pending to delivered."
+            },
+            {
+              "id": "debts",
+              "title": "Multi-currency debts and payments",
+              "summary": "A debt ledger for every customer, with payments applied to the oldest debt first, a credit balance for extra payments, and the exchange rate fixed at order time."
+            },
+            {
+              "id": "discounts",
+              "title": "Coupons and tiered invoice discounts",
+              "summary": "Percentage or fixed-amount coupons with usage limits, plus discount tiers calculated on the total of eligible items in the cart and saved on the order."
+            },
+            {
+              "id": "dashboard",
+              "title": "Dashboard and staff permissions",
+              "summary": "Manage products, orders, carts, customers, debts, coupons, statistics, staff permissions and audit logs, with employee, accountant and super-admin roles."
+            },
+            {
+              "id": "invoices",
+              "title": "PDF invoices and notifications",
+              "summary": "A separate worker process generates PDF invoices and sends Firebase notifications when an order changes or a debt or payment is recorded."
+            },
+            {
+              "id": "catalog",
+              "title": "Fast catalogue and caching",
+              "summary": "Fast browsing for guests and the catalogue through Redis caching for categories and banners, with a lighter mobile experience."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "Shahrazad cover: admin dashboard and customer app",
+            "sources": {
+              "default": "/projects/shahrazad/cover-960.webp"
+            }
+          },
+          "apps": [
+            {
+              "id": "admin",
+              "audience": "admin",
+              "name": "Admin dashboard",
+              "summary": "Manage products, orders, customers, debts, coupons, tiered invoice discounts, statistics, staff and audit logs.",
+              "gallery": [
+                {
+                  "id": "admin-dashboard",
+                  "alt": "Shahrazad store dashboard",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-dashboard-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-statistics",
+                  "alt": "Best-selling products statistics in the admin dashboard",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-statistics-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-products",
+                  "alt": "Product management in the admin dashboard",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-products-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-orders",
+                  "alt": "Order management in the admin dashboard",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-orders-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-address",
+                  "alt": "Address change requests in the admin dashboard",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-address-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-carts",
+                  "alt": "Customer carts in the admin dashboard",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-carts-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-cart",
+                  "alt": "Customer cart details in the admin dashboard",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-cart-1440.webp"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "customer",
+              "audience": "customer",
+              "name": "Customer app",
+              "summary": "Browse products in colours and sizes, manage the basket, orders, debts and addresses, and follow the order status.",
+              "gallery": [
+                {
+                  "id": "customer-home",
+                  "alt": "Home screen in the customer app",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-home-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-cart",
+                  "alt": "Shopping cart in the customer app",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-cart-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-orders",
+                  "alt": "Orders list in the customer app",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-orders-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-order-loading",
+                  "alt": "Order details loading screen in the customer app",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-order-loading-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-order",
+                  "alt": "Order details in the customer app",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-order-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-debts",
+                  "alt": "Customer debts screen in the customer app",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-debts-1440.webp"
+                  }
+                }
+              ]
             }
           ]
         },
@@ -1935,114 +2043,6 @@
               "caption": "Illustrative capabilities: customer app, management dashboard, and products and orders.",
               "sources": {
                 "default": "/projects/private-commerce/features-1440.webp"
-              }
-            }
-          ]
-        },
-        {
-          "id": "plug-cars",
-          "category": "mobile",
-          "badge": "PLUG CARS // MOBILE-14",
-          "meta": "AUTOMOTIVE · RENTAL & SALES",
-          "title": "Plug Cars – Car Rental & Sales",
-          "summary": "A mobile app for Al-Qabis in Iraq that supports car rental and car sales, available on Google Play.",
-          "overview": "A mobile app for Al-Qabis in Iraq that brings car rental and car sales together in one place. Users browse available cars, pick rental or purchase, then send the request directly from the app. It is available to download on Google Play.",
-          "benefits": [
-            "Access rental and sale cars in one place.",
-            "Send a rental or purchase request in simple steps.",
-            "Download the app directly from Google Play."
-          ],
-          "metrics": [
-            {
-              "id": "plug-cars-m0",
-              "label": "Platform",
-              "value": "Android",
-              "tone": "accent"
-            },
-            {
-              "id": "plug-cars-m1",
-              "label": "Distribution",
-              "value": "Google Play",
-              "tone": "ink"
-            },
-            {
-              "id": "plug-cars-m2",
-              "label": "Field",
-              "value": "Rental & Sales",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "Technical stack:",
-          "technologies": [
-            {
-              "label": "Flutter"
-            },
-            {
-              "label": "Dart"
-            },
-            {
-              "label": "Google Play"
-            },
-            {
-              "label": "REST API",
-              "accent": true
-            }
-          ],
-          "cta": "Request a similar project",
-          "preview": {
-            "kind": "image",
-            "image": "/projects/plug-cars/cover-960.webp",
-            "alt": "Illustrative cover of the Plug Cars app",
-            "title": "Plug Cars · Rentals & Sales",
-            "tag": "AUTOMOTIVE · ANDROID"
-          },
-          "features": [
-            {
-              "id": "rentals",
-              "title": "Car rental",
-              "summary": "Browse cars available for rent and pick the right one."
-            },
-            {
-              "id": "sales",
-              "title": "Car sales",
-              "summary": "View cars listed for sale and send a purchase request from the app."
-            },
-            {
-              "id": "store",
-              "title": "Available on Google Play",
-              "summary": "The app can be downloaded directly from Google Play."
-            }
-          ],
-          "links": [
-            {
-              "id": "play",
-              "kind": "google-play",
-              "label": "Plug Cars on Google Play",
-              "href": "https://play.google.com/store/apps/details?id=com.plugcars.Plugcar"
-            }
-          ],
-          "cover": {
-            "id": "cover",
-            "alt": "Illustrative cover of the Plug Cars app",
-            "sources": {
-              "default": "/projects/plug-cars/cover-960.webp"
-            }
-          },
-          "gallery": [
-            {
-              "id": "flow",
-              "alt": "Illustration of the rental or purchase flow in Plug Cars",
-              "caption": "Illustrative flow: browse cars, choose rental or purchase, then send the request.",
-              "sources": {
-                "default": "/projects/plug-cars/flow-1440.webp"
-              }
-            },
-            {
-              "id": "features",
-              "alt": "Illustration of the Plug Cars main capabilities",
-              "caption": "Illustrative capabilities: rentals, car sales, and Google Play distribution.",
-              "sources": {
-                "default": "/projects/plug-cars/features-1440.webp"
               }
             }
           ]
