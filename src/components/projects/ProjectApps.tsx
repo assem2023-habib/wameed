@@ -1,10 +1,9 @@
 import { useState } from "react";
 
 import type { ProjectApp, ProjectDetailCopy } from "../../content/types";
-import { ProjectGallery } from "./ProjectGallery";
 import { ProjectLinks } from "./ProjectLinks";
 
-/** تطبيقات المشروع: ألسنة لكل جمهور مع روابطه وصوره. */
+/** تطبيقات المشروع: ألسنة لكل جمهور مع روابطه (صورها معروضة في معرض المشروع). */
 export function ProjectApps({
   apps,
   copy,
@@ -45,10 +44,7 @@ export function ProjectApps({
         </div>
       ) : null}
 
-      <article
-        key={app.id}
-        className="flex flex-col gap-5 rounded-2xl border border-line/70 bg-panel/60 p-5 lg:p-7"
-      >
+      <article className="flex flex-col gap-5 rounded-2xl border border-line/70 bg-panel/60 p-5 lg:p-7">
         <div className="flex flex-wrap items-center gap-3">
           <h3 className="text-xl font-black text-ink">{app.name}</h3>
           <span
@@ -60,7 +56,6 @@ export function ProjectApps({
         </div>
         {app.summary ? <p className="text-sm leading-7 text-muted">{app.summary}</p> : null}
         {app.links?.length ? <ProjectLinks links={app.links} /> : null}
-        {app.gallery?.length ? <ProjectGallery images={app.gallery} copy={copy} /> : null}
       </article>
     </div>
   );
