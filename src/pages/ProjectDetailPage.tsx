@@ -1,5 +1,4 @@
 import type { Project, SiteContent } from "../content/types";
-import { PageStack } from "../components/motion/PageStack";
 import { ProjectHero } from "../components/projects/ProjectHero";
 import { ProjectShowcase } from "../components/projects/ProjectShowcase";
 import { Icon } from "../components/ui/Icon";
@@ -23,9 +22,10 @@ export function ProjectDetailPage({
 }) {
   const copy = content.pages.projectDetail;
   const overview = project.overview ?? project.summary;
+  const benefits = project.benefits ?? [];
 
   return (
-    <PageStack>
+    <div className="relative">
       <ProjectHero content={content} project={project} />
 
       <section className="border-t border-line/60">
@@ -33,14 +33,46 @@ export function ProjectDetailPage({
           <div className="lg:col-span-4">
             <span className={EYEBROW}>01 // OVERVIEW</span>
             <h2 className={HEADING}>{copy.overviewTitle}</h2>
-          </div>
-          <div data-reveal className="flex flex-col gap-4 lg:col-span-8">
-            <p className="text-base leading-9 text-muted sm:text-lg">{overview}</p>
             {project.aside ? (
-              <p className="inline-flex items-center gap-2 text-xs text-muted">
+              <p className="mt-4 inline-flex items-center gap-2 text-xs text-muted">
                 <Icon name="speed" className="h-4 w-4 text-accent" />
                 <bdi>{project.aside}</bdi>
               </p>
+            ) : null}
+          </div>
+          <div className="flex flex-col gap-6 lg:col-span-8">
+            <p data-reveal className="text-base leading-9 text-muted sm:text-lg">
+              {overview}
+            </p>
+            {benefits.length ? (
+              <div
+                data-reveal
+                className="relative overflow-hidden rounded-2xl border border-accent/25 bg-panel/60 p-6 lg:p-7"
+              >
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -end-10 -top-10 h-36 w-36 rounded-full bg-accent/10 blur-3xl"
+                />
+                <div className="relative flex items-center gap-2.5">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-accent/15 text-accent">
+                    <Icon name="verified" className="h-4 w-4" />
+                  </span>
+                  <h3 className="text-lg font-black text-ink">{copy.benefitsTitle}</h3>
+                </div>
+                <ul className="relative mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                  {benefits.map((benefit, index) => (
+                    <li
+                      key={benefit}
+                      className="rounded-xl border border-line/60 bg-panel-deep/50 p-4 text-sm leading-7 text-ink"
+                    >
+                      <span dir="ltr" className="mb-2 block font-mono text-[10px] text-accent">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      {benefit}
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ) : null}
           </div>
         </div>
@@ -166,7 +198,7 @@ export function ProjectDetailPage({
           </div>
         </div>
       </section>
-    </PageStack>
+    </div>
   );
 }
 

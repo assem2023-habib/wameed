@@ -580,6 +580,12 @@
           "meta": "E-COMMERCE · MOBILE ENGINE",
           "title": "Shahrazed project",
           "summary": "A complete, exceptionally fast digital clothing store, built with dynamic interactive banners and a deliberate dual-API architecture separating guest and returning customers, which cut load time by 42%.",
+          "overview": "A complete digital clothing store app for customers with an admin dashboard for the store. Customers browse categories, products and sellers, add items to the cart, check out and pay online, while the store team manages products, orders, statistics, address-change requests and customer carts from one dashboard. A clear split between guest and signed-in APIs keeps loading fast and response times low.",
+          "benefits": [
+            "Fast shopping for customers from browsing to order and payment.",
+            "One dashboard for products, orders and statistics.",
+            "Faster page loads thanks to the split between guest and customer APIs."
+          ],
           "metrics": [
             {
               "id": "latency",
@@ -774,6 +780,12 @@
           "meta": "LOCAL-FIRST · PAYROLL & ERP",
           "title": "Shift Pay project",
           "summary": "A specialised engineering solution for managing staff shifts, payroll and live inventory in restaurants and small shops. Designed to a strict offline-first standard, the system runs at full operational and computational capacity with no network, syncing encrypted data as soon as a connection returns.",
+          "overview": "A system for managing staff shifts, payroll and live inventory in restaurants and small shops, built to run without an internet connection. It records clock-ins, calculates payroll and moves stock on the device itself, then syncs encrypted data as soon as a connection returns with CRDT conflict resolution.",
+          "benefits": [
+            "Full operation when the internet goes down.",
+            "Accurate payroll and stock movement on the device.",
+            "Automatic encrypted sync when a connection is available."
+          ],
           "metrics": [
             {
               "id": "network",
@@ -859,6 +871,12 @@
           "meta": "FINTECH · SMART INVOICING",
           "title": "Fatoorah App",
           "summary": "A smart system for sales, purchase invoices and financial transactions on phone and tablet, with a simple interface that speeds up recording and reduces errors.",
+          "overview": "A smart system for managing invoices and financial transactions on phones and tablets. The app creates sales, purchase and recurring invoices, tracks stock and generates detailed reports on sales, purchases and financial performance, with customisable invoice templates. It is designed for sellers and buyers through a simple interface that reduces errors.",
+          "benefits": [
+            "Sales and purchase invoices organised in one place.",
+            "Clearer view of stock and sales through reports and templates.",
+            "Faster financial recording with fewer errors."
+          ],
           "metrics": [
             {
               "id": "fatoorah-app-m0",
@@ -1001,6 +1019,12 @@
           "meta": "POS · SALES & INVENTORY",
           "title": "Fatoorah POS",
           "summary": "A smart point-of-sale app that runs sales, stock and financial reports for stores and restaurants through an easy interface.",
+          "overview": "A smart point-of-sale app for shops and restaurants. It speeds up sales, tracks stock and warns when quantities run low, and produces detailed sales and financial reports with flexible payment integration. The interface is simple and needs no long training.",
+          "benefits": [
+            "Fast checkout right from the point of sale.",
+            "Stock tracking and early warnings before items run out.",
+            "Better decisions with sales and financial reports."
+          ],
           "metrics": [
             {
               "id": "fatoorah-pos-m0",
@@ -1122,6 +1146,12 @@
           "meta": "FOOD · DELIVERY & RESTAURANT",
           "title": "Zawada Apps",
           "summary": "Two apps in one platform: a customer app to discover restaurants, order and track delivery, and a restaurant app to manage the menu and orders.",
+          "overview": "An ordering platform made of two apps: one for customers and one for restaurants and shops. Customers explore restaurants, items and offers, add to the cart and follow the order on the map, while the restaurant updates its menu, products and offers and receives orders from one place. An AI-powered smart search helps users find items in natural language.",
+          "benefits": [
+            "Easier ordering for customers from browsing to live map tracking.",
+            "Full menu and order management from one restaurant app.",
+            "Smart search that saves customers time finding what they want."
+          ],
           "metrics": [
             {
               "id": "zawada-m0",
@@ -1302,6 +1332,12 @@
           "meta": "EDUCATION · COURSES & QUIZZES",
           "title": "Soluche Online",
           "summary": "An education platform for courses, live sessions, quizzes and certificates on phone and tablet.",
+          "overview": "An educational platform for courses, live sessions, exams and certificates on phone and tablet. It includes courses in science, technology, languages and self-development by experts, live sessions with qualified teachers and on-demand content, plus regular exams that measure progress.",
+          "benefits": [
+            "Flexible learning from phone or tablet.",
+            "Live sessions and recorded content in one place.",
+            "Track progress with exams and earn a certificate."
+          ],
           "metrics": [
             {
               "id": "soluche-m0",
@@ -1416,6 +1452,12 @@
           "meta": "PACKAGE · PAYMENTS SDK",
           "title": "Fatoorah Pay Flutter SDK",
           "summary": "An open-source Flutter package for the Fatoorah Pay gateway: payment links, payment intents, transactions and webhooks.",
+          "overview": "An open-source Flutter package for the Fatoorah Pay gateway on pub.dev. It creates shareable payment links and custom payment intents inside the app, follows, refunds and cancels transactions, and receives real-time Webhook notifications. It is built to drop into Flutter apps with minimal code.",
+          "benefits": [
+            "Add online payment to a Flutter app quickly.",
+            "Flexible payment links and intents for different use cases.",
+            "Transaction tracking and live notifications without building a custom gateway."
+          ],
           "metrics": [
             {
               "id": "fatoorah-pay-m0",
@@ -1523,6 +1565,12 @@
           "meta": "WINDOWS · INVENTORY & ERP",
           "title": "Danac Warehouse Management System",
           "summary": "A Windows system for warehouses, stock, suppliers, orders, sales and staff.",
+          "overview": "A complete Windows system for warehouse and inventory management. It tracks stock, items and damaged goods, manages suppliers, customers, orders, sales and delegates, and keeps staff records and HR affairs, all from one interface suited to daily warehouse work.",
+          "benefits": [
+            "Clearer control over stock, quantities and damaged goods.",
+            "Suppliers, customers, orders and sales linked in one record.",
+            "HR management inside the same system, without separate tools."
+          ],
           "metrics": [
             {
               "id": "danac-m0",
@@ -1647,6 +1695,12 @@
           "meta": "SHOPPING · SACRIFICIAL ORDERS",
           "title": "Kbsh App",
           "summary": "The Kbsh app for ordering high-quality sacrificial animals and meat in Saudi Arabia.",
+          "overview": "The Kbsh app for ordering sacrifices and high-quality meat in Saudi Arabia in line with Islamic requirements. Customers browse options and confirm their order from the phone, and the app is available on Google Play.",
+          "benefits": [
+            "Order sacrifices easily from the phone.",
+            "Options that meet Islamic requirements with high quality.",
+            "A service made for the Saudi market on Google Play."
+          ],
           "metrics": [
             {
               "id": "kbsh-m0",
@@ -1723,7 +1777,12 @@
           "meta": "MOBILE · AI CHAT",
           "title": "AI Smart Assistant App",
           "summary": "A Flutter mobile app with a responsive smart chat interface powered by OpenAI and Gemini over REST APIs.",
-          "overview": "A mobile app that puts a smart assistant inside a simple chat interface. It connects to OpenAI and Gemini through REST APIs and shows the replies in a clean conversation that works across phone screen sizes.",
+          "overview": "A Flutter mobile app that puts a smart assistant inside a simple chat interface. It connects to OpenAI and Gemini through REST APIs and shows replies in a clean conversation that works across phone screen sizes, letting users benefit from more than one AI provider from a single app.",
+          "benefits": [
+            "Smart conversation directly from the phone.",
+            "Flexible choice of AI provider through OpenAI or Gemini.",
+            "A responsive, consistent experience across phone sizes."
+          ],
           "metrics": [
             {
               "id": "ai-assistant-m0",
@@ -1821,7 +1880,12 @@
           "meta": "MOBILE + WEB · PRIVATE COMMERCE",
           "title": "Private Commerce App & Dashboard",
           "summary": "A private commerce solution made of a customer mobile app and a dashboard for managing products and orders.",
-          "overview": "A private commerce solution that pairs a customer mobile app with a web dashboard for the team. Customers browse products and send orders from the app, while the team manages products and orders from the dashboard.",
+          "overview": "A private commerce solution that pairs a customer mobile app with a web dashboard for the team. Customers browse products and send orders from the app, while the team follows up and updates products and orders from the dashboard, with a custom setup that fits how the business actually works.",
+          "benefits": [
+            "A simple buying experience for customers on the phone.",
+            "Manage products and orders from one dashboard.",
+            "A custom solution that fits the nature of the business."
+          ],
           "metrics": [
             {
               "id": "private-commerce-m0",
@@ -1913,7 +1977,12 @@
           "meta": "AUTOMOTIVE · RENTAL & SALES",
           "title": "Plug Cars – Car Rental & Sales",
           "summary": "A mobile app for Al-Qabis in Iraq that supports car rental and car sales, available on Google Play.",
-          "overview": "A mobile app for Al-Qabis in Iraq that brings car rental and car sales together in one place. Users browse available cars, pick rental or purchase, then send the request directly from the app.",
+          "overview": "A mobile app for Al-Qabis in Iraq that brings car rental and car sales together in one place. Users browse available cars, pick rental or purchase, then send the request directly from the app. It is available to download on Google Play.",
+          "benefits": [
+            "Access rental and sale cars in one place.",
+            "Send a rental or purchase request in simple steps.",
+            "Download the app directly from Google Play."
+          ],
           "metrics": [
             {
               "id": "plug-cars-m0",
@@ -2016,7 +2085,12 @@
           "meta": "BOOKING · SACRIFICE ORDERS",
           "title": "Animal Slaughtering Booking App",
           "summary": "An app for booking slaughtering requests in Saudi Arabia through short, clear steps.",
-          "overview": "An app for booking slaughtering requests in Saudi Arabia. Users choose the service and a suitable time, confirm the booking in a few short steps, and follow the request status.",
+          "overview": "An app for booking slaughtering requests in Saudi Arabia in short, clear steps. Users choose the needed service and a suitable time, confirm the booking and follow the request status from the phone.",
+          "benefits": [
+            "Book a slaughtering request without calls or complex steps.",
+            "Pick a suitable time easily.",
+            "Follow the booking status after confirmation."
+          ],
           "metrics": [
             {
               "id": "slaughter-m0",
@@ -2108,7 +2182,12 @@
           "meta": "WINDOWS · CLUB MANAGEMENT",
           "title": "Al-Fayhaa Sports Club Management System",
           "summary": "A Windows desktop app for managing memberships, course registration and staff affairs at Al-Fayhaa Sports Club.",
-          "overview": "A Windows desktop app that runs Al-Fayhaa Sports Club operations from one interface. It covers membership management, course registration and staff affairs for the club's daily work.",
+          "overview": "A Windows desktop app that runs Al-Fayhaa Sports Club operations from one interface. It covers membership management, registering members in sports courses, and staff affairs and daily records, suited to the club's daily work.",
+          "benefits": [
+            "Manage memberships and courses in one system.",
+            "Follow participant counts in sports courses.",
+            "Organise staff affairs and daily records."
+          ],
           "metrics": [
             {
               "id": "fayhaa-m0",
@@ -2215,6 +2294,7 @@
       "notFoundSummary": "The link may be old or the identifier incorrect. You can browse the rest of the work from the portfolio.",
       "notFoundAction": "Back to the portfolio",
       "overviewTitle": "About the project",
+      "benefitsTitle": "Benefits",
       "galleryTitle": "Project gallery",
       "linksTitle": "Project links",
       "appsTitle": "Project apps",

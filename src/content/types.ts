@@ -341,6 +341,8 @@ export interface Project {
   summary: string;
   /** فقرة تعريفية أطول تظهر في قسم «عن المشروع» بصفحة التفاصيل. */
   overview?: string;
+  /** الفوائد العملية للمشروع التي تظهر ضمن قسم الشرح. */
+  benefits?: string[];
   metrics: ProjectMetric[];
   techLabel: string;
   technologies: ProjectTech[];
@@ -369,6 +371,7 @@ export interface ProjectDetailCopy {
   notFoundSummary: string;
   notFoundAction: string;
   overviewTitle: string;
+  benefitsTitle: string;
   galleryTitle: string;
   linksTitle: string;
   appsTitle: string;
