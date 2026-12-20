@@ -548,11 +548,6 @@
           "latin": "MOBILE"
         },
         {
-          "id": "logistics",
-          "label": "Logistics and tracking",
-          "latin": "LOGISTICS"
-        },
-        {
           "id": "offline",
           "label": "Offline-first",
           "latin": "OFFLINE-FIRST"
@@ -763,78 +758,6 @@
                   }
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "jeeb",
-          "category": "logistics",
-          "badge": "VERIFIED BY WAMEED CORE // 02",
-          "meta": "LOGISTICS · LIFECYCLE DISPATCH",
-          "title": "Jeeb project",
-          "summary": "A smart logistics system for routing and tracking live shipments. It follows each order through every stage of its lifecycle, from creation and confirmation through consolidation and assignment to final delivery, using lightweight WebSockets and a Redis Streams backbone.",
-          "metrics": [
-            {
-              "id": "accuracy",
-              "label": "Tracking accuracy",
-              "value": "< 1.5M",
-              "tone": "accent"
-            },
-            {
-              "id": "messages",
-              "label": "Messages per second",
-              "value": "12,500/s",
-              "tone": "ink"
-            },
-            {
-              "id": "bandwidth",
-              "label": "Data consumption",
-              "value": "-68%",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "Technical stack:",
-          "technologies": [
-            {
-              "label": "NestJS TypeScript"
-            },
-            {
-              "label": "PostgreSQL + PostGIS"
-            },
-            {
-              "label": "Redis Pub/Sub"
-            },
-            {
-              "label": "Event-Driven Architecture",
-              "accent": true
-            }
-          ],
-          "cta": "Request a similar project",
-          "aside": "Kafka/WebSocket Streams Ready",
-          "preview": {
-            "kind": "radar",
-            "title": "LIVE TRACKING RADAR",
-            "tag": "LATENCY: 12ms",
-            "chips": [
-              "PUB/SUB: Redis 7.2",
-              "GEO: PostGIS Engine"
-            ]
-          },
-          "features": [
-            {
-              "id": "delivery-tracking",
-              "title": "Track deliveries",
-              "summary": "Follow a shipment through every stage: creation and confirmation, consolidation and assignment, then delivery."
-            },
-            {
-              "id": "live-stream",
-              "title": "Light live streaming",
-              "summary": "A lightweight WebSocket connection over Redis Streams keeps status current."
-            },
-            {
-              "id": "dispatch",
-              "title": "Routing and assignment",
-              "summary": "Shipments are distributed across routes and teams with their current location."
             }
           ]
         },

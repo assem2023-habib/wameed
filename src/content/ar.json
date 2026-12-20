@@ -548,11 +548,6 @@
           "latin": "MOBILE"
         },
         {
-          "id": "logistics",
-          "label": "لوجستيات وتتبع",
-          "latin": "LOGISTICS"
-        },
-        {
           "id": "offline",
           "label": "بدون إنترنت",
           "latin": "OFFLINE-FIRST"
@@ -763,78 +758,6 @@
                   }
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "jeeb",
-          "category": "logistics",
-          "badge": "VERIFIED BY WAMEED CORE // 02",
-          "meta": "LOGISTICS · LIFECYCLE DISPATCH",
-          "title": "مشروع جيب (Jeeb)",
-          "summary": "منظومة لوجستية ذكية لتوجيه ومتابعة الشحنات اللحظية. تراقب مسار الطلب بدقة متناهية عبر كل حلقة في دورة حياته: من لحظة الإنشاء والتأكيد، مروراً بالتجميع والإسناد، وحتى التسليم النهائي للعميل باستخدام بروتوكولات WebSockets خفيفة الوزن وبنية ارتكازية قائمة على Redis Streams.",
-          "metrics": [
-            {
-              "id": "accuracy",
-              "label": "دقة التتبع",
-              "value": "< 1.5M",
-              "tone": "accent"
-            },
-            {
-              "id": "messages",
-              "label": "الرسائل بالثانية",
-              "value": "12,500/s",
-              "tone": "ink"
-            },
-            {
-              "id": "bandwidth",
-              "label": "استهلاك البيانات",
-              "value": "-68%",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "البنية التقنية:",
-          "technologies": [
-            {
-              "label": "NestJS TypeScript"
-            },
-            {
-              "label": "PostgreSQL + PostGIS"
-            },
-            {
-              "label": "Redis Pub/Sub"
-            },
-            {
-              "label": "Event-Driven Architecture",
-              "accent": true
-            }
-          ],
-          "cta": "اطلب مشروعاً مشابهاً",
-          "aside": "Kafka/WebSocket Streams Ready",
-          "preview": {
-            "kind": "radar",
-            "title": "LIVE TRACKING RADAR",
-            "tag": "LATENCY: 12ms",
-            "chips": [
-              "PUB/SUB: Redis 7.2",
-              "GEO: PostGIS Engine"
-            ]
-          },
-          "features": [
-            {
-              "id": "delivery-tracking",
-              "title": "تتبّع التوصيل",
-              "summary": "متابعة الشحنة عبر كل حلقة: الإنشاء والتأكيد، ثم التجميع والإسناد، حتى التسليم."
-            },
-            {
-              "id": "live-stream",
-              "title": "بث لحظي خفيف",
-              "summary": "اتصال WebSockets خفيف مع بنية Redis Streams لتحديث الحالة فور تغيّرها."
-            },
-            {
-              "id": "dispatch",
-              "title": "توجيه وإسناد",
-              "summary": "توزيع الشحنات على المسارات والفرق مع إظهار موقعها الحالي."
             }
           ]
         },
