@@ -63,7 +63,7 @@ src/components/sama/
 ├── SamaAboutSection.tsx         # p2: الخط الزمني (3 محطات) + بطاقة التعريف
 ├── SamaSkillsSection.tsx        # p3: 6 بطاقات مهارات + 31 وسم تقنية
 ├── SamaServicesSection.tsx      # p4: 6 بطاقات خدمات تفتح النافذة
-├── SamaProjectsSection.tsx      # p5: شبكة الـ 13 مشروعًا (10 لكل صفحة على سطح المكتب) تفتح النافذة
+├── SamaProjectsSection.tsx      # p5: شبكة الـ 12 مشروعًا (10 لكل صفحة على سطح المكتب) تفتح النافذة
 ├── SamaContactSection.tsx       # p6: نموذج التواصل + القنوات + CV · PDF + التعليم
 ├── SamaDetailModal.tsx          # نافذة التفاصيل الموحدة مع Focus Trap
 ├── SamaProjectMedia.tsx         # ألسنة التطبيقات + معرض الصور + عارض مكبّر للمشروع في النافذة
@@ -89,7 +89,7 @@ src/pages/
 3. **`SamaAboutContent`**: `heading`, `summary`, `timeline[]` (`{ id, role, org, period, note }`), `profileCard` (`name`, `role`, `location`, `university`, `photo?`, `badges[]`).
 4. **`SamaSkillsContent`**: `heading`, `summary`, `groups[]` (`{ id, titleEn, titleAr, items[] }`) — 6 مجموعات تضم 31 مهارة بإزاحات `--d` من `0.00` إلى `1.20`.
 5. **`SamaServiceItem`**: `id`, `title`, `summary`, `deliverables[]`, `tags[]`, `examples`.
-6. **`SamaProjectItem`**: `id`, `indexLabel` (`"01"`–`"13"`), `type`, `platform`, `where`, `title`, `summary`, `description`, `hue` (`--h`), `storeLink?`, `image?`, وحقول الوسائط الاختيارية المشتركة مع `Project`: `cover?`, `gallery?`, `links?`, `apps?`.
+6. **`SamaProjectItem`**: `id`, `indexLabel` (`"01"`–`"12"`), `type`, `platform`, `where`, `title`, `summary`, `description`, `hue` (`--h`), `storeLink?`, `image?`, وحقول الوسائط الاختيارية المشتركة مع `Project`: `cover?`, `gallery?`, `links?`, `apps?`.
 7. **`SamaContactContent`**: `heading`, `summary`, `email`, `linkedinUrl`, `cvLabel`, `cvHref`, `form` (`nameLabel`, `msgLabel`, `submitLabel`, `copyLabel`, `copiedLabel`, `errorRequired`), `education[]` (`{ id, degree, institution, period }`).
 
 ---
@@ -168,7 +168,7 @@ src/pages/
 
 ## 7. نافذة التفاصيل (`SamaDetailModal`) وإصلاحات الإتاحة
 
-- تخدم كلًا من بطاقات الخدمات الـ 6 (`p4`) وبطاقات المشاريع الـ 13 (`p5`).
+- تخدم كلًا من بطاقات الخدمات الـ 6 (`p4`) وبطاقات المشاريع الـ 12 (`p5`).
 - تُعلن بـ `role="dialog"` و`aria-modal="true"` و`aria-labelledby`.
 - **وسائط المشروع:** يعرض فرع المشروع في النافذة `SamaProjectMedia`: ألسنة `apps[]` عند تعدد التطبيقات، ومعرض `gallery[]` مع عارض مكبّر (سابق/تالي/Esc)، وروابط `links[]`. تُحمَّل الصور بـ `srcset` (480/960/1440) وتُخفى عند غياب المصدر المطابق للثيم.
 - **إصلاحات معتمدة من تقرير المراجعة:**

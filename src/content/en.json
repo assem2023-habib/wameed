@@ -579,47 +579,50 @@
           "badge": "ENGINEERED BY WAMEED // PROD-01",
           "meta": "E-COMMERCE · MOBILE ENGINE",
           "title": "Shahrazed project",
-          "summary": "A complete, exceptionally fast digital clothing store, built with dynamic interactive banners and a deliberate dual-API architecture separating guest and returning customers, which cut load time by 42%.",
-          "overview": "A complete digital clothing store app for customers with an admin dashboard for the store. Customers browse categories, products and sellers, add items to the cart, check out and pay online, while the store team manages products, orders, statistics, address-change requests and customer carts from one dashboard. A clear split between guest and signed-in APIs keeps loading fast and response times low.",
+          "summary": "A complete clothing store system: a Flutter customer app and an admin dashboard app, powered by a Node.js, MySQL and Redis backend that handles colour- and size-level stock, timed cart reservations, multi-currency debts and invoices.",
+          "overview": "Shahrazad is a complete clothing store system made of a Flutter customer app, a Flutter admin dashboard and a Node.js/Express backend running on MySQL and Redis. Customers, and guests before sign-in, browse categories and products in colours and sizes; adding an item to the cart reserves the quantity for a limited time to prevent overselling and releases it automatically if the order is not completed. Checkout requires an Idempotency-Key so retries never create duplicate orders, and exchange rates are fixed at order time across USD, TRY and SYP. The dashboard manages products, orders, customers, debts and payments, coupons, tiered invoice discounts, statistics, staff permissions and audit logs, while a separate worker process generates PDF invoices and sends notifications through Firebase.",
           "benefits": [
-            "Fast shopping for customers from browsing to order and payment.",
-            "One dashboard for products, orders and statistics.",
-            "Faster page loads thanks to the split between guest and customer APIs."
+            "No overselling: stock is reserved temporarily at colour and size level, and unfinished quantities are released automatically.",
+            "Accurate accounting in USD, TRY and SYP: exchange rates are fixed at order time, with customer debts, payments and credit balance.",
+            "One dashboard for the whole team with instant notifications, reports and PDF invoices, which cuts manual follow-up and calculation errors."
           ],
           "metrics": [
             {
               "id": "latency",
-              "label": "Response time",
-              "value": "84ms P95",
+              "label": "Currencies",
+              "value": "3 Currencies",
               "tone": "accent"
             },
             {
               "id": "payment",
-              "label": "Payment processing",
-              "value": "99.99%",
+              "label": "Inventory",
+              "value": "Color · Size",
               "tone": "ink"
             },
             {
               "id": "data",
-              "label": "Data model",
-              "value": "Relational",
+              "label": "Order confirmation",
+              "value": "Idempotent",
               "tone": "primary"
             }
           ],
           "techLabel": "Technical architecture pillars:",
           "technologies": [
             {
-              "label": "Flutter v3.x"
+              "label": "Flutter"
             },
             {
-              "label": "Node.js Enterprise"
+              "label": "Node.js · Express"
             },
             {
-              "label": "PostgreSQL Cluster"
+              "label": "MySQL"
             },
             {
-              "label": "Dual API Auth Routing",
+              "label": "Redis · BullMQ",
               "accent": true
+            },
+            {
+              "label": "Firebase (FCM)"
             }
           ],
           "cta": "Request a similar project",
@@ -641,19 +644,44 @@
           },
           "features": [
             {
-              "id": "storefront",
-              "title": "Browse the catalog",
-              "summary": "A storefront with interactive banners and a product grid that runs smoothly on mobile."
+              "id": "variants",
+              "title": "Products in colours and sizes",
+              "summary": "Each product has colours with their own images and sizes, with separate stock for each colour and size, and automatic image optimisation."
             },
             {
-              "id": "dual-api",
-              "title": "Guest and customer paths",
-              "summary": "Separate APIs for guest visitors and active customers, which cut load time."
+              "id": "cart",
+              "title": "Cart with a timed hold",
+              "summary": "Adding an item to the cart reserves the quantity right away with a timer; if the order is not completed, the system returns the quantities to stock automatically."
             },
             {
-              "id": "checkout",
-              "title": "Checkout",
-              "summary": "A short purchase path with payment gateway integration and secured transactions."
+              "id": "orders",
+              "title": "Reliable, duplicate-free orders",
+              "summary": "Order confirmation with an Idempotency-Key creates exactly one order even when the request is retried, with clear states from pending to delivered."
+            },
+            {
+              "id": "debts",
+              "title": "Multi-currency debts and payments",
+              "summary": "A debt ledger for every customer, with payments applied to the oldest debt first, a credit balance for extra payments, and the exchange rate fixed at order time."
+            },
+            {
+              "id": "discounts",
+              "title": "Coupons and tiered invoice discounts",
+              "summary": "Percentage or fixed-amount coupons with usage limits, plus discount tiers calculated on the total of eligible items in the cart and saved on the order."
+            },
+            {
+              "id": "dashboard",
+              "title": "Dashboard and staff permissions",
+              "summary": "Manage products, orders, carts, customers, debts, coupons, statistics, staff permissions and audit logs, with employee, accountant and super-admin roles."
+            },
+            {
+              "id": "invoices",
+              "title": "PDF invoices and notifications",
+              "summary": "A separate worker process generates PDF invoices and sends Firebase notifications when an order changes or a debt or payment is recorded."
+            },
+            {
+              "id": "catalog",
+              "title": "Fast catalogue and caching",
+              "summary": "Fast browsing for guests and the catalogue through Redis caching for categories and banners, with a lighter mobile experience."
             }
           ],
           "cover": {
@@ -668,7 +696,7 @@
               "id": "admin",
               "audience": "admin",
               "name": "Admin dashboard",
-              "summary": "Track products, statistics, orders, address change requests and customer carts.",
+              "summary": "Manage products, orders, customers, debts, coupons, tiered invoice discounts, statistics, staff and audit logs.",
               "gallery": [
                 {
                   "id": "admin-dashboard",
@@ -725,7 +753,7 @@
               "id": "customer",
               "audience": "customer",
               "name": "Customer app",
-              "summary": "Browse products, manage the basket, and follow orders and debts.",
+              "summary": "Browse products in colours and sizes, manage the basket, orders, debts and addresses, and follow the order status.",
               "gallery": [
                 {
                   "id": "customer-home",
@@ -770,97 +798,6 @@
                   }
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "shift-pay",
-          "category": "offline",
-          "badge": "WAMEED ARCHITECTURE // OFFLINE-03",
-          "meta": "LOCAL-FIRST · PAYROLL & ERP",
-          "title": "Shift Pay project",
-          "summary": "A specialised engineering solution for managing staff shifts, payroll and live inventory in restaurants and small shops. Designed to a strict offline-first standard, the system runs at full operational and computational capacity with no network, syncing encrypted data as soon as a connection returns.",
-          "overview": "A system for managing staff shifts, payroll and live inventory in restaurants and small shops, built to run without an internet connection. It records clock-ins, calculates payroll and moves stock on the device itself, then syncs encrypted data as soon as a connection returns with CRDT conflict resolution.",
-          "benefits": [
-            "Full operation when the internet goes down.",
-            "Accurate payroll and stock movement on the device.",
-            "Automatic encrypted sync when a connection is available."
-          ],
-          "metrics": [
-            {
-              "id": "network",
-              "label": "Network dependency",
-              "value": "0% Zero Net",
-              "tone": "accent"
-            },
-            {
-              "id": "conflict",
-              "label": "Conflict resolution",
-              "value": "CRDT Logic",
-              "tone": "ink"
-            },
-            {
-              "id": "sync",
-              "label": "Sync time",
-              "value": "0.4s",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "Technologies used:",
-          "technologies": [
-            {
-              "label": "Flutter Desktop & Tablet"
-            },
-            {
-              "label": "Embedded SQLite Engine"
-            },
-            {
-              "label": "AES-256 Local Encryption"
-            },
-            {
-              "label": "Conflict-Free Replicated Data",
-              "accent": true
-            }
-          ],
-          "cta": "Request a similar project",
-          "aside": "POS Hardware Compatible",
-          "preview": {
-            "kind": "sqlite",
-            "title": "LOCAL SQLITE INSTANCE",
-            "tag": "OFFLINE_ACTIVE",
-            "rows": [
-              {
-                "label": "Active Shift: #S-882",
-                "value": "08:42:11",
-                "accent": true
-              },
-              {
-                "label": "Staff Clocked In:",
-                "value": "14 Members"
-              },
-              {
-                "label": "Sync Buffer:",
-                "value": "0 Pending Trans"
-              }
-            ],
-            "progress": 80,
-            "code": "> DB_EXEC: UPDATE inventory_ledger SET stock_qty = stock_qty - 1 WHERE sku = 'R-291'"
-          },
-          "features": [
-            {
-              "id": "offline-shifts",
-              "title": "Offline shift management",
-              "summary": "Staff shifts can be managed at full capability even without an internet connection."
-            },
-            {
-              "id": "payroll-inventory",
-              "title": "Local payroll and inventory",
-              "summary": "Payroll calculation and stock movement happen on the device with no network."
-            },
-            {
-              "id": "encrypted-sync",
-              "title": "Encrypted sync",
-              "summary": "Encrypted data syncs as soon as a connection returns, with CRDT conflict resolution."
             }
           ]
         },
@@ -1145,12 +1082,12 @@
           "badge": "ZAWADA // DELIVERY-07",
           "meta": "FOOD · DELIVERY & RESTAURANT",
           "title": "Zawada Apps",
-          "summary": "Two apps in one platform: a customer app to discover restaurants, order and track delivery, and a restaurant app to manage the menu and orders.",
-          "overview": "An ordering platform made of two apps: one for customers and one for restaurants and shops. Customers explore restaurants, items and offers, add to the cart and follow the order on the map, while the restaurant updates its menu, products and offers and receives orders from one place. An AI-powered smart search helps users find items in natural language.",
+          "summary": "An integrated ordering and delivery platform: a customer app to discover restaurants and stores, order, pay and track delivery live, and a restaurant app to manage the menu, products and orders.",
+          "overview": "Zawada (formerly Jeeb) is an integrated ordering and delivery platform that serves customers, restaurants and stores, delivery offices and drivers, and staff through one backend. Customers explore restaurants, stores, categories and offers, fill the basket and check out with cash, from their wallet or through an online payment gateway, then follow the order and driver on the map until delivery. Restaurants manage their details, menu, products and offers and receive and update orders from their app, while the system assigns the best driver automatically using driver scoring and live presence. The backend adds multi-currency wallets (SAR, USD, SYP) with full ledger auditing, loyalty points, coupons and discounts, notifications over WhatsApp, email, SMS and push, and AI-powered smart search.",
           "benefits": [
-            "Easier ordering for customers from browsing to live map tracking.",
-            "Full menu and order management from one restaurant app.",
-            "Smart search that saves customers time finding what they want."
+            "A complete ordering journey for customers: browse, order, pay, and follow the order and driver on the map to the door.",
+            "One restaurant app manages the menu, products, offers and orders, with automatic driver assignment and live presence.",
+            "One financial and operations system: multi-currency wallets, commissions, loyalty, coupons and multi-channel notifications that cut manual work."
           ],
           "metrics": [
             {
@@ -1161,14 +1098,14 @@
             },
             {
               "id": "zawada-m1",
-              "label": "Platform",
-              "value": "Android",
+              "label": "Order states",
+              "value": "13 States",
               "tone": "ink"
             },
             {
               "id": "zawada-m2",
-              "label": "Distribution",
-              "value": "Google Play",
+              "label": "Currencies (SAR · USD · SYP)",
+              "value": "3 Currencies",
               "tone": "primary"
             }
           ],
@@ -1178,14 +1115,20 @@
               "label": "Flutter"
             },
             {
-              "label": "Dart"
-            },
-            {
-              "label": "REST API"
-            },
-            {
-              "label": "Maps & Live Tracking",
+              "label": "NestJS",
               "accent": true
+            },
+            {
+              "label": "PostgreSQL"
+            },
+            {
+              "label": "Redis"
+            },
+            {
+              "label": "Firebase (RTDB · FCM)"
+            },
+            {
+              "label": "BullMQ"
             }
           ],
           "cta": "Request a similar project",
@@ -1199,18 +1142,43 @@
           "features": [
             {
               "id": "customer",
-              "title": "Customer experience",
-              "summary": "Discover restaurants and stores, browse items and offers, use the basket and track orders on the map."
+              "title": "Customer app",
+              "summary": "Discover restaurants, stores, categories and offers; smart search; basket; checkout with the right payment method; and live order and driver tracking on the map."
             },
             {
               "id": "merchant",
-              "title": "Restaurant management",
-              "summary": "Update restaurant details, menu, products and offers, and receive and manage orders."
+              "title": "Restaurant and store app",
+              "summary": "Manage restaurant details, the menu, categories, products and offers, and receive and update orders from one place."
+            },
+            {
+              "id": "orders",
+              "title": "A 13-state order lifecycle",
+              "summary": "Follows the order from creation through confirmation, preparation, driver search, assignment, pickup, delivery, payment and closure, with scheduled auto-cancellation for late orders."
+            },
+            {
+              "id": "delivery",
+              "title": "Driver assignment and live tracking",
+              "summary": "A scoring algorithm picks the best driver for each order, tracks location and presence live, and supports delivery offices that manage their own fleets."
+            },
+            {
+              "id": "wallet",
+              "title": "Multi-currency wallets and payments",
+              "summary": "One wallet per user in SAR, USD and SYP with a full financial ledger, flexible commissions, and payment by cash, wallet or online gateways."
+            },
+            {
+              "id": "offers",
+              "title": "Offers, coupons and loyalty",
+              "summary": "Percentage or fixed-amount coupons with usage limits, automatic discounts, and loyalty points that turn into discounts or wallet balance."
+            },
+            {
+              "id": "notifications",
+              "title": "Multi-channel notifications",
+              "summary": "Instant notifications over WhatsApp, email, SMS and push when an order, payment or offer changes, with scheduled bulk sends."
             },
             {
               "id": "smart",
-              "title": "Smart search",
-              "summary": "AI-powered smart search that helps users find items in natural language."
+              "title": "Smart search and assistant",
+              "summary": "Smart search that understands natural language, plus an AI assistant for replies and product recommendations."
             }
           ],
           "links": [
@@ -1239,7 +1207,7 @@
               "id": "customer",
               "audience": "customer",
               "name": "Customer app",
-              "summary": "Discover restaurants and stores, add items to the basket and track your order live.",
+              "summary": "Browse restaurants, stores and offers, order and pay, and follow your order and driver on the map in real time.",
               "links": [
                 {
                   "id": "play",
@@ -1283,7 +1251,7 @@
               "id": "merchant",
               "audience": "merchant",
               "name": "Restaurant app",
-              "summary": "Manage restaurant details, menu, products, offers and orders from one place.",
+              "summary": "Update the menu, products and offers, and receive and follow orders from one place.",
               "links": [
                 {
                   "id": "play",
@@ -2075,103 +2043,6 @@
               "caption": "Illustrative capabilities: rentals, car sales, and Google Play distribution.",
               "sources": {
                 "default": "/projects/plug-cars/features-1440.webp"
-              }
-            }
-          ]
-        },
-        {
-          "id": "slaughter",
-          "category": "mobile",
-          "badge": "SLAUGHTER BOOKING // MOBILE-15",
-          "meta": "BOOKING · SACRIFICE ORDERS",
-          "title": "Animal Slaughtering Booking App",
-          "summary": "An app for booking slaughtering requests in Saudi Arabia through short, clear steps.",
-          "overview": "An app for booking slaughtering requests in Saudi Arabia in short, clear steps. Users choose the needed service and a suitable time, confirm the booking and follow the request status from the phone.",
-          "benefits": [
-            "Book a slaughtering request without calls or complex steps.",
-            "Pick a suitable time easily.",
-            "Follow the booking status after confirmation."
-          ],
-          "metrics": [
-            {
-              "id": "slaughter-m0",
-              "label": "Platform",
-              "value": "Mobile",
-              "tone": "accent"
-            },
-            {
-              "id": "slaughter-m1",
-              "label": "Region",
-              "value": "Saudi Arabia",
-              "tone": "ink"
-            },
-            {
-              "id": "slaughter-m2",
-              "label": "Type",
-              "value": "Booking",
-              "tone": "primary"
-            }
-          ],
-          "techLabel": "Technical stack:",
-          "technologies": [
-            {
-              "label": "Flutter"
-            },
-            {
-              "label": "Dart"
-            },
-            {
-              "label": "REST API",
-              "accent": true
-            }
-          ],
-          "cta": "Request a similar project",
-          "preview": {
-            "kind": "image",
-            "image": "/projects/slaughter/cover-960.webp",
-            "alt": "Illustrative cover of the slaughtering booking app",
-            "title": "Slaughter Booking · Mobile",
-            "tag": "BOOKING · MOBILE"
-          },
-          "features": [
-            {
-              "id": "booking",
-              "title": "Slaughter request booking",
-              "summary": "Choose the needed service and book the slaughtering request from the app."
-            },
-            {
-              "id": "schedule",
-              "title": "Pick a time",
-              "summary": "Select the suitable date and time to complete the request."
-            },
-            {
-              "id": "tracking",
-              "title": "Follow the request",
-              "summary": "Check the booking status after confirmation."
-            }
-          ],
-          "cover": {
-            "id": "cover",
-            "alt": "Illustrative cover of the slaughtering booking app",
-            "sources": {
-              "default": "/projects/slaughter/cover-960.webp"
-            }
-          },
-          "gallery": [
-            {
-              "id": "flow",
-              "alt": "Illustration of the slaughtering booking flow",
-              "caption": "Illustrative flow: choose a service, pick a time, then confirm the booking.",
-              "sources": {
-                "default": "/projects/slaughter/flow-1440.webp"
-              }
-            },
-            {
-              "id": "features",
-              "alt": "Illustration of the slaughtering booking app main capabilities",
-              "caption": "Illustrative capabilities: booking, time selection, and request tracking.",
-              "sources": {
-                "default": "/projects/slaughter/features-1440.webp"
               }
             }
           ]

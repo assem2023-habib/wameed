@@ -23,12 +23,6 @@ const PROJECTS = [
     points: ["Rental listings", "Cars for sale", "Store release"],
   },
   {
-    id: "slaughter", hue: 330, title: "Animal Slaughtering", subtitle: "Booking App · Saudi Arabia", tag: "BOOKING · MOBILE", device: "phone",
-    chips: ["Booking", "Scheduling", "Mobile"],
-    steps: ["Choose a service", "Pick date & time", "Confirm booking"],
-    points: ["Simple booking", "Date & time slots", "Order tracking"],
-  },
-  {
     id: "fayhaa", hue: 130, title: "Al-Fayhaa Sports Club", subtitle: "Memberships · Courses · Staff", tag: "WINDOWS · DESKTOP", device: "desktop",
     chips: ["Memberships", "Courses", "Staff"],
     steps: ["Register member", "Enroll in courses", "Follow up staff"],

@@ -3,7 +3,7 @@ import type { SamaContent, SamaLocale } from "./sama.types";
 
 /** الأعداد المعتمدة في التصميم؛ تغيّرها يغيّر تتابع الحركة والعدادات. */
 export const SAMA_COUNTS = {
-  projects: 13,
+  projects: 12,
   services: 6,
   skillGroups: 6,
   skills: 31,

@@ -27,7 +27,7 @@ describe("validateSamaContent", () => {
     const content = clone();
     content.ar.projects.items.pop();
     content.en.projects.items.pop();
-    expect(() => validateSamaContent(content)).toThrow(/projects expects 13/);
+    expect(() => validateSamaContent(content)).toThrow(/projects expects 12/);
   });
 
   it("يرفض تغيّر عدد المهارات", () => {

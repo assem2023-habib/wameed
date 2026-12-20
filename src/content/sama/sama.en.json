@@ -92,7 +92,7 @@
       },
       {
         "id": "projects",
-        "count": 13,
+        "count": 12,
         "label": "projects delivered"
       }
     ],
@@ -414,8 +414,8 @@
         "type": "MOBILE · DELIVERY",
         "platform": "Mobile · Android",
         "title": "Zawada App",
-        "summary": "Two apps for ordering and delivery: a customer app and a restaurant app for managing the menu and orders.",
-        "description": "A food platform made of two apps: a customer app to discover restaurants and stores, add items to the basket and track orders live, and a restaurant app to manage restaurant details, the menu, products and orders. AI-powered smart search helps users find items in natural language.",
+        "summary": "An ordering and delivery platform made of two apps: a customer app to browse, order, pay and track live, and a restaurant and store app to manage the menu, products and orders.",
+        "description": "Zawada (formerly Jeeb) is an integrated ordering and delivery platform made of two apps: a customer app to discover restaurants, stores, categories and offers, add items to the basket, check out with cash, from the wallet or through an online gateway, and track the order and driver live on the map; and a restaurant app to manage details, menu, products and offers and receive and update orders. The backend adds multi-currency wallets (SAR, USD, SYP), loyalty points and coupons, notifications over WhatsApp, email, SMS and push, automatic driver assignment based on scoring and location, and AI-powered smart search.",
         "hue": 260,
         "storeLink": "https://play.google.com/store/apps/details?id=com.zawada.customer",
         "cover": {
@@ -655,8 +655,8 @@
         "type": "MOBILE · E-COMMERCE",
         "platform": "Mobile + admin dashboard",
         "title": "Shahrazad App",
-        "summary": "A clothing store system with two apps: a customer shopping app and an admin dashboard for products, orders and customer carts.",
-        "description": "A clothing store project with two separate apps: a customer app for products, basket, orders and debts, and an admin dashboard for products, statistics, orders, address change requests and customer carts. The interfaces are designed for smooth mobile use with separate guest and customer flows.",
+        "summary": "A clothing store system with two apps: a customer shopping app and an admin dashboard for products, orders, debts and invoices.",
+        "description": "Shahrazad is a complete clothing store system with a Flutter customer app, an admin dashboard and a Node.js, MySQL and Redis backend. Customers and guests browse products in colours and sizes, adding an item reserves the quantity for a limited time and releases it automatically if the order is not completed, and an Idempotency-Key prevents duplicate orders. The dashboard manages products, orders, customers, debts and payments in USD, TRY and SYP, coupons and tiered invoice discounts, statistics, staff and audit logs, with PDF invoices and Firebase notifications.",
         "hue": 55,
         "cover": {
           "id": "cover",
@@ -1061,42 +1061,8 @@
         ]
       },
       {
-        "id": "slaughter",
-        "indexLabel": "12",
-        "type": "APP · BOOKING",
-        "platform": "App",
-        "where": "Saudi Arabia",
-        "title": "Animal Slaughtering App",
-        "summary": "An app for booking slaughtering requests in Saudi Arabia.",
-        "description": "An app for booking slaughtering requests in Saudi Arabia.",
-        "hue": 330,
-        "cover": {
-          "id": "cover",
-          "alt": "Illustrative cover of the slaughtering booking app",
-          "sources": {
-            "default": "/projects/slaughter/cover-960.webp"
-          }
-        },
-        "gallery": [
-          {
-            "id": "flow",
-            "alt": "Illustration of the slaughtering booking flow",
-            "sources": {
-              "default": "/projects/slaughter/flow-1440.webp"
-            }
-          },
-          {
-            "id": "features",
-            "alt": "Illustration of the slaughtering booking app main capabilities",
-            "sources": {
-              "default": "/projects/slaughter/features-1440.webp"
-            }
-          }
-        ]
-      },
-      {
         "id": "fayhaa",
-        "indexLabel": "13",
+        "indexLabel": "12",
         "type": "WINDOWS",
         "platform": "Windows",
         "where": "Al-Fayhaa Sports Club",
