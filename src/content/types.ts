@@ -269,6 +269,44 @@ export interface PreviewRow {
   accent?: boolean;
 }
 
+export interface ProjectImageSources {
+  default?: string;
+  light?: string;
+  dark?: string;
+}
+
+export interface ProjectImage {
+  id: string;
+  alt: string;
+  caption?: string;
+  sources: ProjectImageSources;
+}
+
+export type ProjectLinkKind =
+  | "website"
+  | "google-play"
+  | "app-store"
+  | "download"
+  | "repository"
+  | "demo"
+  | "other";
+
+export interface ProjectLink {
+  id: string;
+  kind: ProjectLinkKind;
+  label: string;
+  href: string;
+}
+
+export interface ProjectApp {
+  id: string;
+  audience: string;
+  name: string;
+  summary?: string;
+  links?: ProjectLink[];
+  gallery?: ProjectImage[];
+}
+
 export interface ProjectPreview {
   kind: "image" | "radar" | "sqlite";
   image?: string;
@@ -309,6 +347,12 @@ export interface Project {
   preview: ProjectPreview;
   telemetry?: ProjectTelemetry;
   features: ProjectFeature[];
+  scope?: "team" | "personal";
+  memberIds?: string[];
+  links?: ProjectLink[];
+  cover?: ProjectImage;
+  gallery?: ProjectImage[];
+  apps?: ProjectApp[];
 }
 
 export interface ProjectDetailCopy {
@@ -322,6 +366,13 @@ export interface ProjectDetailCopy {
   notFoundTitle: string;
   notFoundSummary: string;
   notFoundAction: string;
+  galleryTitle: string;
+  linksTitle: string;
+  appsTitle: string;
+  viewImage: string;
+  closeImage: string;
+  prevImage: string;
+  nextImage: string;
 }
 
 export interface ProjectFilter {

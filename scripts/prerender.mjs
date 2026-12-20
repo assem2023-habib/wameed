@@ -60,7 +60,13 @@ function headTags(meta, locale, siteName) {
     `<meta property="og:description" content="${escapeHtml(meta.description)}" />`,
     `<meta property="og:url" content="${meta.canonical}" />`,
     `<meta property="og:locale" content="${LOCALE_TAG[locale]}" />`,
-    `<meta name="twitter:card" content="summary" />`,
+    ...(meta.ogImage
+      ? [
+          `<meta property="og:image" content="${escapeHtml(meta.ogImage)}" />`,
+          `<meta name="twitter:image" content="${escapeHtml(meta.ogImage)}" />`,
+        ]
+      : []),
+    `<meta name="twitter:card" content="${meta.ogImage ? "summary_large_image" : "summary"}" />`,
     `<meta name="twitter:title" content="${escapeHtml(meta.title)}" />`,
     `<meta name="twitter:description" content="${escapeHtml(meta.description)}" />`,
   ].join("\n    ");

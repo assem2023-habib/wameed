@@ -134,7 +134,7 @@ export function ProjectCard({
             mediaFirst ? "lg:order-1" : ""
           }`}
         >
-          <ProjectPreview preview={project.preview} />
+          <ProjectPreview preview={project.preview} cover={project.cover} />
 
           {telemetry ? (
             <div

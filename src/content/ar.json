@@ -561,6 +561,11 @@
           "id": "dashboard",
           "label": "لوحات تحكم",
           "latin": "CLOUD & WEB"
+        },
+        {
+          "id": "tools",
+          "label": "أدوات ومكتبات",
+          "latin": "TOOLS & SDKS"
         }
       ],
       "empty": "لا توجد مشاريع في هذا التصنيف.",
@@ -613,8 +618,8 @@
           "cta": "اطلب مشروعاً مشابهاً",
           "preview": {
             "kind": "image",
-            "image": "/projects/shahrazed.jpg",
-            "alt": "لقطة من تطبيق شهرزاد على هاتف: واجهة متجر ملابس ببنرات تفاعلية وشبكة منتجات",
+            "image": "/projects/shahrazad/cover-960.webp",
+            "alt": "غلاف نظام شهرزاد: لوحة الإدارة وتطبيق العميل",
             "title": "Screen Flow: Guest to Checkout",
             "tag": "FLUTTER UI"
           },
@@ -642,6 +647,122 @@
               "id": "checkout",
               "title": "إتمام الطلب",
               "summary": "مسار شراء قصير مع ربط بوابة الدفع وتأمين المعاملات."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف نظام شهرزاد: لوحة الإدارة وتطبيق العميل",
+            "sources": {
+              "default": "/projects/shahrazad/cover-960.webp"
+            }
+          },
+          "apps": [
+            {
+              "id": "admin",
+              "audience": "admin",
+              "name": "لوحة الإدارة",
+              "summary": "متابعة المنتجات والإحصائيات والطلبات وطلبات تغيير العنوان وسلات العملاء.",
+              "gallery": [
+                {
+                  "id": "admin-dashboard",
+                  "alt": "لوحة التحكم في إدارة متجر شهرزاد",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-dashboard-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-statistics",
+                  "alt": "إحصائيات المنتجات الأكثر مبيعًا في لوحة الإدارة",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-statistics-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-products",
+                  "alt": "إدارة المنتجات في لوحة الإدارة",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-products-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-orders",
+                  "alt": "إدارة الطلبات في لوحة الإدارة",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-orders-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-address",
+                  "alt": "طلبات تغيير العنوان في لوحة الإدارة",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-address-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-carts",
+                  "alt": "سلات العملاء في لوحة الإدارة",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-carts-1440.webp"
+                  }
+                },
+                {
+                  "id": "admin-cart",
+                  "alt": "تفاصيل سلة العميل في لوحة الإدارة",
+                  "sources": {
+                    "default": "/projects/shahrazad/admin-cart-1440.webp"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "customer",
+              "audience": "customer",
+              "name": "تطبيق العميل",
+              "summary": "تصفّح المنتجات، إدارة السلة، ومتابعة الطلبات والديون.",
+              "gallery": [
+                {
+                  "id": "customer-home",
+                  "alt": "الصفحة الرئيسية في تطبيق العميل",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-home-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-cart",
+                  "alt": "سلة المشتريات في تطبيق العميل",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-cart-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-orders",
+                  "alt": "قائمة الطلبات في تطبيق العميل",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-orders-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-order-loading",
+                  "alt": "شاشة تحميل تفاصيل الطلب في تطبيق العميل",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-order-loading-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-order",
+                  "alt": "تفاصيل الطلب في تطبيق العميل",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-order-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-debts",
+                  "alt": "شاشة الديون في تطبيق العميل",
+                  "sources": {
+                    "default": "/projects/shahrazad/customer-debts-1440.webp"
+                  }
+                }
+              ]
             }
           ]
         },
@@ -871,6 +992,870 @@
               "summary": "تحكم بصلاحيات الوصول لكل دور تشغيلي داخل اللوحة نفسها."
             }
           ]
+        },
+        {
+          "id": "fatoorah-app",
+          "category": "mobile",
+          "badge": "FATOORAH APP // INVOICING-05",
+          "meta": "FINTECH · SMART INVOICING",
+          "title": "تطبيق فاتورة (Fatoorah App)",
+          "summary": "نظام ذكي لإدارة فواتير المبيعات والمشتريات والمعاملات المالية على الهاتف والجهاز اللوحي، بواجهة مبسّطة تُسرّع التسجيل وتقلّل الأخطاء.",
+          "metrics": [
+            {
+              "id": "fatoorah-app-m0",
+              "label": "المنصة",
+              "value": "Mobile + Tablet",
+              "tone": "accent"
+            },
+            {
+              "id": "fatoorah-app-m1",
+              "label": "التوزيع",
+              "value": "Google Play",
+              "tone": "ink"
+            },
+            {
+              "id": "fatoorah-app-m2",
+              "label": "النوع",
+              "value": "Invoicing",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "REST API"
+            },
+            {
+              "label": "Android & Tablet",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/fatoorah-app/cover-960.webp",
+            "alt": "غلاف تطبيق فاتورة: نظام إدارة الفواتير على الهاتف والجهاز اللوحي",
+            "title": "Fatoorah App · Invoicing",
+            "tag": "FLUTTER · ANDROID"
+          },
+          "features": [
+            {
+              "id": "invoices",
+              "title": "إدارة الفواتير",
+              "summary": "إنشاء أنواع متعددة من فواتير المبيعات والمشتريات والفواتير المتكررة وإدارتها."
+            },
+            {
+              "id": "reports",
+              "title": "تقارير متقدمة",
+              "summary": "تقارير شاملة لتحليل المبيعات والمشتريات والأداء المالي."
+            },
+            {
+              "id": "stock",
+              "title": "المخزون والقوالب",
+              "summary": "تتبّع مستويات المخزون تلقائيًا وتصميم قوالب فواتير قابلة للتخصيص."
+            }
+          ],
+          "links": [
+            {
+              "id": "play",
+              "kind": "google-play",
+              "label": "Fatoorah App على Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.fatoorah.app"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف تطبيق فاتورة: نظام إدارة الفواتير على الهاتف والجهاز اللوحي",
+            "sources": {
+              "default": "/projects/fatoorah-app/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "clients",
+              "alt": "شاشة العملاء في تطبيق فاتورة مع قائمة العملاء",
+              "sources": {
+                "default": "/projects/fatoorah-app/clients-1440.webp"
+              }
+            },
+            {
+              "id": "invoices",
+              "alt": "شاشة فواتير المبيعات في تطبيق فاتورة",
+              "sources": {
+                "default": "/projects/fatoorah-app/invoices-1440.webp"
+              }
+            },
+            {
+              "id": "dashboard",
+              "alt": "لوحة مؤشرات المبيعات في تطبيق فاتورة",
+              "sources": {
+                "default": "/projects/fatoorah-app/dashboard-1440.webp"
+              }
+            },
+            {
+              "id": "reports",
+              "alt": "التقرير الذكي للمبيعات في تطبيق فاتورة",
+              "sources": {
+                "default": "/projects/fatoorah-app/reports-1440.webp"
+              }
+            },
+            {
+              "id": "all-in-one",
+              "alt": "الشاشة الشاملة لمؤشرات النشاط في تطبيق فاتورة",
+              "sources": {
+                "default": "/projects/fatoorah-app/all-in-one-1440.webp"
+              }
+            },
+            {
+              "id": "invoice-tablet",
+              "alt": "فاتورة مبيعات على الجهاز اللوحي",
+              "sources": {
+                "default": "/projects/fatoorah-app/invoice-tablet-1440.webp"
+              }
+            },
+            {
+              "id": "quotes",
+              "alt": "قائمة عروض الأسعار على الجهاز اللوحي",
+              "sources": {
+                "default": "/projects/fatoorah-app/quotes-1440.webp"
+              }
+            },
+            {
+              "id": "purchases",
+              "alt": "مؤشرات المشتريات على الجهاز اللوحي",
+              "sources": {
+                "default": "/projects/fatoorah-app/purchases-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fatoorah-pos",
+          "category": "mobile",
+          "badge": "FATOORAH POS // RETAIL-06",
+          "meta": "POS · SALES & INVENTORY",
+          "title": "نظام فاتورة POS",
+          "summary": "تطبيق نقاط بيع ذكي يدير المبيعات والمخزون والتقارير المالية في المتاجر والمطاعم بواجهة سهلة.",
+          "metrics": [
+            {
+              "id": "fatoorah-pos-m0",
+              "label": "المنصة",
+              "value": "Mobile + Tablet",
+              "tone": "accent"
+            },
+            {
+              "id": "fatoorah-pos-m1",
+              "label": "التوزيع",
+              "value": "Google Play",
+              "tone": "ink"
+            },
+            {
+              "id": "fatoorah-pos-m2",
+              "label": "التكامل",
+              "value": "Payments",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "POS"
+            },
+            {
+              "label": "Payment Integration",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/fatoorah-pos/cover-960.webp",
+            "alt": "غلاف نظام فاتورة POS",
+            "title": "Fatoorah POS · Sales & Inventory",
+            "tag": "FLUTTER · POS"
+          },
+          "features": [
+            {
+              "id": "sales",
+              "title": "إدارة المبيعات",
+              "summary": "أدوات لإدارة عمليات البيع وتسريع الخدمة في المتاجر والمطاعم."
+            },
+            {
+              "id": "inventory",
+              "title": "المخزون والتنبيهات",
+              "summary": "تتبّع الكميات تلقائيًا والتنبيه عند انخفاض المخزون."
+            },
+            {
+              "id": "reports",
+              "title": "تقارير وتكامل دفع",
+              "summary": "تقارير مفصلة للمبيعات والمخزون مع تكامل مرن مع أنظمة الدفع."
+            }
+          ],
+          "links": [
+            {
+              "id": "play",
+              "kind": "google-play",
+              "label": "Fatoorah POS على Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "shift-report",
+              "alt": "تقرير الوردية في نظام فاتورة POS",
+              "sources": {
+                "default": "/projects/fatoorah-pos/shift-report-1440.webp"
+              }
+            },
+            {
+              "id": "welcome",
+              "alt": "شاشة الترحيب في نظام فاتورة POS",
+              "sources": {
+                "default": "/projects/fatoorah-pos/welcome-1440.webp"
+              }
+            },
+            {
+              "id": "products",
+              "alt": "شاشة المنتجات في نظام فاتورة POS",
+              "sources": {
+                "default": "/projects/fatoorah-pos/products-1440.webp"
+              }
+            },
+            {
+              "id": "barcode",
+              "alt": "مسح الباركود في نظام فاتورة POS",
+              "sources": {
+                "default": "/projects/fatoorah-pos/barcode-1440.webp"
+              }
+            },
+            {
+              "id": "account",
+              "alt": "شاشة الحساب والوردية في نظام فاتورة POS",
+              "sources": {
+                "default": "/projects/fatoorah-pos/account-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "zawada",
+          "category": "mobile",
+          "badge": "ZAWADA // DELIVERY-07",
+          "meta": "FOOD · DELIVERY & RESTAURANT",
+          "title": "تطبيقا Zawada للعملاء والمطاعم",
+          "summary": "تطبيقان في منصة واحدة: تطبيق للعملاء لاستكشاف المطاعم والطلب والتتبّع، وتطبيق للمطاعم لإدارة القائمة والطلبات.",
+          "metrics": [
+            {
+              "id": "zawada-m0",
+              "label": "التطبيقات",
+              "value": "2 Apps",
+              "tone": "accent"
+            },
+            {
+              "id": "zawada-m1",
+              "label": "المنصة",
+              "value": "Android",
+              "tone": "ink"
+            },
+            {
+              "id": "zawada-m2",
+              "label": "التوزيع",
+              "value": "Google Play",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "REST API"
+            },
+            {
+              "label": "Maps & Live Tracking",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/zawada/cover-960.webp",
+            "alt": "غلاف تطبيق Zawada للطلب والتوصيل",
+            "title": "Zawada · Customer & Restaurant",
+            "tag": "TWO APPS · ONE PLATFORM"
+          },
+          "features": [
+            {
+              "id": "customer",
+              "title": "تجربة العميل",
+              "summary": "استكشاف المطاعم والمتاجر، تصفّح الأصناف والعروض، السلة، وتتبّع الطلب على الخريطة."
+            },
+            {
+              "id": "merchant",
+              "title": "إدارة المطعم",
+              "summary": "تحديث معلومات المطعم والقائمة والمنتجات والعروض واستقبال الطلبات وإدارتها."
+            },
+            {
+              "id": "smart",
+              "title": "بحث ذكي",
+              "summary": "بحث ذكي بالذكاء الاصطناعي يساعد المستخدمين على إيجاد الأصناف بلغة طبيعية."
+            }
+          ],
+          "links": [
+            {
+              "id": "customer",
+              "kind": "google-play",
+              "label": "تطبيق العملاء على Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.zawada.customer"
+            },
+            {
+              "id": "merchant",
+              "kind": "google-play",
+              "label": "تطبيق المطعم على Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.zawada.zawada"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف تطبيق Zawada للطلب والتوصيل",
+            "sources": {
+              "default": "/projects/zawada/cover-960.webp"
+            }
+          },
+          "apps": [
+            {
+              "id": "customer",
+              "audience": "customer",
+              "name": "تطبيق العملاء",
+              "summary": "تصفّح المطاعم والمتاجر، أضف الأصناف إلى السلة، وتتبّع الطلب لحظيًا.",
+              "links": [
+                {
+                  "id": "play",
+                  "kind": "google-play",
+                  "label": "تطبيق العملاء على Google Play",
+                  "href": "https://play.google.com/store/apps/details?id=com.zawada.customer"
+                }
+              ],
+              "gallery": [
+                {
+                  "id": "customer-discover",
+                  "alt": "شاشة استكشاف المطاعم والأصناف في تطبيق العملاء",
+                  "sources": {
+                    "default": "/projects/zawada/customer-discover-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-login",
+                  "alt": "شاشة تسجيل الدخول في تطبيق العملاء",
+                  "sources": {
+                    "default": "/projects/zawada/customer-login-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-meals",
+                  "alt": "تصفح الوجبات في تطبيق العملاء",
+                  "sources": {
+                    "default": "/projects/zawada/customer-meals-1440.webp"
+                  }
+                },
+                {
+                  "id": "customer-basket",
+                  "alt": "سلة الطلبات في تطبيق العملاء",
+                  "sources": {
+                    "default": "/projects/zawada/customer-basket-1440.webp"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "merchant",
+              "audience": "merchant",
+              "name": "تطبيق المطعم",
+              "summary": "إدارة معلومات المطعم والقائمة والمنتجات والعروض والطلبات من مكان واحد.",
+              "links": [
+                {
+                  "id": "play",
+                  "kind": "google-play",
+                  "label": "تطبيق المطعم على Google Play",
+                  "href": "https://play.google.com/store/apps/details?id=com.zawada.zawada"
+                }
+              ],
+              "gallery": [
+                {
+                  "id": "merchant-products",
+                  "alt": "إدارة المنتجات في تطبيق المطعم",
+                  "sources": {
+                    "default": "/projects/zawada/merchant-products-1440.webp"
+                  }
+                },
+                {
+                  "id": "merchant-offers",
+                  "alt": "إدارة العروض في تطبيق المطعم",
+                  "sources": {
+                    "default": "/projects/zawada/merchant-offers-1440.webp"
+                  }
+                },
+                {
+                  "id": "merchant-orders-new",
+                  "alt": "الطلبات الجديدة في تطبيق المطعم",
+                  "sources": {
+                    "default": "/projects/zawada/merchant-orders-new-1440.webp"
+                  }
+                },
+                {
+                  "id": "merchant-orders-active",
+                  "alt": "الطلبات قيد التنفيذ في تطبيق المطعم",
+                  "sources": {
+                    "default": "/projects/zawada/merchant-orders-active-1440.webp"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "soluche",
+          "category": "mobile",
+          "badge": "SOLUCHE // EDUCATION-08",
+          "meta": "EDUCATION · COURSES & QUIZZES",
+          "title": "Soluche Online",
+          "summary": "منصة تعليمية للدورات والجلسات المباشرة والاختبارات والشهادات على الهاتف والجهاز اللوحي.",
+          "metrics": [
+            {
+              "id": "soluche-m0",
+              "label": "المجال",
+              "value": "Education",
+              "tone": "accent"
+            },
+            {
+              "id": "soluche-m1",
+              "label": "التوزيع",
+              "value": "Google Play",
+              "tone": "ink"
+            },
+            {
+              "id": "soluche-m2",
+              "label": "المحتوى",
+              "value": "Courses + Quizzes",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "REST API"
+            },
+            {
+              "label": "Video Sessions",
+              "accent": true
+            },
+            {
+              "label": "Android"
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/soluche/cover-960.webp",
+            "alt": "غلاف تطبيق Soluche التعليمي",
+            "title": "Soluche Online · Learning",
+            "tag": "EDUCATION · MOBILE"
+          },
+          "features": [
+            {
+              "id": "courses",
+              "title": "الدورات والمحتوى",
+              "summary": "دورات في العلوم والتقنية واللغات والتطوير الذاتي يقدّمها خبراء."
+            },
+            {
+              "id": "live",
+              "title": "جلسات مباشرة",
+              "summary": "جلسات مباشرة مع معلمين مؤهلين ومحتوى يُشاهد عند الطلب."
+            },
+            {
+              "id": "quizzes",
+              "title": "اختبارات وشهادات",
+              "summary": "اختبارات دورية لقياس التقدّم وشهادات عند إكمال الدورات."
+            }
+          ],
+          "links": [
+            {
+              "id": "play",
+              "kind": "google-play",
+              "label": "Soluche Online على Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.dcs.soluche"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف تطبيق Soluche التعليمي",
+            "sources": {
+              "default": "/projects/soluche/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "welcome",
+              "alt": "شاشة الترحيب وتسجيل الدخول في Soluche",
+              "sources": {
+                "default": "/projects/soluche/welcome-1440.webp"
+              }
+            },
+            {
+              "id": "offers",
+              "alt": "شاشة العروض المجانية في Soluche",
+              "sources": {
+                "default": "/projects/soluche/offers-1440.webp"
+              }
+            },
+            {
+              "id": "lessons",
+              "alt": "محتوى المعلم والدروس في Soluche",
+              "sources": {
+                "default": "/projects/soluche/lessons-1440.webp"
+              }
+            },
+            {
+              "id": "quiz",
+              "alt": "شاشة الاختبار في Soluche",
+              "sources": {
+                "default": "/projects/soluche/quiz-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fatoorah-pay",
+          "category": "tools",
+          "badge": "FATOORAH PAY // SDK-09",
+          "meta": "PACKAGE · PAYMENTS SDK",
+          "title": "حزمة Fatoorah Pay لـ Flutter",
+          "summary": "حزمة Flutter مفتوحة المصدر لبوابة Fatoorah Pay: روابط الدفع، ونوايا الدفع، والمعاملات والإشعارات.",
+          "metrics": [
+            {
+              "id": "fatoorah-pay-m0",
+              "label": "الإصدار",
+              "value": "1.0.0",
+              "tone": "accent"
+            },
+            {
+              "id": "fatoorah-pay-m1",
+              "label": "الرخصة",
+              "value": "MIT",
+              "tone": "ink"
+            },
+            {
+              "id": "fatoorah-pay-m2",
+              "label": "المنصة",
+              "value": "Flutter SDK",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "Dio"
+            },
+            {
+              "label": "Webhooks & Refunds",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/fatoorah-pay/cover-960.webp",
+            "alt": "غلاف حزمة fatoorah_pay لبوابة الدفع",
+            "title": "fatoorah_pay · Flutter SDK",
+            "tag": "PUB.DEV · MIT"
+          },
+          "features": [
+            {
+              "id": "links",
+              "title": "روابط الدفع",
+              "summary": "إنشاء روابط دفع قابلة للمشاركة عبر الرسائل أو البريد أو رموز QR دون برمجة إضافية."
+            },
+            {
+              "id": "intents",
+              "title": "نوايا الدفع",
+              "summary": "دفع مخصّص داخل التطبيق مع عناصر الفاتورة والتحكم الكامل في دورة الدفع."
+            },
+            {
+              "id": "transactions",
+              "title": "المعاملات والإشعارات",
+              "summary": "متابعة المعاملات واسترجاعها وإلغاؤها، واستقبال إشعارات Webhook لحظيًا."
+            }
+          ],
+          "links": [
+            {
+              "id": "pub",
+              "kind": "website",
+              "label": "الحزمة على pub.dev",
+              "href": "https://pub.dev/packages/fatoorah_pay"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف حزمة fatoorah_pay لبوابة الدفع",
+            "sources": {
+              "default": "/projects/fatoorah-pay/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "flow",
+              "alt": "مخطط تدفق الدفع في fatoorah_pay",
+              "sources": {
+                "default": "/projects/fatoorah-pay/flow-1440.webp"
+              }
+            },
+            {
+              "id": "features",
+              "alt": "ميزات حزمة fatoorah_pay",
+              "sources": {
+                "default": "/projects/fatoorah-pay/features-1440.webp"
+              }
+            },
+            {
+              "id": "code",
+              "alt": "مثال على استخدام fatoorah_pay في Dart وFlutter",
+              "sources": {
+                "default": "/projects/fatoorah-pay/code-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "danac",
+          "category": "dashboard",
+          "badge": "DANAC // WAREHOUSE-10",
+          "meta": "WINDOWS · INVENTORY & ERP",
+          "title": "نظام Danac لإدارة المخازن",
+          "summary": "نظام ويندوز لإدارة المخازن والمخزون والموردين والطلبات والمبيعات والموظفين.",
+          "metrics": [
+            {
+              "id": "danac-m0",
+              "label": "المنصة",
+              "value": "Windows",
+              "tone": "accent"
+            },
+            {
+              "id": "danac-m1",
+              "label": "الوحدات",
+              "value": "8 Modules",
+              "tone": "ink"
+            },
+            {
+              "id": "danac-m2",
+              "label": "المجال",
+              "value": "Warehouse",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Windows Desktop"
+            },
+            {
+              "label": "MySQL"
+            },
+            {
+              "label": "Inventory Management",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/danac/cover-960.webp",
+            "alt": "الشاشة الرئيسية لنظام Danac لإدارة المخازن",
+            "title": "Danac · Warehouse Management",
+            "tag": "WINDOWS · DESKTOP"
+          },
+          "features": [
+            {
+              "id": "stock",
+              "title": "المخزون والتالف",
+              "summary": "متابعة الكميات والأصناف والتالف داخل المستودع."
+            },
+            {
+              "id": "suppliers",
+              "title": "الموردون والطلبات",
+              "summary": "سجل الموردين والعملاء وإدارة الطلبات والمبيعات والمناديب."
+            },
+            {
+              "id": "hr",
+              "title": "الموارد البشرية",
+              "summary": "تسجيل الموظفين وبياناتهم الوظيفية من النظام نفسه."
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "الشاشة الرئيسية لنظام Danac لإدارة المخازن",
+            "sources": {
+              "default": "/projects/danac/cover-960.webp"
+            }
+          },
+          "gallery": [
+            {
+              "id": "inventory",
+              "alt": "شاشة المخزون في نظام Danac",
+              "sources": {
+                "default": "/projects/danac/inventory-1440.webp"
+              }
+            },
+            {
+              "id": "suppliers",
+              "alt": "شاشة الموردين في نظام Danac",
+              "sources": {
+                "default": "/projects/danac/suppliers-1440.webp"
+              }
+            },
+            {
+              "id": "damaged",
+              "alt": "شاشة التالف في نظام Danac",
+              "sources": {
+                "default": "/projects/danac/damaged-1440.webp"
+              }
+            },
+            {
+              "id": "orders",
+              "alt": "شاشة الطلبات في نظام Danac",
+              "sources": {
+                "default": "/projects/danac/orders-1440.webp"
+              }
+            },
+            {
+              "id": "delegates",
+              "alt": "شاشة المناديب في نظام Danac",
+              "sources": {
+                "default": "/projects/danac/delegates-1440.webp"
+              }
+            },
+            {
+              "id": "sales",
+              "alt": "شاشة المبيعات في نظام Danac",
+              "sources": {
+                "default": "/projects/danac/sales-1440.webp"
+              }
+            },
+            {
+              "id": "hr",
+              "alt": "شاشة الموارد البشرية في نظام Danac",
+              "sources": {
+                "default": "/projects/danac/hr-1440.webp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kbsh",
+          "category": "mobile",
+          "badge": "KBSH // SHOPPING-11",
+          "meta": "SHOPPING · SACRIFICIAL ORDERS",
+          "title": "تطبيق كبش للذبائح (Kbsh)",
+          "summary": "تطبيق كبش للذبائح في السعودية لطلب الذبائح واللحوم عالية الجودة.",
+          "metrics": [
+            {
+              "id": "kbsh-m0",
+              "label": "السوق",
+              "value": "Saudi Arabia",
+              "tone": "accent"
+            },
+            {
+              "id": "kbsh-m1",
+              "label": "التوزيع",
+              "value": "Google Play",
+              "tone": "ink"
+            },
+            {
+              "id": "kbsh-m2",
+              "label": "المجال",
+              "value": "Shopping",
+              "tone": "primary"
+            }
+          ],
+          "techLabel": "البنية التقنية:",
+          "technologies": [
+            {
+              "label": "Flutter"
+            },
+            {
+              "label": "Dart"
+            },
+            {
+              "label": "REST API",
+              "accent": true
+            }
+          ],
+          "cta": "اطلب مشروعاً مشابهاً",
+          "preview": {
+            "kind": "image",
+            "image": "/projects/kbsh/cover-960.webp",
+            "alt": "غلاف تطبيق كبش للذبائح",
+            "title": "Kbsh · Sacrificial Orders",
+            "tag": "SHOPPING · ANDROID"
+          },
+          "features": [
+            {
+              "id": "orders",
+              "title": "طلب الذبائح",
+              "summary": "تطبيق مخصّص لطلب الذبائح واللحوم عالية الجودة بما يتوافق مع الضوابط الشرعية."
+            },
+            {
+              "id": "market",
+              "title": "السوق السعودي",
+              "summary": "يخدم العملاء في المملكة العربية السعودية عبر Google Play."
+            }
+          ],
+          "links": [
+            {
+              "id": "play",
+              "kind": "google-play",
+              "label": "Kbsh على Google Play",
+              "href": "https://play.google.com/store/apps/details?id=com.kbshapp.android"
+            }
+          ],
+          "cover": {
+            "id": "cover",
+            "alt": "غلاف تطبيق كبش للذبائح",
+            "sources": {
+              "default": "/projects/kbsh/cover-960.webp"
+            }
+          }
         }
       ],
       "closing": {
@@ -892,7 +1877,14 @@
       "reviewLink": "مراجعة بقية الأعمال",
       "notFoundTitle": "هذا المشروع غير موجود",
       "notFoundSummary": "قد يكون الرابط قديمًا أو المعرّف غير صحيح. يمكنك تصفح بقية الأعمال من المعرض.",
-      "notFoundAction": "العودة إلى المعرض"
+      "notFoundAction": "العودة إلى المعرض",
+      "galleryTitle": "صور المشروع",
+      "linksTitle": "روابط المشروع",
+      "appsTitle": "تطبيقات المشروع",
+      "viewImage": "عرض الصورة",
+      "closeImage": "إغلاق الصورة",
+      "prevImage": "الصورة السابقة",
+      "nextImage": "الصورة التالية"
     },
     "team": {
       "eyebrow": "ENGINEERING FORCE & SPRINT PROTOCOLS // الفريق وخطوات العمل",

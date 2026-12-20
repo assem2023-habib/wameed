@@ -1,4 +1,5 @@
 /** عقود محتوى بورتفوليو ساما: لغة واحدة كاملة، بمعرّفات متطابقة بين النسختين. */
+import type { ProjectApp, ProjectImage, ProjectLink } from "../types";
 
 export type SamaLocale = "ar" | "en";
 
@@ -143,6 +144,10 @@ export interface SamaProject {
   description: string;
   hue: number;
   storeLink?: string;
+  cover?: ProjectImage;
+  gallery?: ProjectImage[];
+  apps?: ProjectApp[];
+  links?: ProjectLink[];
 }
 
 export interface SamaProjects {
@@ -189,6 +194,11 @@ export interface SamaModal {
   serviceTag: string;
   examples: string;
   defaultArt: string;
+  apps: string;
+  gallery: string;
+  viewImage: string;
+  prevImage: string;
+  nextImage: string;
 }
 
 export interface SamaContent {

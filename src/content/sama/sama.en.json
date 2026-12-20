@@ -7,12 +7,30 @@
     "brand": "Sama",
     "brandSub": "FLUTTER DEVELOPER",
     "items": [
-      { "id": "p1", "label": "Home" },
-      { "id": "p2", "label": "About" },
-      { "id": "p3", "label": "Skills" },
-      { "id": "p4", "label": "Services" },
-      { "id": "p5", "label": "Projects" },
-      { "id": "p6", "label": "Contact" }
+      {
+        "id": "p1",
+        "label": "Home"
+      },
+      {
+        "id": "p2",
+        "label": "About"
+      },
+      {
+        "id": "p3",
+        "label": "Skills"
+      },
+      {
+        "id": "p4",
+        "label": "Services"
+      },
+      {
+        "id": "p5",
+        "label": "Projects"
+      },
+      {
+        "id": "p6",
+        "label": "Contact"
+      }
     ],
     "cta": "Get in touch",
     "menu": "Menu",
@@ -37,13 +55,21 @@
       "page": "Slide",
       "of": "of"
     },
-    "language": { "label": "العربية", "short": "AR" }
+    "language": {
+      "label": "العربية",
+      "short": "AR"
+    }
   },
   "hero": {
     "eyebrow": "FLUTTER DEVELOPER · AS-SUWAYDA",
     "titleBefore": "I build mobile apps with real",
     "titleAfter": "",
-    "typewriterWords": ["intelligence", "speed", "precision", "clarity"],
+    "typewriterWords": [
+      "intelligence",
+      "speed",
+      "precision",
+      "clarity"
+    ],
     "role": "App Developer | Information Technology Engineer",
     "lead": "A Flutter developer with both freelance and in-house experience. I turn an idea into a responsive, dependable app, and add AI only where it genuinely serves the user.",
     "actions": {
@@ -52,9 +78,23 @@
       "cv": "Download my CV"
     },
     "stats": [
-      { "id": "freelance", "count": 4, "suffix": "+", "label": "years freelancing" },
-      { "id": "fatoorah", "count": 2.5, "decimals": 1, "label": "years at Fatoorah" },
-      { "id": "projects", "count": 10, "label": "projects delivered" }
+      {
+        "id": "freelance",
+        "count": 4,
+        "suffix": "+",
+        "label": "years freelancing"
+      },
+      {
+        "id": "fatoorah",
+        "count": 2.5,
+        "decimals": 1,
+        "label": "years at Fatoorah"
+      },
+      {
+        "id": "projects",
+        "count": 13,
+        "label": "projects delivered"
+      }
     ],
     "phone": {
       "title": "Smart Assistant",
@@ -77,7 +117,11 @@
         }
       ],
       "composer": "Write your message...",
-      "chips": ["Flutter", "Gemini · OpenAI", "Clean Architecture"]
+      "chips": [
+        "Flutter",
+        "Gemini · OpenAI",
+        "Clean Architecture"
+      ]
     },
     "scrollHint": "SCROLL"
   },
@@ -115,7 +159,13 @@
       "location": "As-Suwayda, Syria",
       "email": "Alshomarysama@gmail.com",
       "university": "University of Latakia · 2021–2025",
-      "badges": ["Flutter", "Dart", "BLoC", "GetX", "REST"]
+      "badges": [
+        "Flutter",
+        "Dart",
+        "BLoC",
+        "GetX",
+        "REST"
+      ]
     }
   },
   "skills": {
@@ -124,45 +174,91 @@
     "titleAccent": "and technologies",
     "note": "From programming languages to architectures and AI services: the tools I use to build fast apps that stay easy to maintain.",
     "stats": [
-      { "id": "fields", "count": 6, "label": "fields" },
-      { "id": "tools", "count": 31, "suffix": "+", "label": "tools & technologies" }
+      {
+        "id": "fields",
+        "count": 6,
+        "label": "fields"
+      },
+      {
+        "id": "tools",
+        "count": 31,
+        "suffix": "+",
+        "label": "tools & technologies"
+      }
     ],
     "groups": [
       {
         "id": "ai",
         "title": "AI & tooling",
         "titleAlt": "AI Integrations & Tools",
-        "items": ["OpenAI API", "Gemini API", "Google ML Kit", "Prompt Engineering", "GitHub Copilot", "ChatGPT"]
+        "items": [
+          "OpenAI API",
+          "Gemini API",
+          "Google ML Kit",
+          "Prompt Engineering",
+          "GitHub Copilot",
+          "ChatGPT"
+        ]
       },
       {
         "id": "programming",
         "title": "Programming",
         "titleAlt": "Languages & data",
-        "items": ["Dart", "C++", "Java", "MySQL"]
+        "items": [
+          "Dart",
+          "C++",
+          "Java",
+          "MySQL"
+        ]
       },
       {
         "id": "flutter",
         "title": "Flutter & state",
         "titleAlt": "State Management",
-        "items": ["Flutter", "BLoC", "GetX", "Provider"]
+        "items": [
+          "Flutter",
+          "BLoC",
+          "GetX",
+          "Provider"
+        ]
       },
       {
         "id": "architecture",
         "title": "Architecture",
         "titleAlt": "Patterns",
-        "items": ["MVC", "MVVM", "Clean Architecture"]
+        "items": [
+          "MVC",
+          "MVVM",
+          "Clean Architecture"
+        ]
       },
       {
         "id": "networking",
         "title": "Networking & data",
         "titleAlt": "Storage",
-        "items": ["Dio", "HTTP", "REST API", "Shared Preferences", "SQFLite", "Hive"]
+        "items": [
+          "Dio",
+          "HTTP",
+          "REST API",
+          "Shared Preferences",
+          "SQFLite",
+          "Hive"
+        ]
       },
       {
         "id": "ui",
         "title": "UI/UX & other",
         "titleAlt": "Delivery",
-        "items": ["Responsive UI", "Material Design", "JSON Serialization", "Error Handling", "Payments", "FCM & Notifications", "Git", "GitHub"]
+        "items": [
+          "Responsive UI",
+          "Material Design",
+          "JSON Serialization",
+          "Error Handling",
+          "Payments",
+          "FCM & Notifications",
+          "Git",
+          "GitHub"
+        ]
       }
     ]
   },
@@ -172,10 +268,26 @@
     "titleAccent": "I offer",
     "note": "I work directly with clients from idea to delivery. This is how the work moves:",
     "steps": [
-      { "id": "discover", "title": "Understand the requirements", "note": "We sit together and turn your idea into clear requirements." },
-      { "id": "advise", "title": "Technical recommendation", "note": "I propose the fit that matches what you actually need." },
-      { "id": "build", "title": "Build & deliver", "note": "The app is built and handed over within the agreed dates." },
-      { "id": "care", "title": "Refine & follow up", "note": "Fixes and steady improvements after delivery." }
+      {
+        "id": "discover",
+        "title": "Understand the requirements",
+        "note": "We sit together and turn your idea into clear requirements."
+      },
+      {
+        "id": "advise",
+        "title": "Technical recommendation",
+        "note": "I propose the fit that matches what you actually need."
+      },
+      {
+        "id": "build",
+        "title": "Build & deliver",
+        "note": "The app is built and handed over within the agreed dates."
+      },
+      {
+        "id": "care",
+        "title": "Refine & follow up",
+        "note": "Fixes and steady improvements after delivery."
+      }
     ],
     "items": [
       {
@@ -189,7 +301,15 @@
           "MVC, MVVM or Clean Architecture",
           "FCM notifications and payment gateways when needed"
         ],
-        "chips": ["Flutter", "Dart", "BLoC", "GetX", "Provider", "Dio", "REST API"],
+        "chips": [
+          "Flutter",
+          "Dart",
+          "BLoC",
+          "GetX",
+          "Provider",
+          "Dio",
+          "REST API"
+        ],
         "example": "Fatoorah POS · Zawada · Plug Cars"
       },
       {
@@ -202,7 +322,12 @@
           "Smart search that understands natural-language queries",
           "Prompt engineering for more accurate answers"
         ],
-        "chips": ["OpenAI API", "Gemini API", "Google ML Kit", "Prompt Engineering"],
+        "chips": [
+          "OpenAI API",
+          "Gemini API",
+          "Google ML Kit",
+          "Prompt Engineering"
+        ],
         "example": "AI Smart Assistant · smart search in Zawada"
       },
       {
@@ -215,7 +340,12 @@
           "Membership, course registration and staff administration",
           "Windows apps for businesses that run from one place"
         ],
-        "chips": ["Dashboard", "Windows", "MySQL", "REST API"],
+        "chips": [
+          "Dashboard",
+          "Windows",
+          "MySQL",
+          "REST API"
+        ],
         "example": "Private Commerce Dashboard · Danac · Al-Fayhaa Club"
       },
       {
@@ -228,7 +358,12 @@
           "Order and booking management",
           "Online payment support"
         ],
-        "chips": ["POS", "Payments", "Orders", "Dashboard"],
+        "chips": [
+          "POS",
+          "Payments",
+          "Orders",
+          "Dashboard"
+        ],
         "example": "Fatoorah POS · Kbsh · Private Commerce · Animal Slaughtering"
       },
       {
@@ -241,7 +376,12 @@
           "New features and improvements after delivery",
           "Error handling so the app never collapses in front of the user"
         ],
-        "chips": ["Debugging", "Error Handling", "Git", "GitHub"],
+        "chips": [
+          "Debugging",
+          "Error Handling",
+          "Git",
+          "GitHub"
+        ],
         "example": "Company and client apps after launch"
       },
       {
@@ -254,7 +394,11 @@
           "Clear trade-offs before any work starts",
           "Delivery within the agreed dates"
         ],
-        "chips": ["MVC", "MVVM", "Clean Architecture"],
+        "chips": [
+          "MVC",
+          "MVVM",
+          "Clean Architecture"
+        ],
         "example": "The “technical recommendation” step in how I work"
       }
     ]
@@ -265,8 +409,559 @@
     "titleAccent": "actually shipped",
     "items": [
       {
-        "id": "ai-assistant",
+        "id": "zawada",
         "indexLabel": "01",
+        "type": "MOBILE · DELIVERY",
+        "platform": "Mobile · Android",
+        "title": "Zawada App",
+        "summary": "Two apps for ordering and delivery: a customer app and a restaurant app for managing the menu and orders.",
+        "description": "A food platform made of two apps: a customer app to discover restaurants and stores, add items to the basket and track orders live, and a restaurant app to manage restaurant details, the menu, products and orders. AI-powered smart search helps users find items in natural language.",
+        "hue": 260,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.zawada.customer",
+        "cover": {
+          "id": "cover",
+          "alt": "Zawada ordering and delivery app cover",
+          "sources": {
+            "default": "/projects/zawada/cover-960.webp"
+          }
+        },
+        "apps": [
+          {
+            "id": "customer",
+            "audience": "customer",
+            "name": "Customer app",
+            "summary": "Discover restaurants and stores, add items to the basket and track your order live.",
+            "links": [
+              {
+                "id": "play",
+                "kind": "google-play",
+                "label": "Customer app on Google Play",
+                "href": "https://play.google.com/store/apps/details?id=com.zawada.customer"
+              }
+            ],
+            "gallery": [
+              {
+                "id": "customer-discover",
+                "alt": "Discover restaurants and meals in the customer app",
+                "sources": {
+                  "default": "/projects/zawada/customer-discover-1440.webp"
+                }
+              },
+              {
+                "id": "customer-login",
+                "alt": "Login screen in the customer app",
+                "sources": {
+                  "default": "/projects/zawada/customer-login-1440.webp"
+                }
+              },
+              {
+                "id": "customer-meals",
+                "alt": "Browse meals in the customer app",
+                "sources": {
+                  "default": "/projects/zawada/customer-meals-1440.webp"
+                }
+              },
+              {
+                "id": "customer-basket",
+                "alt": "Basket screen in the customer app",
+                "sources": {
+                  "default": "/projects/zawada/customer-basket-1440.webp"
+                }
+              }
+            ]
+          },
+          {
+            "id": "merchant",
+            "audience": "merchant",
+            "name": "Restaurant app",
+            "summary": "Manage restaurant details, the menu, products, offers and orders from one place.",
+            "links": [
+              {
+                "id": "play",
+                "kind": "google-play",
+                "label": "Restaurant app on Google Play",
+                "href": "https://play.google.com/store/apps/details?id=com.zawada.zawada"
+              }
+            ],
+            "gallery": [
+              {
+                "id": "merchant-products",
+                "alt": "Product management in the merchant app",
+                "sources": {
+                  "default": "/projects/zawada/merchant-products-1440.webp"
+                }
+              },
+              {
+                "id": "merchant-offers",
+                "alt": "Offers management in the merchant app",
+                "sources": {
+                  "default": "/projects/zawada/merchant-offers-1440.webp"
+                }
+              },
+              {
+                "id": "merchant-orders-new",
+                "alt": "New orders in the merchant app",
+                "sources": {
+                  "default": "/projects/zawada/merchant-orders-new-1440.webp"
+                }
+              },
+              {
+                "id": "merchant-orders-active",
+                "alt": "Orders in progress in the merchant app",
+                "sources": {
+                  "default": "/projects/zawada/merchant-orders-active-1440.webp"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-app",
+        "indexLabel": "02",
+        "type": "MOBILE · INVOICING",
+        "platform": "Mobile + tablet",
+        "where": "Saudi Arabia · Fatoorah",
+        "title": "Fatoorah App",
+        "summary": "A smart system for managing sales and purchase invoices and financial transactions on phone and tablet.",
+        "description": "Fatoorah App is a smart system for managing sales and purchase invoices and financial transactions through an easy interface that records transactions quickly and accurately. It supports multiple invoice types, stock tracking, customizable invoice templates and advanced reports for sales, purchases and financial performance.",
+        "hue": 175,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.app",
+        "cover": {
+          "id": "cover",
+          "alt": "Fatoorah App cover: invoicing system on phone and tablet",
+          "sources": {
+            "default": "/projects/fatoorah-app/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "clients",
+            "alt": "Clients screen in Fatoorah App with the client list",
+            "sources": {
+              "default": "/projects/fatoorah-app/clients-1440.webp"
+            }
+          },
+          {
+            "id": "invoices",
+            "alt": "Sales invoices screen in Fatoorah App",
+            "sources": {
+              "default": "/projects/fatoorah-app/invoices-1440.webp"
+            }
+          },
+          {
+            "id": "dashboard",
+            "alt": "Sales dashboard in Fatoorah App",
+            "sources": {
+              "default": "/projects/fatoorah-app/dashboard-1440.webp"
+            }
+          },
+          {
+            "id": "reports",
+            "alt": "Smart sales report in Fatoorah App",
+            "sources": {
+              "default": "/projects/fatoorah-app/reports-1440.webp"
+            }
+          },
+          {
+            "id": "all-in-one",
+            "alt": "All-in-one business dashboard in Fatoorah App",
+            "sources": {
+              "default": "/projects/fatoorah-app/all-in-one-1440.webp"
+            }
+          },
+          {
+            "id": "invoice-tablet",
+            "alt": "Sales invoice on tablet",
+            "sources": {
+              "default": "/projects/fatoorah-app/invoice-tablet-1440.webp"
+            }
+          },
+          {
+            "id": "quotes",
+            "alt": "Quotes list on tablet",
+            "sources": {
+              "default": "/projects/fatoorah-app/quotes-1440.webp"
+            }
+          },
+          {
+            "id": "purchases",
+            "alt": "Purchases dashboard on tablet",
+            "sources": {
+              "default": "/projects/fatoorah-app/purchases-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-pos",
+        "indexLabel": "03",
+        "type": "MOBILE · POS",
+        "platform": "Mobile + tablet",
+        "where": "Saudi Arabia · Fatoorah",
+        "title": "Fatoorah POS",
+        "summary": "A smart point-of-sale system for sales, stock and financial transactions in stores and restaurants.",
+        "description": "Fatoorah POS is a complete point-of-sale app for stores and restaurants: an easy interface for sales and accurate transaction records, stock tracking with low-quantity alerts, detailed sales, stock and financial reports, and flexible integration with payment systems. Built during Sama's work at Fatoorah in Saudi Arabia.",
+        "hue": 160,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app",
+        "cover": {
+          "id": "cover",
+          "alt": "Fatoorah POS cover",
+          "sources": {
+            "default": "/projects/fatoorah-pos/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "shift-report",
+            "alt": "Shift report in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/shift-report-1440.webp"
+            }
+          },
+          {
+            "id": "welcome",
+            "alt": "Welcome screen in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/welcome-1440.webp"
+            }
+          },
+          {
+            "id": "products",
+            "alt": "Products screen in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/products-1440.webp"
+            }
+          },
+          {
+            "id": "barcode",
+            "alt": "Barcode scanning in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/barcode-1440.webp"
+            }
+          },
+          {
+            "id": "account",
+            "alt": "Account and shift screen in Fatoorah POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/account-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shahrazad",
+        "indexLabel": "04",
+        "type": "MOBILE · E-COMMERCE",
+        "platform": "Mobile + admin dashboard",
+        "title": "Shahrazad App",
+        "summary": "A clothing store system with two apps: a customer shopping app and an admin dashboard for products, orders and customer carts.",
+        "description": "A clothing store project with two separate apps: a customer app for products, basket, orders and debts, and an admin dashboard for products, statistics, orders, address change requests and customer carts. The interfaces are designed for smooth mobile use with separate guest and customer flows.",
+        "hue": 55,
+        "cover": {
+          "id": "cover",
+          "alt": "Shahrazad cover: admin dashboard and customer app",
+          "sources": {
+            "default": "/projects/shahrazad/cover-960.webp"
+          }
+        },
+        "apps": [
+          {
+            "id": "admin",
+            "audience": "admin",
+            "name": "Admin dashboard",
+            "summary": "Track products, statistics, orders, address change requests and customer carts.",
+            "gallery": [
+              {
+                "id": "admin-dashboard",
+                "alt": "Shahrazad store dashboard",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-dashboard-1440.webp"
+                }
+              },
+              {
+                "id": "admin-statistics",
+                "alt": "Best-selling products statistics in the admin dashboard",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-statistics-1440.webp"
+                }
+              },
+              {
+                "id": "admin-products",
+                "alt": "Product management in the admin dashboard",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-products-1440.webp"
+                }
+              },
+              {
+                "id": "admin-orders",
+                "alt": "Order management in the admin dashboard",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-orders-1440.webp"
+                }
+              },
+              {
+                "id": "admin-address",
+                "alt": "Address change requests in the admin dashboard",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-address-1440.webp"
+                }
+              },
+              {
+                "id": "admin-carts",
+                "alt": "Customer carts in the admin dashboard",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-carts-1440.webp"
+                }
+              },
+              {
+                "id": "admin-cart",
+                "alt": "Customer cart details in the admin dashboard",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-cart-1440.webp"
+                }
+              }
+            ]
+          },
+          {
+            "id": "customer",
+            "audience": "customer",
+            "name": "Customer app",
+            "summary": "Browse products, manage the basket, and follow orders and debts.",
+            "gallery": [
+              {
+                "id": "customer-home",
+                "alt": "Home screen in the customer app",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-home-1440.webp"
+                }
+              },
+              {
+                "id": "customer-cart",
+                "alt": "Shopping cart in the customer app",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-cart-1440.webp"
+                }
+              },
+              {
+                "id": "customer-orders",
+                "alt": "Orders list in the customer app",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-orders-1440.webp"
+                }
+              },
+              {
+                "id": "customer-order-loading",
+                "alt": "Order details loading screen in the customer app",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-order-loading-1440.webp"
+                }
+              },
+              {
+                "id": "customer-order",
+                "alt": "Order details in the customer app",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-order-1440.webp"
+                }
+              },
+              {
+                "id": "customer-debts",
+                "alt": "Customer debts screen in the customer app",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-debts-1440.webp"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "danac",
+        "indexLabel": "05",
+        "type": "WINDOWS",
+        "platform": "Windows",
+        "title": "Danac Warehouse Management System",
+        "summary": "A full Windows system for stock, suppliers, customers, orders, sales and staff.",
+        "description": "A Windows warehouse management system: register staff, customers and suppliers; track stock, orders and damaged items; and manage delegates, sales and human resources from one interface.",
+        "hue": 290,
+        "cover": {
+          "id": "cover",
+          "alt": "Danac warehouse management home screen",
+          "sources": {
+            "default": "/projects/danac/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "inventory",
+            "alt": "Inventory screen in Danac",
+            "sources": {
+              "default": "/projects/danac/inventory-1440.webp"
+            }
+          },
+          {
+            "id": "suppliers",
+            "alt": "Suppliers screen in Danac",
+            "sources": {
+              "default": "/projects/danac/suppliers-1440.webp"
+            }
+          },
+          {
+            "id": "damaged",
+            "alt": "Damaged items screen in Danac",
+            "sources": {
+              "default": "/projects/danac/damaged-1440.webp"
+            }
+          },
+          {
+            "id": "orders",
+            "alt": "Orders screen in Danac",
+            "sources": {
+              "default": "/projects/danac/orders-1440.webp"
+            }
+          },
+          {
+            "id": "delegates",
+            "alt": "Delegates screen in Danac",
+            "sources": {
+              "default": "/projects/danac/delegates-1440.webp"
+            }
+          },
+          {
+            "id": "sales",
+            "alt": "Sales screen in Danac",
+            "sources": {
+              "default": "/projects/danac/sales-1440.webp"
+            }
+          },
+          {
+            "id": "hr",
+            "alt": "Human resources screen in Danac",
+            "sources": {
+              "default": "/projects/danac/hr-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "soluche",
+        "indexLabel": "06",
+        "type": "MOBILE · EDUCATION",
+        "platform": "Mobile + tablet",
+        "title": "Soluche Online",
+        "summary": "An education platform for courses, live sessions, quizzes and certificates.",
+        "description": "An education app on Google Play with courses across science, technology, languages and personal development, live sessions with teachers, regular quizzes, certificates of achievement and recommendations that match each learner's interests.",
+        "hue": 205,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.dcs.soluche",
+        "cover": {
+          "id": "cover",
+          "alt": "Soluche education app cover",
+          "sources": {
+            "default": "/projects/soluche/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "welcome",
+            "alt": "Welcome and login screen in Soluche",
+            "sources": {
+              "default": "/projects/soluche/welcome-1440.webp"
+            }
+          },
+          {
+            "id": "offers",
+            "alt": "Free offers screen in Soluche",
+            "sources": {
+              "default": "/projects/soluche/offers-1440.webp"
+            }
+          },
+          {
+            "id": "lessons",
+            "alt": "Teacher content and lessons in Soluche",
+            "sources": {
+              "default": "/projects/soluche/lessons-1440.webp"
+            }
+          },
+          {
+            "id": "quiz",
+            "alt": "Quiz screen in Soluche",
+            "sources": {
+              "default": "/projects/soluche/quiz-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-pay",
+        "indexLabel": "07",
+        "type": "PACKAGE · PAYMENTS",
+        "platform": "Flutter · Dart",
+        "where": "Saudi Arabia · Fatoorah",
+        "title": "Fatoorah Pay SDK",
+        "summary": "An open-source Flutter package for the Fatoorah Pay gateway: payment links, payment intents and transactions.",
+        "description": "A Dart and Flutter package published on pub.dev (version 1.0.0, MIT license) that connects Flutter apps to the Fatoorah Pay gateway. It creates payment links and payment intents, lists, refunds and voids transactions, receives webhooks, and provides type-safe models and ApiResult error handling.",
+        "hue": 285,
+        "cover": {
+          "id": "cover",
+          "alt": "fatoorah_pay payment gateway package cover",
+          "sources": {
+            "default": "/projects/fatoorah-pay/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "Payment flow diagram in fatoorah_pay",
+            "sources": {
+              "default": "/projects/fatoorah-pay/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "fatoorah_pay features",
+            "sources": {
+              "default": "/projects/fatoorah-pay/features-1440.webp"
+            }
+          },
+          {
+            "id": "code",
+            "alt": "Dart and Flutter usage example for fatoorah_pay",
+            "sources": {
+              "default": "/projects/fatoorah-pay/code-1440.webp"
+            }
+          }
+        ],
+        "links": [
+          {
+            "id": "pub",
+            "kind": "website",
+            "label": "Package on pub.dev",
+            "href": "https://pub.dev/packages/fatoorah_pay"
+          }
+        ]
+      },
+      {
+        "id": "kbsh",
+        "indexLabel": "08",
+        "type": "MOBILE · ORDERS",
+        "platform": "Mobile",
+        "where": "Saudi Arabia",
+        "title": "Kbsh App",
+        "summary": "An app for managing all Kbsh orders in Saudi Arabia.",
+        "description": "An app for managing all Kbsh orders in Saudi Arabia.",
+        "hue": 100,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.kbshapp.android",
+        "cover": {
+          "id": "cover",
+          "alt": "Kbsh slaughter app cover",
+          "sources": {
+            "default": "/projects/kbsh/cover-960.webp"
+          }
+        }
+      },
+      {
+        "id": "ai-assistant",
+        "indexLabel": "09",
         "type": "MOBILE · AI",
         "platform": "Mobile",
         "title": "AI Smart Assistant App",
@@ -275,43 +970,8 @@
         "hue": 200
       },
       {
-        "id": "zawada",
-        "indexLabel": "02",
-        "type": "MOBILE · AI",
-        "platform": "Mobile",
-        "title": "Zawada App",
-        "summary": "Two separate apps (customer/driver and restaurant/admin) with smart search.",
-        "description": "A mobile project with two separate apps: one for customers and drivers, one for the restaurant and administration. Smart AI search helps users find menu items through natural-language queries.",
-        "hue": 260,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.zawada.zawada"
-      },
-      {
-        "id": "fatoorah-pos",
-        "indexLabel": "03",
-        "type": "MOBILE · POS",
-        "platform": "Mobile",
-        "where": "Saudi Arabia · Fatoorah",
-        "title": "Fatoorah POS",
-        "summary": "A point-of-sale app for Fatoorah's sales operations.",
-        "description": "A point-of-sale (POS) app for managing Fatoorah's sales in Saudi Arabia, built during her time at the company.",
-        "hue": 160,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app"
-      },
-      {
-        "id": "kbsh",
-        "indexLabel": "04",
-        "type": "MOBILE · ORDERS",
-        "platform": "Mobile",
-        "where": "Saudi Arabia",
-        "title": "Kbsh App",
-        "summary": "An app for managing all Kbsh orders in Saudi Arabia.",
-        "description": "An app for managing all Kbsh orders in Saudi Arabia.",
-        "hue": 100,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.kbshapp.android"
-      },
-      {
         "id": "private-commerce",
-        "indexLabel": "05",
+        "indexLabel": "10",
         "type": "MOBILE · DASHBOARD",
         "platform": "Mobile + dashboard",
         "title": "Private Commerce App & Dashboard",
@@ -321,7 +981,7 @@
       },
       {
         "id": "plug-cars",
-        "indexLabel": "06",
+        "indexLabel": "11",
         "type": "MOBILE",
         "platform": "Mobile",
         "where": "Iraq · Al-Qabis",
@@ -333,7 +993,7 @@
       },
       {
         "id": "slaughter",
-        "indexLabel": "07",
+        "indexLabel": "12",
         "type": "APP · BOOKING",
         "platform": "App",
         "where": "Saudi Arabia",
@@ -343,28 +1003,8 @@
         "hue": 330
       },
       {
-        "id": "shahrazad",
-        "indexLabel": "08",
-        "type": "MOBILE",
-        "platform": "Mobile",
-        "title": "Shahrazad App",
-        "summary": "A secondary mobile app project.",
-        "description": "A secondary mobile app project (Shahrazad).",
-        "hue": 55
-      },
-      {
-        "id": "danac",
-        "indexLabel": "09",
-        "type": "WINDOWS",
-        "platform": "Windows",
-        "title": "Danac Warehouse Management System",
-        "summary": "A Windows app for registering staff and customers and managing stock.",
-        "description": "A Windows app for registering staff and customers and managing stock.",
-        "hue": 290
-      },
-      {
         "id": "fayhaa",
-        "indexLabel": "10",
+        "indexLabel": "13",
         "type": "WINDOWS",
         "platform": "Windows",
         "where": "Al-Fayhaa Sports Club",
@@ -420,7 +1060,12 @@
     "startProject": "Start your project",
     "serviceTag": "SERVICE",
     "examples": "Examples from my work:",
-    "defaultArt": "Default artwork"
+    "defaultArt": "Default artwork",
+    "apps": "Apps",
+    "gallery": "Screens",
+    "viewImage": "View image",
+    "prevImage": "Previous image",
+    "nextImage": "Next image"
   },
   "cvHref": "/team/sama/Sama_Alshoumary_CV.pdf",
   "email": "Alshomarysama@gmail.com"

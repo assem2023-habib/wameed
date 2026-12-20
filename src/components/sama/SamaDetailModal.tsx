@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import type { SamaContent } from "../../content/sama/sama.types";
 import { ProjectArt } from "./ProjectArt";
 import { SamaButton } from "./SamaButton";
+import { SamaProjectMedia } from "./SamaProjectMedia";
 
 export type SamaDetail =
   | { kind: "service"; id: string }
@@ -94,13 +95,6 @@ export function SamaDetailModal({
 
   if (!detail || (!service && !project)) return null;
 
-  const title = service ? service.title : project!.title;
-  const type = service
-    ? `${content.modal.serviceTag} · 0${serviceIndex + 1}`
-    : project!.type;
-  const description = service ? service.summary : project!.description;
-  const hue = service ? HUES[serviceIndex] ?? 200 : project!.hue;
-
   return (
     <div
       className={`s-modal${entered ? " open" : ""}`}
@@ -116,17 +110,16 @@ export function SamaDetailModal({
           ✕
         </button>
 
-        <div className="s-m-art">
-          <ProjectArt hue={hue} />
-          <span className="s-m-badge">{content.modal.defaultArt}</span>
-        </div>
-
-        <em>{type}</em>
-        <h3 id="sama-modal-title">{title}</h3>
-        <p>{description}</p>
-
         {service ? (
           <>
+            <div className="s-m-art">
+              <ProjectArt hue={HUES[serviceIndex] ?? 200} />
+              <span className="s-m-badge">{content.modal.defaultArt}</span>
+            </div>
+
+            <em>{`${content.modal.serviceTag} · 0${serviceIndex + 1}`}</em>
+            <h3 id="sama-modal-title">{service.title}</h3>
+            <p>{service.summary}</p>
             <ul className="s-m-list">
               {service.points.map((point, i) => (
                 <li key={point} style={{ transitionDelay: `${0.25 + i * 0.09}s` }}>
@@ -161,34 +154,7 @@ export function SamaDetailModal({
             />
           </>
         ) : (
-          <>
-            <dl>
-              <div>
-                <dt>{content.modal.platform}</dt>
-                <dd>{project!.platform}</dd>
-              </div>
-              {project!.where ? (
-                <div>
-                  <dt>{content.modal.where}</dt>
-                  <dd>{project!.where}</dd>
-                </div>
-              ) : null}
-            </dl>
-
-            {project!.storeLink ? (
-              <SamaButton
-                className="s-m-link"
-                label={content.modal.openStore}
-                href={project!.storeLink}
-                external
-                icon={
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M7 17 17 7M8 7h9v9" />
-                  </svg>
-                }
-              />
-            ) : null}
-          </>
+          <SamaProjectMedia project={project!} content={content} />
         )}
       </div>
     </div>

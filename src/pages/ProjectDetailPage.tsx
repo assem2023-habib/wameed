@@ -1,6 +1,7 @@
 import type { Project, SiteContent } from "../content/types";
 import { PageStack } from "../components/motion/PageStack";
 import { ProjectPreview } from "../components/projects/ProjectPreview";
+import { ProjectShowcase } from "../components/projects/ProjectShowcase";
 import { Icon } from "../components/ui/Icon";
 import { localizeUrl } from "../routes/locale";
 
@@ -79,7 +80,7 @@ export function ProjectDetailPage({
             data-reveal
             className="flex flex-col gap-3 rounded-xl bg-panel-deep p-4 lg:col-span-5"
           >
-            <ProjectPreview preview={project.preview} />
+            <ProjectPreview preview={project.preview} cover={project.cover} />
           </div>
         </div>
       </section>
@@ -119,6 +120,8 @@ export function ProjectDetailPage({
           </div>
         </section>
       ) : null}
+
+      <ProjectShowcase project={project} copy={copy} />
 
       <section className="border-t border-line/60 bg-panel-soft/40">
         <div className="mx-auto w-full max-w-7xl px-6 py-14 lg:py-16">

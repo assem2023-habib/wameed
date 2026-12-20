@@ -1,0 +1,216 @@
+/* صور المشاريع في بورتفوليو ساما: أغلفة البطاقات والنافذة، التبويبات، المعرض والعارض. */
+
+.sama-scope .s-pj-art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sama-scope .s-m-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sama-scope .s-m-links {
+  display: grid;
+  gap: 10px;
+  margin: 18px 26px 0;
+}
+
+.sama-scope .s-m-links .s-m-link {
+  margin: 0;
+  width: 100%;
+}
+
+.sama-scope .s-m-apps {
+  margin: 16px 26px 0;
+}
+
+.sama-scope .s-m-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sama-scope .s-m-tab {
+  padding: 7px 14px;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  font: 500 0.8rem var(--body);
+  cursor: pointer;
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s;
+}
+
+.sama-scope .s-m-tab:hover {
+  color: var(--text);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.sama-scope .s-m-tab[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+.sama-scope .s-m-app-summary {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.sama-scope .s-m-gallery {
+  margin: 18px 26px 0;
+}
+
+.sama-scope .s-m-gallery-label {
+  display: block;
+  margin-bottom: 8px;
+  font: 500 0.7rem var(--mono);
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.sama-scope .s-m-gal {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.sama-scope .s-m-shot {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.25s, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.sama-scope .s-m-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sama-scope .s-m-shot:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.sama-scope .s-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  background: color-mix(in srgb, var(--ink) 88%, transparent);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.sama-scope .s-lightbox figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: min(1060px, 92vw);
+}
+
+.sama-scope .s-lightbox img {
+  max-width: 100%;
+  max-height: 78vh;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.sama-scope .s-lightbox figcaption {
+  max-width: 72ch;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.sama-scope .s-lightbox-close,
+.sama-scope .s-lightbox-arrow {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--ink-2);
+  color: var(--text);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.sama-scope .s-lightbox-close {
+  top: 18px;
+  inset-inline-end: 18px;
+}
+
+.sama-scope .s-lightbox-arrow {
+  top: 50%;
+  translate: 0 -50%;
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
+.sama-scope .s-lightbox-arrow.prev {
+  inset-inline-start: 14px;
+}
+
+.sama-scope .s-lightbox-arrow.next {
+  inset-inline-end: 14px;
+}
+
+.sama-scope .s-lightbox-close:hover,
+.sama-scope .s-lightbox-arrow:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* سطح المكتب: مساحة لشريط ترقيم الصفحات أسفل شبكة المشاريع. */
+@media (min-width: 901px) {
+  .sama-scope #p5 .s-inner {
+    padding-block-end: clamp(64px, 8vh, 84px);
+  }
+}
+
+@media (max-width: 900px) {
+  .sama-scope .s-m-links,
+  .sama-scope .s-m-apps,
+  .sama-scope .s-m-gallery {
+    margin-inline: 20px;
+  }
+
+  .sama-scope .s-m-gal {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sama-scope .s-lightbox-arrow.prev {
+    inset-inline-start: 6px;
+  }
+
+  .sama-scope .s-lightbox-arrow.next {
+    inset-inline-end: 6px;
+  }
+}

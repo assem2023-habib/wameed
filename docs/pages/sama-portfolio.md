@@ -29,7 +29,7 @@
   1. الزر الثالث في القسم الأول (`p1`) من بورتفوليو ساما.
   2. زر `CV · PDF` في قسم التواصل (`p6`) من بورتفوليو ساما.
   3. بطاقة ساما في صفحة الفريق `/team/` ([MemberCard.tsx](../../src/components/team/MemberCard.tsx)) بجانب زر «عرض البورتفوليو» المتجه إلى `/sama/` (أو `/en/sama/`).
-- يُجهّز مجلد `public/team/sama/projects/` لاستقبال لقطات المشاريع لاحقًا بصيغة WebP ومقاس `800×480`.
+- **صور المشاريع (محدّث):** تُخزَّن صور المشاريع المشتركة بين وميض وساما في `public/projects/<dir>/` بمقاسات WebP: `480`/`960`/`1440`، ويولّدها `npm run media` من `scripts/prepare-project-media.mjs` مع تمويه بيانات العملاء. يستخدمها المعرض والبطاقات والنافذة عبر `projectImage.ts` و`SamaProjectMedia.tsx`. يبقى مجلد `public/team/sama/projects/` فارغًا للتوافق.
 
 ---
 
@@ -53,7 +53,8 @@ src/styles/sama/
 ├── sama-tokens.css              # متغيرات الألوان والخطوط تحت .sama-scope
 ├── sama-stack.css               # تخطيط التكدّس 100vh ونقاط الكسر العرضية والارتفاعية
 ├── sama-motion.css              # جميع @keyframes وprefers-reduced-motion
-└── sama-cursor.css              # أنماط مؤشر القطة وبصمات النقر وشعار Cat S
+├── sama-cursor.css              # أنماط مؤشر القطة وبصمات النقر وشعار Cat S
+└── sama-project-media.css       # أنماط وسائط المشروع داخل نافذة التفاصيل (RTL/LTR والثيمين)
 
 src/components/sama/
 ├── SamaNav.tsx                  # الترويسة الثابتة + نقاط التنقل + مبدّل اللغة والثيم
@@ -62,9 +63,10 @@ src/components/sama/
 ├── SamaAboutSection.tsx         # p2: الخط الزمني (3 محطات) + بطاقة التعريف
 ├── SamaSkillsSection.tsx        # p3: 6 بطاقات مهارات + 31 وسم تقنية
 ├── SamaServicesSection.tsx      # p4: 6 بطاقات خدمات تفتح النافذة
-├── SamaProjectsSection.tsx      # p5: شبكة الـ 10 مشاريع (5×2) تفتح النافذة
+├── SamaProjectsSection.tsx      # p5: شبكة الـ 13 مشروعًا (10 لكل صفحة على سطح المكتب) تفتح النافذة
 ├── SamaContactSection.tsx       # p6: نموذج التواصل + القنوات + CV · PDF + التعليم
 ├── SamaDetailModal.tsx          # نافذة التفاصيل الموحدة مع Focus Trap
+├── SamaProjectMedia.tsx         # ألسنة التطبيقات + معرض الصور + عارض مكبّر للمشروع في النافذة
 └── cursor/
     ├── SamaCatCursor.tsx        # عنصر القطة SVG + طبقة البصمات
     └── useCatCursor.ts          # محرك الفيزياء والحالات الدورية والخمول
@@ -87,7 +89,7 @@ src/pages/
 3. **`SamaAboutContent`**: `heading`, `summary`, `timeline[]` (`{ id, role, org, period, note }`), `profileCard` (`name`, `role`, `location`, `university`, `photo?`, `badges[]`).
 4. **`SamaSkillsContent`**: `heading`, `summary`, `groups[]` (`{ id, titleEn, titleAr, items[] }`) — 6 مجموعات تضم 31 مهارة بإزاحات `--d` من `0.00` إلى `1.20`.
 5. **`SamaServiceItem`**: `id`, `title`, `summary`, `deliverables[]`, `tags[]`, `examples`.
-6. **`SamaProjectItem`**: `id`, `indexLabel` (`"01"`–`"10"`), `type`, `platform`, `where`, `title`, `summary`, `description`, `hue` (`--h`), `storeLink?`, `image?`.
+6. **`SamaProjectItem`**: `id`, `indexLabel` (`"01"`–`"13"`), `type`, `platform`, `where`, `title`, `summary`, `description`, `hue` (`--h`), `storeLink?`, `image?`, وحقول الوسائط الاختيارية المشتركة مع `Project`: `cover?`, `gallery?`, `links?`, `apps?`.
 7. **`SamaContactContent`**: `heading`, `summary`, `email`, `linkedinUrl`, `cvLabel`, `cvHref`, `form` (`nameLabel`, `msgLabel`, `submitLabel`, `copyLabel`, `copiedLabel`, `errorRequired`), `education[]` (`{ id, degree, institution, period }`).
 
 ---
@@ -166,8 +168,9 @@ src/pages/
 
 ## 7. نافذة التفاصيل (`SamaDetailModal`) وإصلاحات الإتاحة
 
-- تخدم كلًا من بطاقات الخدمات الـ 6 (`p4`) وبطاقات المشاريع الـ 10 (`p5`).
+- تخدم كلًا من بطاقات الخدمات الـ 6 (`p4`) وبطاقات المشاريع الـ 13 (`p5`).
 - تُعلن بـ `role="dialog"` و`aria-modal="true"` و`aria-labelledby`.
+- **وسائط المشروع:** يعرض فرع المشروع في النافذة `SamaProjectMedia`: ألسنة `apps[]` عند تعدد التطبيقات، ومعرض `gallery[]` مع عارض مكبّر (سابق/تالي/Esc)، وروابط `links[]`. تُحمَّل الصور بـ `srcset` (480/960/1440) وتُخفى عند غياب المصدر المطابق للثيم.
 - **إصلاحات معتمدة من تقرير المراجعة:**
   - **حبس التركيز (Focus Trap):** تقييد التنقل بمفتاح `Tab` / `Shift+Tab` داخل العناصر القابلة للتركيز في النافذة فقط، وإرجاع التركيز عند الإغلاق (`Esc` أو النقر خارج البطاقة أو زر `✕`) إلى البطاقة التي فتحتها.
   - تتابع ظهور نقاط القائمة بتأخير `0.25 + i * 0.06s`.

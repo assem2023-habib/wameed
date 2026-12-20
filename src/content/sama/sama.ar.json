@@ -7,12 +7,30 @@
     "brand": "ساما",
     "brandSub": "FLUTTER DEVELOPER",
     "items": [
-      { "id": "p1", "label": "الرئيسية" },
-      { "id": "p2", "label": "من أنا" },
-      { "id": "p3", "label": "المهارات" },
-      { "id": "p4", "label": "الخدمات" },
-      { "id": "p5", "label": "المشاريع" },
-      { "id": "p6", "label": "التواصل" }
+      {
+        "id": "p1",
+        "label": "الرئيسية"
+      },
+      {
+        "id": "p2",
+        "label": "من أنا"
+      },
+      {
+        "id": "p3",
+        "label": "المهارات"
+      },
+      {
+        "id": "p4",
+        "label": "الخدمات"
+      },
+      {
+        "id": "p5",
+        "label": "المشاريع"
+      },
+      {
+        "id": "p6",
+        "label": "التواصل"
+      }
     ],
     "cta": "تواصل معي",
     "menu": "القائمة",
@@ -37,13 +55,21 @@
       "page": "الشريحة",
       "of": "من"
     },
-    "language": { "label": "English", "short": "EN" }
+    "language": {
+      "label": "English",
+      "short": "EN"
+    }
   },
   "hero": {
     "eyebrow": "FLUTTER DEVELOPER · AS-SUWAYDA",
     "titleBefore": "أبني تطبيقات جوال بـ",
     "titleAfter": "حقيقي",
-    "typewriterWords": ["ذكاء", "سرعة", "دقة", "وضوح"],
+    "typewriterWords": [
+      "ذكاء",
+      "سرعة",
+      "دقة",
+      "وضوح"
+    ],
     "role": "App Developer | Information Technology Engineer",
     "lead": "مطوّرة Flutter بخبرة تجمع العمل الحر والعمل داخل شركة، أحوّل فكرتك إلى تطبيق متجاوب وموثوق، وأدمج فيه الذكاء الاصطناعي حين يخدم المستخدم فعلًا.",
     "actions": {
@@ -52,9 +78,23 @@
       "cv": "تحميل السيرة الذاتية"
     },
     "stats": [
-      { "id": "freelance", "count": 4, "suffix": "+", "label": "سنوات عمل حر" },
-      { "id": "fatoorah", "count": 2.5, "decimals": 1, "label": "سنة في Fatoorah" },
-      { "id": "projects", "count": 10, "label": "مشاريع منفّذة" }
+      {
+        "id": "freelance",
+        "count": 4,
+        "suffix": "+",
+        "label": "سنوات عمل حر"
+      },
+      {
+        "id": "fatoorah",
+        "count": 2.5,
+        "decimals": 1,
+        "label": "سنة في Fatoorah"
+      },
+      {
+        "id": "projects",
+        "count": 13,
+        "label": "مشاريع منفّذة"
+      }
     ],
     "phone": {
       "title": "Smart Assistant",
@@ -77,7 +117,11 @@
         }
       ],
       "composer": "اكتب رسالتك...",
-      "chips": ["Flutter", "Gemini · OpenAI", "Clean Architecture"]
+      "chips": [
+        "Flutter",
+        "Gemini · OpenAI",
+        "Clean Architecture"
+      ]
     },
     "scrollHint": "SCROLL"
   },
@@ -115,7 +159,13 @@
       "location": "As-Suwayda, Syria",
       "email": "Alshomarysama@gmail.com",
       "university": "University of Latakia · 2021–2025",
-      "badges": ["Flutter", "Dart", "BLoC", "GetX", "REST"]
+      "badges": [
+        "Flutter",
+        "Dart",
+        "BLoC",
+        "GetX",
+        "REST"
+      ]
     }
   },
   "skills": {
@@ -124,45 +174,91 @@
     "titleAccent": "وتقنياتي",
     "note": "من لغات البرمجة إلى المعماريات وخدمات الذكاء الاصطناعي: الأدوات التي أبني بها تطبيقات سريعة وسهلة الصيانة.",
     "stats": [
-      { "id": "fields", "count": 6, "label": "مجالات" },
-      { "id": "tools", "count": 31, "suffix": "+", "label": "أداة وتقنية" }
+      {
+        "id": "fields",
+        "count": 6,
+        "label": "مجالات"
+      },
+      {
+        "id": "tools",
+        "count": 31,
+        "suffix": "+",
+        "label": "أداة وتقنية"
+      }
     ],
     "groups": [
       {
         "id": "ai",
         "title": "الذكاء الاصطناعي والأدوات",
         "titleAlt": "AI Integrations & Tools",
-        "items": ["OpenAI API", "Gemini API", "Google ML Kit", "Prompt Engineering", "GitHub Copilot", "ChatGPT"]
+        "items": [
+          "OpenAI API",
+          "Gemini API",
+          "Google ML Kit",
+          "Prompt Engineering",
+          "GitHub Copilot",
+          "ChatGPT"
+        ]
       },
       {
         "id": "programming",
         "title": "البرمجة",
         "titleAlt": "Programming",
-        "items": ["Dart", "C++", "Java", "MySQL"]
+        "items": [
+          "Dart",
+          "C++",
+          "Java",
+          "MySQL"
+        ]
       },
       {
         "id": "flutter",
         "title": "Flutter وإدارة الحالة",
         "titleAlt": "State Management",
-        "items": ["Flutter", "BLoC", "GetX", "Provider"]
+        "items": [
+          "Flutter",
+          "BLoC",
+          "GetX",
+          "Provider"
+        ]
       },
       {
         "id": "architecture",
         "title": "المعمارية",
         "titleAlt": "Architecture",
-        "items": ["MVC", "MVVM", "Clean Architecture"]
+        "items": [
+          "MVC",
+          "MVVM",
+          "Clean Architecture"
+        ]
       },
       {
         "id": "networking",
         "title": "الشبكات والبيانات",
         "titleAlt": "Networking & Data",
-        "items": ["Dio", "HTTP", "REST API", "Shared Preferences", "SQFLite", "Hive"]
+        "items": [
+          "Dio",
+          "HTTP",
+          "REST API",
+          "Shared Preferences",
+          "SQFLite",
+          "Hive"
+        ]
       },
       {
         "id": "ui",
         "title": "الواجهات وأخرى",
         "titleAlt": "UI/UX & Other",
-        "items": ["Responsive UI", "Material Design", "JSON Serialization", "Error Handling", "Payments", "FCM & Notifications", "Git", "GitHub"]
+        "items": [
+          "Responsive UI",
+          "Material Design",
+          "JSON Serialization",
+          "Error Handling",
+          "Payments",
+          "FCM & Notifications",
+          "Git",
+          "GitHub"
+        ]
       }
     ]
   },
@@ -172,10 +268,26 @@
     "titleAccent": "أقدّم لك",
     "note": "أعمل مباشرة مع العملاء من الفكرة حتى التسليم، وهذه طريقة العمل:",
     "steps": [
-      { "id": "discover", "title": "فهم المتطلبات", "note": "نجلس معًا لنحوّل فكرتك إلى متطلبات واضحة." },
-      { "id": "advise", "title": "توصية تقنية", "note": "أقترح الحل الأنسب بناءً على احتياجك." },
-      { "id": "build", "title": "التطوير والتسليم", "note": "بناء التطبيق وتسليمه ضمن المواعيد المتفق عليها." },
-      { "id": "care", "title": "التحسين والمتابعة", "note": "إصلاح وتطوير مستمر بعد التسليم." }
+      {
+        "id": "discover",
+        "title": "فهم المتطلبات",
+        "note": "نجلس معًا لنحوّل فكرتك إلى متطلبات واضحة."
+      },
+      {
+        "id": "advise",
+        "title": "توصية تقنية",
+        "note": "أقترح الحل الأنسب بناءً على احتياجك."
+      },
+      {
+        "id": "build",
+        "title": "التطوير والتسليم",
+        "note": "بناء التطبيق وتسليمه ضمن المواعيد المتفق عليها."
+      },
+      {
+        "id": "care",
+        "title": "التحسين والمتابعة",
+        "note": "إصلاح وتطوير مستمر بعد التسليم."
+      }
     ],
     "items": [
       {
@@ -189,7 +301,15 @@
           "معمارية MVC أو MVVM أو Clean Architecture",
           "إشعارات FCM وبوابات الدفع عند الحاجة"
         ],
-        "chips": ["Flutter", "Dart", "BLoC", "GetX", "Provider", "Dio", "REST API"],
+        "chips": [
+          "Flutter",
+          "Dart",
+          "BLoC",
+          "GetX",
+          "Provider",
+          "Dio",
+          "REST API"
+        ],
         "example": "Fatoorah POS · Zawada · Plug Cars"
       },
       {
@@ -202,7 +322,12 @@
           "بحث ذكي يفهم الاستعلامات بلغة طبيعية",
           "صياغة الأوامر (Prompt Engineering) للحصول على إجابات أدق"
         ],
-        "chips": ["OpenAI API", "Gemini API", "Google ML Kit", "Prompt Engineering"],
+        "chips": [
+          "OpenAI API",
+          "Gemini API",
+          "Google ML Kit",
+          "Prompt Engineering"
+        ],
         "example": "AI Smart Assistant · البحث الذكي في Zawada"
       },
       {
@@ -215,7 +340,12 @@
           "إدارة العضويات وتسجيل الدورات وشؤون العاملين",
           "تطبيقات ويندوز لحاجات الأنشطة التي تعمل من مكان واحد"
         ],
-        "chips": ["Dashboard", "Windows", "MySQL", "REST API"],
+        "chips": [
+          "Dashboard",
+          "Windows",
+          "MySQL",
+          "REST API"
+        ],
         "example": "Private Commerce Dashboard · Danac · نادي الفيحاء"
       },
       {
@@ -228,7 +358,12 @@
           "إدارة الطلبات والحجوزات",
           "دعم الدفع الإلكتروني"
         ],
-        "chips": ["POS", "Payments", "Orders", "Dashboard"],
+        "chips": [
+          "POS",
+          "Payments",
+          "Orders",
+          "Dashboard"
+        ],
         "example": "Fatoorah POS · Kbsh · Private Commerce · Animal Slaughtering"
       },
       {
@@ -241,7 +376,12 @@
           "تحسينات وميزات جديدة بعد التسليم",
           "معالجة الأخطاء بحيث لا ينهار التطبيق أمام المستخدم"
         ],
-        "chips": ["Debugging", "Error Handling", "Git", "GitHub"],
+        "chips": [
+          "Debugging",
+          "Error Handling",
+          "Git",
+          "GitHub"
+        ],
         "example": "تطبيقات الشركة والعملاء بعد إطلاقها"
       },
       {
@@ -254,7 +394,11 @@
           "توضيح الخيارات وما يترتب عليها قبل البدء",
           "التسليم ضمن المواعيد المتفق عليها"
         ],
-        "chips": ["MVC", "MVVM", "Clean Architecture"],
+        "chips": [
+          "MVC",
+          "MVVM",
+          "Clean Architecture"
+        ],
         "example": "خطوة «توصية تقنية» في طريقة العمل"
       }
     ]
@@ -265,8 +409,559 @@
     "titleAccent": "نُفّذت فعليًا",
     "items": [
       {
-        "id": "ai-assistant",
+        "id": "zawada",
         "indexLabel": "01",
+        "type": "MOBILE · DELIVERY",
+        "platform": "جوال · Android",
+        "title": "Zawada App",
+        "summary": "تطبيقان للطلب والتوصيل: تطبيق للعملاء وتطبيق للمطاعم لإدارة القائمة والطلبات.",
+        "description": "منظومة طعام من تطبيقين: تطبيق العملاء لاستكشاف المطاعم والمتاجر، وإضافة الأصناف إلى السلة، وتتبّع الطلب لحظيًا، وتطبيق المطعم لإدارة المعلومات والقائمة والمنتجات والطلبات. دُمج في المشروع بحث ذكي بالذكاء الاصطناعي يساعد المستخدم على إيجاد الأصناف بلغة طبيعية.",
+        "hue": 260,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.zawada.customer",
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف تطبيق Zawada للطلب والتوصيل",
+          "sources": {
+            "default": "/projects/zawada/cover-960.webp"
+          }
+        },
+        "apps": [
+          {
+            "id": "customer",
+            "audience": "customer",
+            "name": "تطبيق العملاء",
+            "summary": "تصفّح المطاعم والمتاجر، أضف الأصناف إلى السلة، وتتبّع الطلب لحظيًا.",
+            "links": [
+              {
+                "id": "play",
+                "kind": "google-play",
+                "label": "تطبيق العملاء على Google Play",
+                "href": "https://play.google.com/store/apps/details?id=com.zawada.customer"
+              }
+            ],
+            "gallery": [
+              {
+                "id": "customer-discover",
+                "alt": "شاشة استكشاف المطاعم والأصناف في تطبيق العملاء",
+                "sources": {
+                  "default": "/projects/zawada/customer-discover-1440.webp"
+                }
+              },
+              {
+                "id": "customer-login",
+                "alt": "شاشة تسجيل الدخول في تطبيق العملاء",
+                "sources": {
+                  "default": "/projects/zawada/customer-login-1440.webp"
+                }
+              },
+              {
+                "id": "customer-meals",
+                "alt": "تصفح الوجبات في تطبيق العملاء",
+                "sources": {
+                  "default": "/projects/zawada/customer-meals-1440.webp"
+                }
+              },
+              {
+                "id": "customer-basket",
+                "alt": "سلة الطلبات في تطبيق العملاء",
+                "sources": {
+                  "default": "/projects/zawada/customer-basket-1440.webp"
+                }
+              }
+            ]
+          },
+          {
+            "id": "merchant",
+            "audience": "merchant",
+            "name": "تطبيق المطعم",
+            "summary": "إدارة معلومات المطعم والقائمة والمنتجات والعروض والطلبات من مكان واحد.",
+            "links": [
+              {
+                "id": "play",
+                "kind": "google-play",
+                "label": "تطبيق المطعم على Google Play",
+                "href": "https://play.google.com/store/apps/details?id=com.zawada.zawada"
+              }
+            ],
+            "gallery": [
+              {
+                "id": "merchant-products",
+                "alt": "إدارة المنتجات في تطبيق المطعم",
+                "sources": {
+                  "default": "/projects/zawada/merchant-products-1440.webp"
+                }
+              },
+              {
+                "id": "merchant-offers",
+                "alt": "إدارة العروض في تطبيق المطعم",
+                "sources": {
+                  "default": "/projects/zawada/merchant-offers-1440.webp"
+                }
+              },
+              {
+                "id": "merchant-orders-new",
+                "alt": "الطلبات الجديدة في تطبيق المطعم",
+                "sources": {
+                  "default": "/projects/zawada/merchant-orders-new-1440.webp"
+                }
+              },
+              {
+                "id": "merchant-orders-active",
+                "alt": "الطلبات قيد التنفيذ في تطبيق المطعم",
+                "sources": {
+                  "default": "/projects/zawada/merchant-orders-active-1440.webp"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-app",
+        "indexLabel": "02",
+        "type": "MOBILE · INVOICING",
+        "platform": "جوال + جهاز لوحي",
+        "where": "السعودية · شركة Fatoorah",
+        "title": "Fatoorah App",
+        "summary": "نظام ذكي لإدارة فواتير المبيعات والمشتريات والمعاملات المالية على الهاتف والجهاز اللوحي.",
+        "description": "تطبيق فاتورة نظام ذكي لإدارة الفواتير والمشتريات والمعاملات المالية، بواجهة سهلة الاستخدام لتسجيل المعاملات بدقة وسرعة. يدعم إنشاء أنواع متعددة من الفواتير، وتتبّع المخزون، وقوالب الفواتير القابلة للتخصيص، والتقارير المتقدمة لتحليل المبيعات والمشتريات والأداء المالي.",
+        "hue": 175,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.app",
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف تطبيق فاتورة: نظام إدارة الفواتير على الهاتف والجهاز اللوحي",
+          "sources": {
+            "default": "/projects/fatoorah-app/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "clients",
+            "alt": "شاشة العملاء في تطبيق فاتورة مع قائمة العملاء",
+            "sources": {
+              "default": "/projects/fatoorah-app/clients-1440.webp"
+            }
+          },
+          {
+            "id": "invoices",
+            "alt": "شاشة فواتير المبيعات في تطبيق فاتورة",
+            "sources": {
+              "default": "/projects/fatoorah-app/invoices-1440.webp"
+            }
+          },
+          {
+            "id": "dashboard",
+            "alt": "لوحة مؤشرات المبيعات في تطبيق فاتورة",
+            "sources": {
+              "default": "/projects/fatoorah-app/dashboard-1440.webp"
+            }
+          },
+          {
+            "id": "reports",
+            "alt": "التقرير الذكي للمبيعات في تطبيق فاتورة",
+            "sources": {
+              "default": "/projects/fatoorah-app/reports-1440.webp"
+            }
+          },
+          {
+            "id": "all-in-one",
+            "alt": "الشاشة الشاملة لمؤشرات النشاط في تطبيق فاتورة",
+            "sources": {
+              "default": "/projects/fatoorah-app/all-in-one-1440.webp"
+            }
+          },
+          {
+            "id": "invoice-tablet",
+            "alt": "فاتورة مبيعات على الجهاز اللوحي",
+            "sources": {
+              "default": "/projects/fatoorah-app/invoice-tablet-1440.webp"
+            }
+          },
+          {
+            "id": "quotes",
+            "alt": "قائمة عروض الأسعار على الجهاز اللوحي",
+            "sources": {
+              "default": "/projects/fatoorah-app/quotes-1440.webp"
+            }
+          },
+          {
+            "id": "purchases",
+            "alt": "مؤشرات المشتريات على الجهاز اللوحي",
+            "sources": {
+              "default": "/projects/fatoorah-app/purchases-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-pos",
+        "indexLabel": "03",
+        "type": "MOBILE · POS",
+        "platform": "جوال + جهاز لوحي",
+        "where": "السعودية · شركة Fatoorah",
+        "title": "Fatoorah POS",
+        "summary": "نظام نقاط بيع ذكي لإدارة المبيعات والمخزون والمعاملات المالية في المتاجر والمطاعم.",
+        "description": "نظام فاتورة POS تطبيق متكامل لإدارة نقاط البيع في المتاجر والمطاعم: واجهة سهلة لإدارة عمليات البيع وتسجيل المعاملات بدقة، وتتبّع المخزون مع التنبيه عند انخفاض الكميات، وتقارير مفصلة للمبيعات والمخزون والأداء المالي، وتكامل مرن مع أنظمة الدفع. من أعمال ساما خلال عملها في شركة Fatoorah في السعودية.",
+        "hue": 160,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app",
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف نظام فاتورة POS",
+          "sources": {
+            "default": "/projects/fatoorah-pos/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "shift-report",
+            "alt": "تقرير الوردية في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/shift-report-1440.webp"
+            }
+          },
+          {
+            "id": "welcome",
+            "alt": "شاشة الترحيب في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/welcome-1440.webp"
+            }
+          },
+          {
+            "id": "products",
+            "alt": "شاشة المنتجات في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/products-1440.webp"
+            }
+          },
+          {
+            "id": "barcode",
+            "alt": "مسح الباركود في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/barcode-1440.webp"
+            }
+          },
+          {
+            "id": "account",
+            "alt": "شاشة الحساب والوردية في نظام فاتورة POS",
+            "sources": {
+              "default": "/projects/fatoorah-pos/account-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shahrazad",
+        "indexLabel": "04",
+        "type": "MOBILE · E-COMMERCE",
+        "platform": "جوال + لوحة إدارة",
+        "title": "Shahrazad App",
+        "summary": "نظام متجر ملابس بتطبيقين: واجهة تسوّق للعملاء، ولوحة إدارة للمنتجات والطلبات وسلات العملاء.",
+        "description": "مشروع متجر ملابس يضم تطبيقين مستقلين: تطبيق العميل لتصفح المنتجات والسلة والطلبات والديون، ولوحة إدارة لمتابعة المنتجات والإحصائيات والطلبات وطلبات تغيير العنوان وسلات العملاء. صُممت الواجهات لتعمل بسلاسة على الهاتف مع فصل مسارات الزوار والعملاء.",
+        "hue": 55,
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف نظام شهرزاد: لوحة الإدارة وتطبيق العميل",
+          "sources": {
+            "default": "/projects/shahrazad/cover-960.webp"
+          }
+        },
+        "apps": [
+          {
+            "id": "admin",
+            "audience": "admin",
+            "name": "لوحة الإدارة",
+            "summary": "متابعة المنتجات والإحصائيات والطلبات وطلبات تغيير العنوان وسلات العملاء.",
+            "gallery": [
+              {
+                "id": "admin-dashboard",
+                "alt": "لوحة التحكم في إدارة متجر شهرزاد",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-dashboard-1440.webp"
+                }
+              },
+              {
+                "id": "admin-statistics",
+                "alt": "إحصائيات المنتجات الأكثر مبيعًا في لوحة الإدارة",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-statistics-1440.webp"
+                }
+              },
+              {
+                "id": "admin-products",
+                "alt": "إدارة المنتجات في لوحة الإدارة",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-products-1440.webp"
+                }
+              },
+              {
+                "id": "admin-orders",
+                "alt": "إدارة الطلبات في لوحة الإدارة",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-orders-1440.webp"
+                }
+              },
+              {
+                "id": "admin-address",
+                "alt": "طلبات تغيير العنوان في لوحة الإدارة",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-address-1440.webp"
+                }
+              },
+              {
+                "id": "admin-carts",
+                "alt": "سلات العملاء في لوحة الإدارة",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-carts-1440.webp"
+                }
+              },
+              {
+                "id": "admin-cart",
+                "alt": "تفاصيل سلة العميل في لوحة الإدارة",
+                "sources": {
+                  "default": "/projects/shahrazad/admin-cart-1440.webp"
+                }
+              }
+            ]
+          },
+          {
+            "id": "customer",
+            "audience": "customer",
+            "name": "تطبيق العميل",
+            "summary": "تصفّح المنتجات، إدارة السلة، ومتابعة الطلبات والديون.",
+            "gallery": [
+              {
+                "id": "customer-home",
+                "alt": "الصفحة الرئيسية في تطبيق العميل",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-home-1440.webp"
+                }
+              },
+              {
+                "id": "customer-cart",
+                "alt": "سلة المشتريات في تطبيق العميل",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-cart-1440.webp"
+                }
+              },
+              {
+                "id": "customer-orders",
+                "alt": "قائمة الطلبات في تطبيق العميل",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-orders-1440.webp"
+                }
+              },
+              {
+                "id": "customer-order-loading",
+                "alt": "شاشة تحميل تفاصيل الطلب في تطبيق العميل",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-order-loading-1440.webp"
+                }
+              },
+              {
+                "id": "customer-order",
+                "alt": "تفاصيل الطلب في تطبيق العميل",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-order-1440.webp"
+                }
+              },
+              {
+                "id": "customer-debts",
+                "alt": "شاشة الديون في تطبيق العميل",
+                "sources": {
+                  "default": "/projects/shahrazad/customer-debts-1440.webp"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "danac",
+        "indexLabel": "05",
+        "type": "WINDOWS",
+        "platform": "ويندوز",
+        "title": "Danac Warehouse Management System",
+        "summary": "نظام ويندوز متكامل لإدارة المخزون والموردين والعملاء والطلبات والمبيعات والموظفين.",
+        "description": "نظام ويندوز لإدارة المستودعات: تسجيل الموظفين والعملاء والموردين، ومتابعة المخزون والطلبات والتالف، وإدارة المناديب والمبيعات وشؤون الموارد البشرية من واجهة واحدة.",
+        "hue": 290,
+        "cover": {
+          "id": "cover",
+          "alt": "الشاشة الرئيسية لنظام Danac لإدارة المخازن",
+          "sources": {
+            "default": "/projects/danac/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "inventory",
+            "alt": "شاشة المخزون في نظام Danac",
+            "sources": {
+              "default": "/projects/danac/inventory-1440.webp"
+            }
+          },
+          {
+            "id": "suppliers",
+            "alt": "شاشة الموردين في نظام Danac",
+            "sources": {
+              "default": "/projects/danac/suppliers-1440.webp"
+            }
+          },
+          {
+            "id": "damaged",
+            "alt": "شاشة التالف في نظام Danac",
+            "sources": {
+              "default": "/projects/danac/damaged-1440.webp"
+            }
+          },
+          {
+            "id": "orders",
+            "alt": "شاشة الطلبات في نظام Danac",
+            "sources": {
+              "default": "/projects/danac/orders-1440.webp"
+            }
+          },
+          {
+            "id": "delegates",
+            "alt": "شاشة المناديب في نظام Danac",
+            "sources": {
+              "default": "/projects/danac/delegates-1440.webp"
+            }
+          },
+          {
+            "id": "sales",
+            "alt": "شاشة المبيعات في نظام Danac",
+            "sources": {
+              "default": "/projects/danac/sales-1440.webp"
+            }
+          },
+          {
+            "id": "hr",
+            "alt": "شاشة الموارد البشرية في نظام Danac",
+            "sources": {
+              "default": "/projects/danac/hr-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "soluche",
+        "indexLabel": "06",
+        "type": "MOBILE · EDUCATION",
+        "platform": "جوال + جهاز لوحي",
+        "title": "Soluche Online",
+        "summary": "منصة تعليمية للدورات والجلسات المباشرة والاختبارات والشهادات.",
+        "description": "تطبيق تعليمي على Google Play يقدّم دورات في مجالات متنوعة مثل العلوم والتقنية واللغات والتطوير الذاتي، مع جلسات مباشرة مع المعلمين، واختبارات دورية، وشهادات إنجاز، وتوصيات تناسب اهتمامات المتعلم.",
+        "hue": 205,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.dcs.soluche",
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف تطبيق Soluche التعليمي",
+          "sources": {
+            "default": "/projects/soluche/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "welcome",
+            "alt": "شاشة الترحيب وتسجيل الدخول في Soluche",
+            "sources": {
+              "default": "/projects/soluche/welcome-1440.webp"
+            }
+          },
+          {
+            "id": "offers",
+            "alt": "شاشة العروض المجانية في Soluche",
+            "sources": {
+              "default": "/projects/soluche/offers-1440.webp"
+            }
+          },
+          {
+            "id": "lessons",
+            "alt": "محتوى المعلم والدروس في Soluche",
+            "sources": {
+              "default": "/projects/soluche/lessons-1440.webp"
+            }
+          },
+          {
+            "id": "quiz",
+            "alt": "شاشة الاختبار في Soluche",
+            "sources": {
+              "default": "/projects/soluche/quiz-1440.webp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatoorah-pay",
+        "indexLabel": "07",
+        "type": "PACKAGE · PAYMENTS",
+        "platform": "Flutter · Dart",
+        "where": "السعودية · Fatoorah",
+        "title": "Fatoorah Pay SDK",
+        "summary": "حزمة Flutter مفتوحة المصدر لبوابة الدفع Fatoorah Pay: روابط الدفع، ونوايا الدفع، وإدارة المعاملات.",
+        "description": "حزمة Dart وFlutter منشورة على pub.dev (الإصدار 1.0.0، رخصة MIT) لربط تطبيقات Flutter ببوابة Fatoorah Pay. تتيح إنشاء روابط الدفع ونوايا الدفع، ومتابعة المعاملات واسترجاعها وإلغائها، واستقبال إشعارات Webhooks، مع نماذج آمنة الأنواع ومعالجة أخطاء بنمط ApiResult.",
+        "hue": 285,
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف حزمة fatoorah_pay لبوابة الدفع",
+          "sources": {
+            "default": "/projects/fatoorah-pay/cover-960.webp"
+          }
+        },
+        "gallery": [
+          {
+            "id": "flow",
+            "alt": "مخطط تدفق الدفع في fatoorah_pay",
+            "sources": {
+              "default": "/projects/fatoorah-pay/flow-1440.webp"
+            }
+          },
+          {
+            "id": "features",
+            "alt": "ميزات حزمة fatoorah_pay",
+            "sources": {
+              "default": "/projects/fatoorah-pay/features-1440.webp"
+            }
+          },
+          {
+            "id": "code",
+            "alt": "مثال على استخدام fatoorah_pay في Dart وFlutter",
+            "sources": {
+              "default": "/projects/fatoorah-pay/code-1440.webp"
+            }
+          }
+        ],
+        "links": [
+          {
+            "id": "pub",
+            "kind": "website",
+            "label": "الحزمة على pub.dev",
+            "href": "https://pub.dev/packages/fatoorah_pay"
+          }
+        ]
+      },
+      {
+        "id": "kbsh",
+        "indexLabel": "08",
+        "type": "MOBILE · ORDERS",
+        "platform": "جوال",
+        "where": "السعودية",
+        "title": "Kbsh App",
+        "summary": "تطبيق لإدارة جميع طلبات Kbsh في السعودية.",
+        "description": "تطبيق لإدارة جميع طلبات Kbsh في السعودية.",
+        "hue": 100,
+        "storeLink": "https://play.google.com/store/apps/details?id=com.kbshapp.android",
+        "cover": {
+          "id": "cover",
+          "alt": "غلاف تطبيق كبش للذبائح",
+          "sources": {
+            "default": "/projects/kbsh/cover-960.webp"
+          }
+        }
+      },
+      {
+        "id": "ai-assistant",
+        "indexLabel": "09",
         "type": "MOBILE · AI",
         "platform": "جوال",
         "title": "AI Smart Assistant App",
@@ -275,43 +970,8 @@
         "hue": 200
       },
       {
-        "id": "zawada",
-        "indexLabel": "02",
-        "type": "MOBILE · AI",
-        "platform": "جوال",
-        "title": "Zawada App",
-        "summary": "تطبيقان منفصلان (زبون/سائق ومطعم/إدارة) مع بحث ذكي.",
-        "description": "مشروع تطبيقات جوال يضم تطبيقين منفصلين: تطبيق للزبون والسائق، وتطبيق للمطعم والإدارة. دُمج فيه بحث ذكي بالذكاء الاصطناعي يساعد المستخدمين على إيجاد أصناف القائمة عبر استعلامات بلغة طبيعية.",
-        "hue": 260,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.zawada.zawada"
-      },
-      {
-        "id": "fatoorah-pos",
-        "indexLabel": "03",
-        "type": "MOBILE · POS",
-        "platform": "جوال",
-        "where": "السعودية · شركة Fatoorah",
-        "title": "Fatoorah POS",
-        "summary": "تطبيق نقاط بيع لإدارة عمليات البيع لشركة Fatoorah.",
-        "description": "تطبيق نقاط بيع (POS) لإدارة عمليات البيع لشركة Fatoorah في السعودية، وهو من الأعمال التي نُفّذت خلال العمل في الشركة.",
-        "hue": 160,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.fatoorah.pos_app"
-      },
-      {
-        "id": "kbsh",
-        "indexLabel": "04",
-        "type": "MOBILE · ORDERS",
-        "platform": "جوال",
-        "where": "السعودية",
-        "title": "Kbsh App",
-        "summary": "تطبيق لإدارة جميع طلبات Kbsh في السعودية.",
-        "description": "تطبيق لإدارة جميع طلبات Kbsh في السعودية.",
-        "hue": 100,
-        "storeLink": "https://play.google.com/store/apps/details?id=com.kbshapp.android"
-      },
-      {
         "id": "private-commerce",
-        "indexLabel": "05",
+        "indexLabel": "10",
         "type": "MOBILE · DASHBOARD",
         "platform": "جوال + لوحة تحكم",
         "title": "Private Commerce App & Dashboard",
@@ -321,7 +981,7 @@
       },
       {
         "id": "plug-cars",
-        "indexLabel": "06",
+        "indexLabel": "11",
         "type": "MOBILE",
         "platform": "جوال",
         "where": "العراق · شركة Al-Qabis",
@@ -333,7 +993,7 @@
       },
       {
         "id": "slaughter",
-        "indexLabel": "07",
+        "indexLabel": "12",
         "type": "APP · BOOKING",
         "platform": "تطبيق",
         "where": "السعودية",
@@ -343,28 +1003,8 @@
         "hue": 330
       },
       {
-        "id": "shahrazad",
-        "indexLabel": "08",
-        "type": "MOBILE",
-        "platform": "جوال",
-        "title": "Shahrazad App",
-        "summary": "مشروع تطبيق جوال ثانوي.",
-        "description": "مشروع تطبيق جوال ثانوي (Shahrazad).",
-        "hue": 55
-      },
-      {
-        "id": "danac",
-        "indexLabel": "09",
-        "type": "WINDOWS",
-        "platform": "ويندوز",
-        "title": "Danac Warehouse Management System",
-        "summary": "تطبيق ويندوز لتسجيل الموظفين والعملاء وإدارة المخزون.",
-        "description": "تطبيق ويندوز لتسجيل الموظفين والعملاء وإدارة المخزون.",
-        "hue": 290
-      },
-      {
         "id": "fayhaa",
-        "indexLabel": "10",
+        "indexLabel": "13",
         "type": "WINDOWS",
         "platform": "ويندوز",
         "where": "نادي الفيحاء الرياضي",
@@ -420,7 +1060,12 @@
     "startProject": "ابدأ مشروعك",
     "serviceTag": "SERVICE",
     "examples": "أمثلة من أعمالي:",
-    "defaultArt": "صورة افتراضية"
+    "defaultArt": "صورة افتراضية",
+    "apps": "التطبيقات",
+    "gallery": "صور التطبيق",
+    "viewImage": "عرض الصورة",
+    "prevImage": "الصورة السابقة",
+    "nextImage": "الصورة التالية"
   },
   "cvHref": "/team/sama/Sama_Alshoumary_CV.pdf",
   "email": "Alshomarysama@gmail.com"

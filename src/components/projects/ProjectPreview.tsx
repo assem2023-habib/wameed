@@ -1,12 +1,21 @@
-import type { ProjectPreview as Preview } from "../../content/types";
+import type { ProjectImage, ProjectPreview as Preview } from "../../content/types";
+import { pickImageSource, useSiteTheme } from "./projectImage";
 
-export function ProjectPreview({ preview }: { preview: Preview }) {
+export function ProjectPreview({
+  preview,
+  cover,
+}: {
+  preview: Preview;
+  cover?: ProjectImage;
+}) {
+  const theme = useSiteTheme();
   if (preview.kind === "image") {
+    const coverSrc = cover ? pickImageSource(cover.sources, theme) : null;
     return (
       <div className="relative h-full min-h-[340px] w-full overflow-hidden rounded-lg bg-canvas">
         <img
-          src={preview.image}
-          alt={preview.alt ?? ""}
+          src={coverSrc ?? preview.image}
+          alt={cover?.alt ?? preview.alt ?? ""}
           loading="lazy"
           className="h-full w-full object-cover opacity-90 transition-transform duration-500 hover:scale-105"
         />

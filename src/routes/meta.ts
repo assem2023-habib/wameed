@@ -15,6 +15,8 @@ export interface ResolvedMeta {
   alternate: string;
   /** رابط النسخة العربية، لوسم x-default. */
   defaultHref: string;
+  /** صورة المشاركة المطلقة إن وُجد غلاف للمشروع. */
+  ogImage?: string;
 }
 
 const withBrand = (title: string, content: SiteContent) =>
@@ -29,13 +31,19 @@ export function resolveMeta(content: SiteContent, path: string): ResolvedMeta {
   const absolute = (target: string) => `${SITE_ORIGIN}${localizeUrl(target, content.locale)}`;
   const notFound = content.pages.states.notFound;
 
-  const result = (title: string, description: string, status: 200 | 404 = 200): ResolvedMeta => ({
+  const result = (
+    title: string,
+    description: string,
+    status: 200 | 404 = 200,
+    ogImage?: string,
+  ): ResolvedMeta => ({
     title: withBrand(title, content),
     description,
     status,
     canonical: absolute(path),
     alternate: `${SITE_ORIGIN}${localizeUrl(path, otherLocale)}`,
     defaultHref: `${SITE_ORIGIN}${localizeUrl(path, "ar")}`,
+    ...(ogImage ? { ogImage } : {}),
   });
 
   if (path === "/") {
@@ -74,7 +82,13 @@ export function resolveMeta(content: SiteContent, path: string): ResolvedMeta {
       const copy = content.pages.projectDetail;
       return result(copy.notFoundTitle, copy.notFoundSummary, 404);
     }
-    return result(project.title, project.summary);
+    const cover = project.cover?.sources.default;
+    const ogImage = cover
+      ? cover.startsWith("http")
+        ? cover
+        : `${SITE_ORIGIN}${cover}`
+      : undefined;
+    return result(project.title, project.summary, 200, ogImage);
   }
 
   if (path === "/team") {
